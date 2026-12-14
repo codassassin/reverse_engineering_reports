@@ -83,48 +83,73 @@
   <script>
     (() => {
       const container = document.getElementById('report-cards');
+      const apiRoot = 'https://api.github.com/repos/codassassin/reverse_engineering_reports/contents/applications?ref=master';
+      const repoRoot = 'https://github.com/codassassin/reverse_engineering_reports';
+      const rawRoot = 'https://raw.githubusercontent.com/codassassin/reverse_engineering_reports/master/';
       const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
         '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
       })[char]);
-      const safeReportPath = (value) => {
-        const path = String(value ?? '');
-        return path.startsWith('applications/') && !path.startsWith('/') && !path.includes('..') ? path : '';
+      const decodeText = (value) => {
+        const node = document.createElement('textarea');
+        node.innerHTML = value;
+        return node.value;
       };
+      const cleanText = (value) => decodeText(String(value ?? '').replace(/<[^>]*>/g, ' ').replace(/\\s+/g, ' ')).trim();
 
-      fetch('./applications.json', { cache: 'no-cache' })
-        .then((response) => {
-          if (!response.ok) throw new Error('Could not load applications.json');
-          return response.json();
-        })
-        .then((catalog) => {
-          const applications = Array.isArray(catalog.applications) ? catalog.applications : [];
-          if (!applications.length) {
-            container.innerHTML = '<p class="empty-state">No application reports have been published yet.</p>';
-            return;
+      async function loadReports() {
+        const response = await fetch(apiRoot, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-cache' });
+        if (!response.ok) throw new Error('GitHub could not list application folders (' + response.status + ')');
+        const entries = await response.json();
+        const folders = entries.filter((entry) => entry.type === 'dir');
+        const reports = await Promise.all(folders.map(async (folder) => {
+          const reportPath = 'applications/' + folder.name + '/report.html';
+          try {
+            const reportResponse = await fetch(rawRoot + reportPath, { cache: 'no-cache' });
+            if (!reportResponse.ok) return null;
+            const source = await reportResponse.text();
+            const doc = new DOMParser().parseFromString(source, 'text/html');
+            const title = doc.querySelector('title')?.textContent?.trim() || folder.name;
+            const heading = doc.querySelector('.header-box h1')?.textContent?.trim();
+            const visibleName = doc.querySelector('.header-box > div[style*="font-size: 18px"]')?.textContent?.trim();
+            const packageLine = doc.querySelector('.header-box')?.textContent || '';
+            const packageMatch = packageLine.match(/Package:\\s*([A-Za-z0-9_.$]+(?:\\.[A-Za-z0-9_.$]+)*)/i);
+            const packageName = packageMatch ? packageMatch[1] : '';
+            const appName = visibleName || title.split(/\\s+[—|–-]\\s+/)[0] || folder.name;
+            const summaryHeading = Array.from(doc.querySelectorAll('h2')).find((h) => /executive summary/i.test(h.textContent));
+            const summary = summaryHeading?.nextElementSibling?.tagName === 'P'
+              ? cleanText(summaryHeading.nextElementSibling.innerHTML)
+              : 'Technical analysis and supporting evidence for this Android application.';
+            return { slug: folder.name, name: appName, packageName, summary, reportPath };
+          } catch (error) {
+            console.warn('Skipping report for ' + folder.name, error);
+            return null;
           }
-          container.innerHTML = applications.map((app, index) => {
-            const report = safeReportPath(app.report);
-            const evidence = String(app.evidence ?? '');
-            const evidenceLink = /^https:\/\/github\.com\/codassassin\/reverse_engineering_reports\//.test(evidence)
-              ? '<a href="' + escapeHtml(evidence) + '" target="_blank" rel="noopener noreferrer">Evidence files ↗</a>'
-              : '';
-            return `
-              <article class="card">
-                <div class="tag">Application report · ${String(index + 1).padStart(2, '0')}</div>
-                <h3>${escapeHtml(app.name || app.slug || 'Android application')}</h3>
-                ${app.package ? '<div class="package">' + escapeHtml(app.package) + '</div>' : ''}
-                <p>${escapeHtml(app.description || 'Technical analysis and supporting evidence for this Android application.')}</p>
-                <div class="cardlinks">
-                  ${report ? '<a href="./' + escapeHtml(report) + '">Read HTML report ↗</a>' : ''}
-                  ${evidenceLink}
-                </div>
-              </article>`;
-          }).join('');
-        })
-        .catch((error) => {
-          console.error(error);
-          container.innerHTML = '<p class="empty-state">Application reports could not be loaded. Please try refreshing the page.</p>';
-        });
+        }));
+        const published = reports.filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
+        if (!published.length) {
+          container.innerHTML = '<p class="empty-state">No application reports with a report.html file were found.</p>';
+          return;
+        }
+        container.innerHTML = published.map((app, index) => {
+          const evidenceUrl = repoRoot + '/tree/master/applications/' + encodeURIComponent(app.slug);
+          return `
+            <article class="card">
+              <div class="tag">Application report · ${String(index + 1).padStart(2, '0')}</div>
+              <h3>${escapeHtml(app.name)}</h3>
+              ${app.packageName ? '<div class="package">' + escapeHtml(app.packageName) + '</div>' : ''}
+              <p>${escapeHtml(app.summary)}</p>
+              <div class="cardlinks">
+                <a href="./${escapeHtml(app.reportPath)}">Read HTML report ↗</a>
+                <a href="${escapeHtml(evidenceUrl)}" target="_blank" rel="noopener noreferrer">Evidence files ↗</a>
+              </div>
+            </article>`;
+        }).join('');
+      }
+
+      loadReports().catch((error) => {
+        console.error(error);
+        container.innerHTML = '<p class="empty-state">Could not load application reports from GitHub. Please refresh the page or try again later.</p>';
+      });
     })();
   </script>
 
