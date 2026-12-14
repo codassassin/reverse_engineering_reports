@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate evidence-derived dashboard statistics from application artifacts.
 
-This script counts declarations in manifest_findings.txt and entries in
-artifacts.sha256. It does not infer runtime behaviour or malware verdicts.
+Counts describe manifest declarations and recorded SHA-256 entries only.
+They are not evidence of runtime activity or maliciousness.
 """
 from __future__ import annotations
 
@@ -25,15 +25,20 @@ SECTION_NAMES = {
 
 
 def read_section(text: str, heading: str) -> list[str]:
-    pattern = re.compile(
-        r"^---[ \t]+ + re.escape(heading) + r"\s+---\s*$\n"
-        r"(.*?)(?=^---\s+.+?\s+---\s*$|r"(.*?)(?=^---[ \t]+.*?[ \t]+---[ \t]*$|\Z)",
-        re.MULTILINE | re.DOTALL,
-    )
-    match = pattern.search(text)
-    if not match:
+    lines = text.splitlines()
+    marker = f"--- {heading} ---"
+    try:
+        start = lines.index(marker) + 1
+    except ValueError:
         return []
-    return [line.strip() for line in match.group(1).splitlines() if line.strip()]
+    values = []
+    for line in lines[start:]:
+        stripped = line.strip()
+        if stripped.startswith("--- ") and stripped.endswith(" ---"):
+            break
+        if stripped:
+            values.append(stripped)
+    return values
 
 
 def main() -> None:
@@ -50,10 +55,7 @@ def main() -> None:
         content = manifest.read_text(encoding="utf-8", errors="replace")
         package = re.search(r"^Package:\s*(.+)$", content, re.MULTILINE)
         version = re.search(r"^Version:\s*(.+)$", content, re.MULTILINE)
-        sections = {
-            key: read_section(content, heading)
-            for key, heading in SECTION_NAMES.items()
-        }
+        sections = {key: read_section(content, heading) for key, heading in SECTION_NAMES.items()}
         hashes_file = folder / "artifacts.sha256"
         hashes = []
         if hashes_file.is_file():
@@ -75,8 +77,9 @@ def main() -> None:
         }
         apps.append(app)
         permission_frequency.update(app["permissions"])
-        for key in ("permissions", "services", "receivers", "activities", "artifact_hashes"):
-            totals[key] += len(app["permissions"]) if key == "permissions" else app[key]
+        totals["permissions"] += len(app["permissions"])
+        for key in ("services", "receivers", "activities", "artifact_hashes"):
+            totals[key] += app[key]
 
     data = {
         "schema_version": 1,
