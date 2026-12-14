@@ -1,0 +1,41 @@
+# --- Large / binary artifacts: never commit ---
+# APKs and app bundles pulled from the device
+*.apk
+*.aab
+
+# Extracted native libraries and game engine blobs
+*.so
+*.dat
+*.bin
+*.dll
+
+# IL2CPP / dex dumps that are too big for git
+global-metadata*
+classes*.dex
+
+# --- Working / extraction directories ---
+re_workdir/
+work/
+split_*/
+extracted*/
+_decompiled/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- NOTE ---
+# Small, human-readable evidence files ARE kept in git on purpose:
+#   applications/<app>/report.pdf
+#   applications/<app>/report.roff
+#   applications/<app>/manifest_findings.txt
+#   applications/<app>/artifacts.sha256
+# If a report or its supporting evidence is ever generated as a huge text
+# dump, move it out of git and reference it by path + SHA256 instead.
