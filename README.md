@@ -1,39 +1,104 @@
-# Reverse Engineering Reports
+# Android Reverse Engineering Reports
 
-This repository documents the reverse engineering of potentially malicious or privacy-invasive mobile applications. Every application gets its own folder under `applications/` containing the analysis artifacts and a PDF report with code-level evidence, dark-pattern findings, and security concerns.
+An open research repository for investigating Android applications through APK inspection, code analysis, and evidence-led reporting.
 
-## Applications
+The goal is to make application behavior easier to examine and discuss: document what can be established from an APK, distinguish observations from hypotheses, and invite independent technical review.
 
-| # | Application | Package | Report | Findings |
-|---|-------------|---------|--------|----------|
-| 1 | [Eatventure](applications/eatventure/) | `com.hwqgrhhjfd.idlefastfood` | [report.pdf](applications/eatventure/report.pdf) | [manifest_findings.txt](applications/eatventure/manifest_findings.txt) · [artifacts.sha256](applications/eatventure/artifacts.sha256) |
+> **Research scope:** Reports in this repository are investigative work, not automatic malware verdicts, legal conclusions, or proof of runtime behavior. Static indicators must not be presented as proof that a behavior occurred.
 
-> **Eatventure** — Unity/IL2CPP idle game; 10+ ad/tracking SDKs (AppLovin, Mintegral, Singular, Facebook, Firebase, TikTok), battery-aware background services, WAKE_LOCK, biometric IAP. User-reported battery drain & heating confirmed consistent with its design.
+[Browse application reports](applications/) · [Read the protocol](PROTOCOL.md) · [Contribute](CONTRIBUTING.md) · [Report a security issue](SECURITY.md)
+
+## Applications investigated
+
+| Application | Package | Report | Supporting artifacts |
+|---|---|---|---|
+| [Eatventure](applications/eatventure/) | `com.hwqgrhhjfd.idlefastfood` | [HTML report](applications/eatventure/report.html) | [Manifest findings](applications/eatventure/manifest_findings.txt) · [APK hashes](applications/eatventure/artifacts.sha256) |
+| [NetMirror](applications/netmirror/) | `com.streamhub.streamhub_app` | [HTML report](applications/netmirror/report.html) | [Manifest findings](applications/netmirror/manifest_findings.txt) · [Dark-pattern string leads](applications/netmirror/dark_patterns.txt) · [Power-related string leads](applications/netmirror/power_findings.txt) · [APK hashes](applications/netmirror/artifacts.sha256) |
+
+Reports and supporting artifacts may evolve as analysis is reviewed. Read each report's methodology and limitations before relying on an individual conclusion.
+
+## What this project does
+
+The investigation workflow may include:
+
+- APK acquisition from an Android device using ADB, or analysis of a supplied APK.
+- APK structure, package metadata, manifest, permissions, components, and native-library inspection.
+- Decompilation and code/resource inspection using appropriate Android analysis tools.
+- Identification of frameworks and third-party SDK indicators.
+- Investigation of potentially privacy-relevant, security-sensitive, or deceptive implementation patterns.
+- Collection of artifact hashes and supporting evidence.
+- Publication of a readable HTML report and supporting text artifacts.
+
+The tools and depth of analysis can vary by application and available artifacts. The repository's report-generation scripts are currently application-specific; generalizing them is part of the ongoing work. Runtime behavior is not established by static analysis alone.
+
+## How findings should be interpreted
+
+Every claim should be traceable to evidence. Use these evidence labels consistently:
+
+| Label | Meaning |
+|---|---|
+| **Confirmed** | Directly demonstrated by the cited artifact or reproducible test, within the stated scope. |
+| **Observed** | Captured during a documented runtime test. Include device, OS, app version, steps, and logs where possible. |
+| **Inferred** | A reasoned interpretation supported by evidence, but not directly demonstrated. Explain the reasoning and alternatives. |
+| **Unverified** | A lead or hypothesis that needs further investigation. Do not present it as established behavior. |
+
+Examples of important limitations:
+
+- A declared permission does not prove that the app uses it.
+- A service or receiver declaration does not prove that it runs continuously.
+- A bundled SDK does not prove every capability of that SDK is used.
+- A string found in a binary does not, by itself, prove that the corresponding UI or behavior is present.
+- Static analysis cannot establish actual network activity, battery impact, or user experience without appropriate runtime evidence.
+
+See [docs/evidence-classification.md](docs/evidence-classification.md) for the reporting standard.
 
 ## Repository layout
 
-```
-reverse_engineering_reports/
-├── PROTOCOL.md                  # standard RE procedure — feed to your AI assistant
+```text
+.
+├── PROTOCOL.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CODE_OF_CONDUCT.md
+├── docs/
+│   └── evidence-classification.md
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── tools/
-│   ├── analyze_manifest.py      # manifest/permission/service/receiver extractor
-│   └── make_pdf.sh             # roff → PDF generator (groff + ps2pdf)
+│   ├── analyze_manifest.py
+│   ├── make_html_report.py
+│   ├── make_netmirror_report.py
+│   └── test_gen.py
 └── applications/
-    └── <app_name>/
-        ├── report.pdf           # final deliverable
-        ├── report.roff          # editable source
-        ├── manifest_findings.txt
-        └── artifacts.sha256     # APK hashes (provenance)
+    ├── eatventure/
+    └── netmirror/
 ```
 
-## How to add a new app
+## Contributing
 
-1. Follow [PROTOCOL.md](PROTOCOL.md) (extraction → analysis → evidence → report).
-2. Create a folder `applications/<app_name>/` with `report.roff`, `manifest_findings.txt`, `artifacts.sha256`.
-3. Generate the PDF: `tools/make_pdf.sh applications/<app_name>`.
-4. Add a row to the table above with links.
-5. Commit and push.
+Contributions are welcome from Android developers, reverse engineers, security researchers, privacy advocates, and curious learners.
 
-Contributions are welcome! Please submit a pull request with your findings.
+Useful contributions include:
 
-License: MIT
+- Independently reviewing a report and identifying unsupported or missing claims.
+- Adding a new application investigation with reproducible evidence.
+- Improving APK extraction, decompilation, analysis, or report-generation tooling.
+- Adding tests, documentation, and analysis recipes.
+- Improving evidence classification and report accessibility.
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), browse open issues, or open an issue to discuss a substantial investigation before starting it. Pull requests should explain what changed and link every important claim to supporting evidence.
+
+## Safety, legality, and responsible research
+
+Only analyze applications and devices you are authorized to examine. Respect applicable laws, app terms, privacy rights, and third-party intellectual property. Do not publish APKs, proprietary source code, personal data, credentials, access tokens, or other sensitive material unless you have a clear right and a compelling reason to do so. Prefer hashes, concise excerpts, and reproducible descriptions.
+
+If you believe you have found a security vulnerability, follow [SECURITY.md](SECURITY.md) rather than publishing exploitable details in a public issue.
+
+## Project status
+
+This is an evolving, maintainer-led research project. The methodology, automation, and report format are expected to improve through independent review and community contributions. Please treat reports as versioned research artifacts, not final judgments about an application or its developers.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
