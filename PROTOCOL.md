@@ -10,12 +10,15 @@ reverse_engineering_reports/
 ├── tools/
 │   ├── analyze_manifest.py     # manifest/permission/service/receiver extractor
 │   └── make_pdf.sh             # roff -> pdf generator
-└── <app_name>/
-    ├── artifacts.sha256        # hashes of pulled APKs
-    ├── manifest_findings.txt   # raw evidence dump
-    ├── report.roff             # structured report source
-    └── report.pdf              # final deliverable
+└── applications/
+    └── <app_name>/
+        ├── artifacts.sha256    # hashes of pulled APKs
+        ├── manifest_findings.txt   # raw evidence dump
+        ├── report.roff         # structured report source
+        └── report.pdf          # final deliverable
 ```
+
+After adding a new app, update the table in `README.md` (name, package, links to report + findings).
 
 ## 1. Extraction (from the user's phone)
 
@@ -72,11 +75,12 @@ Look for in the native library inventory:
 ## 5. PDF generation (no external pip packages needed)
 
 ```bash
-tools/make_pdf.sh <app>   # writes <app>/report.pdf from <app>/report.roff
+tools/make_pdf.sh applications/<app>   # writes applications/<app>/report.pdf
 ```
 
 ## 6. Commit & push
 
 ```bash
 git add . && git commit -m "<app>: add RE report" && git push
+# Also: add a row for the app to the table in README.md
 ```
