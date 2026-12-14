@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T19:44:57.013Z",
+  "methodology": {
+    "source": "applications/*/manifest_findings.txt and applications/*/artifacts.sha256",
+    "interpretation": "Counts describe static declarations and recorded hash entries, not runtime activity or maliciousness."
+  },
+  "totals": {
+    "applications": 3,
+    "unique_permissions": 1,
+    "permission_declarations": 3,
+    "services": 3,
+    "receivers": 3,
+    "activities": 3,
+    "artifact_hashes": 6,
+    "reports": 3
+  },
+  "permission_frequency": [
+    {
+      "name": "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "applications": 3
+    }
+  ],
+  "applications": [
+    {
+      "slug": "eatventure",
+      "package": "com.hwqgrhhjfd.idlefastfood",
+      "version": "1.56.0",
+      "report": "applications/eatventure/report.html",
+      "permissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID"
+      ],
+      "services": 1,
+      "receivers": 1,
+      "activities": 1,
+      "artifact_hashes": 2
+    },
+    {
+      "slug": "netmirror",
+      "package": "com.streamhub.streamhub_app",
+      "version": "3.2.0",
+      "report": "applications/netmirror/report.html",
+      "permissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID"
+      ],
+      "services": 1,
+      "receivers": 1,
+      "activities": 1,
+      "artifact_hashes": 1
+    },
+    {
+      "slug": "chillchat",
+      "package": "com.bite.chillchat",
+      "version": "1.1.3",
+      "report": "applications/chillchat/report.html",
+      "permissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID"
+      ],
+      "services": 1,
+      "receivers": 1,
+      "activities": 1,
+      "artifact_hashes": 3
+    }
+  ]
+}
