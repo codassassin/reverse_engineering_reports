@@ -1,0 +1,38 @@
+application/vnd.ms-powerpoint
+assets/flutter_assets/packages/wakelock_plus/assets/no_sleep.js
+assets/flutter_assets/packages/wakelock_plus/assets/no_sleep.jsPK
+AVR Power
+AVRPower
+dev.flutter.pigeon.wakelock_plus_platform_interface.WakelockPlusApi.toggle
+init:wakelockPlusPlatformInstance
+MethodChannelWakelockPlus
+MethodChannelWakelockPlus.
+_nextPowerOf2@4220832
+On low power devices with low core counts, running concurrent GC tasks on threads can cause them to contend with the UI thread which could potentially lead to jank. This option turns off all concurrent GC activities
+package:wakelock_plus_platform_interface/messages.g.dart
+package:wakelock_plus_platform_interface/src/method_channel_wakelock_plus.dart
+package:wakelock_plus_platform_interface/wakelock_plus_platform_interface.dart
+package:wakelock_plus/wakelock_plus.dart
+Power
+Power Off
+PowerOff
+PowerVR B-Series
+PowerVR Rogue
+PowerVR SGX 54%d
+Rc Low Battery
+RcLowBattery
+RcLowBatteryr
+_roundUpToPowerOfTwo@3099033
+_roundUpToPowerOfTwo@3099033r
+STB Power
+STBPower
+TV Power
+TVPower
+vkDisplayPowerControlEXT
+WakelockPlus
+WakelockPlusApi
+wakelockPlusPlatformInstance
+wakelockPlusPlatformInstancer
+WakelockPlusPlatformInterface
+WakelockPlusPlatformInterface.
+WakelockPlusr
