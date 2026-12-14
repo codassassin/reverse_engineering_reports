@@ -94,7 +94,7 @@
         node.innerHTML = value;
         return node.value;
       };
-      const cleanText = (value) => decodeText(String(value ?? '').replace(/<[^>]*>/g, ' ').replace(/\\s+/g, ' ')).trim();
+      const cleanText = (value) => decodeText(String(value ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ')).trim();
 
       async function loadReports() {
         const response = await fetch(apiRoot, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-cache' });
@@ -112,9 +112,9 @@
             const heading = doc.querySelector('.header-box h1')?.textContent?.trim();
             const visibleName = doc.querySelector('.header-box > div[style*="font-size: 18px"]')?.textContent?.trim();
             const packageLine = doc.querySelector('.header-box')?.textContent || '';
-            const packageMatch = packageLine.match(/Package:\\s*([A-Za-z0-9_.$]+(?:\\.[A-Za-z0-9_.$]+)*)/i);
+            const packageMatch = packageLine.match(/Package:\s*([A-Za-z0-9_.$]+(?:\.[A-Za-z0-9_.$]+)*)/i);
             const packageName = packageMatch ? packageMatch[1] : '';
-            const appName = visibleName || title.split(/\\s+[—|–-]\\s+/)[0] || folder.name;
+            const appName = visibleName || title.split(/\s+[—|–-]\s+/)[0] || folder.name;
             const summaryHeading = Array.from(doc.querySelectorAll('h2')).find((h) => /executive summary/i.test(h.textContent));
             const summary = summaryHeading?.nextElementSibling?.tagName === 'P'
               ? cleanText(summaryHeading.nextElementSibling.innerHTML)
