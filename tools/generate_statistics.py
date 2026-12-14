@@ -26,8 +26,8 @@ SECTION_NAMES = {
 
 def read_section(text: str, heading: str) -> list[str]:
     pattern = re.compile(
-        r"^---\s+" + re.escape(heading) + r"\s+---\s*$\n"
-        r"(.*?)(?=^---\s+.+?\s+---\s*$|\Z)",
+        r"^---[ \t]+ + re.escape(heading) + r"\s+---\s*$\n"
+        r"(.*?)(?=^---\s+.+?\s+---\s*$|r"(.*?)(?=^---[ \t]+.*?[ \t]+---[ \t]*$|\Z)",
         re.MULTILINE | re.DOTALL,
     )
     match = pattern.search(text)
