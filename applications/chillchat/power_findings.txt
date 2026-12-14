@@ -1,0 +1,4 @@
+battery_level
+battery_time_layout
+iv_face_powerby
+rl_bottom_powerby
