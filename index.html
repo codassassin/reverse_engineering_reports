@@ -44,21 +44,8 @@
     <main>
       <section id="reports">
         <div class="section-head"><div><div class="eyebrow">The investigation library</div><h2>Application reports</h2><p>Read the analysis and inspect the supporting artifacts.</p></div><a href="https://github.com/codassassin/reverse_engineering_reports/tree/master/applications">All application files ↗</a></div>
-        <div class="cards">
-          <article class="card">
-            <div class="tag">Application report · 01</div>
-            <h3>Eatventure</h3>
-            <div class="package">com.hwqgrhhjfd.idlefastfood</div>
-            <p>A Unity-based Android application examined through package structure, manifest declarations, bundled components, and extracted code/resource indicators.</p>
-            <div class="cardlinks"><a href="applications/eatventure/report.html">Read HTML report ↗</a><a href="https://github.com/codassassin/reverse_engineering_reports/tree/master/applications/eatventure">Evidence files ↗</a></div>
-          </article>
-          <article class="card">
-            <div class="tag">Application report · 02</div>
-            <h3>NetMirror (StreamHub)</h3>
-            <div class="package">com.streamhub.streamhub_app</div>
-            <p>A Flutter-based Android application examined for its app architecture, manifest capabilities, embedded components, and strings that warrant further investigation.</p>
-            <div class="cardlinks"><a href="applications/netmirror/report.html">Read HTML report ↗</a><a href="https://github.com/codassassin/reverse_engineering_reports/tree/master/applications/netmirror">Evidence files ↗</a></div>
-          </article>
+        <div class="cards" id="report-cards" aria-live="polite">
+          <article class="card"><p>Loading application reports…</p></article>
         </div>
       </section>
 
@@ -92,5 +79,54 @@
 
     <footer><span>© 2026 codassassin · Open research project</span><span><a href="https://github.com/codassassin/reverse_engineering_reports">GitHub repository</a> · <a href="https://github.com/codassassin/reverse_engineering_reports/blob/master/LICENSE">MIT License</a></span></footer>
   </div>
+
+  <script>
+    (() => {
+      const container = document.getElementById('report-cards');
+      const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[char]);
+      const safeReportPath = (value) => {
+        const path = String(value ?? '');
+        return path.startsWith('applications/') && !path.startsWith('/') && !path.includes('..') ? path : '';
+      };
+
+      fetch('./applications.json', { cache: 'no-cache' })
+        .then((response) => {
+          if (!response.ok) throw new Error('Could not load applications.json');
+          return response.json();
+        })
+        .then((catalog) => {
+          const applications = Array.isArray(catalog.applications) ? catalog.applications : [];
+          if (!applications.length) {
+            container.innerHTML = '<p class="empty-state">No application reports have been published yet.</p>';
+            return;
+          }
+          container.innerHTML = applications.map((app, index) => {
+            const report = safeReportPath(app.report);
+            const evidence = String(app.evidence ?? '');
+            const evidenceLink = /^https:\/\/github\.com\/codassassin\/reverse_engineering_reports\//.test(evidence)
+              ? '<a href="' + escapeHtml(evidence) + '" target="_blank" rel="noopener noreferrer">Evidence files ↗</a>'
+              : '';
+            return `
+              <article class="card">
+                <div class="tag">Application report · ${String(index + 1).padStart(2, '0')}</div>
+                <h3>${escapeHtml(app.name || app.slug || 'Android application')}</h3>
+                ${app.package ? '<div class="package">' + escapeHtml(app.package) + '</div>' : ''}
+                <p>${escapeHtml(app.description || 'Technical analysis and supporting evidence for this Android application.')}</p>
+                <div class="cardlinks">
+                  ${report ? '<a href="./' + escapeHtml(report) + '">Read HTML report ↗</a>' : ''}
+                  ${evidenceLink}
+                </div>
+              </article>`;
+          }).join('');
+        })
+        .catch((error) => {
+          console.error(error);
+          container.innerHTML = '<p class="empty-state">Application reports could not be loaded. Please try refreshing the page.</p>';
+        });
+    })();
+  </script>
+
 </body>
 </html>
