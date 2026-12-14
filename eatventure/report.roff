@@ -1,0 +1,43 @@
+.TL
+Security and Privacy Analysis: Eatventure (com.hwqgrhhjfd.idlefastfood)
+.AU
+Reverse Engineering Taskforce
+.DATE
+December 14, 2026
+.SH 1. Executive Summary
+The application \"Eatventure\" (com.hwqgrhhjfd.idlefastfood) is a Unity-based idle game with aggressive monetization and data-tracking mechanics. Technical findings demonstrate significant resource consumption, contributing to thermal stress and battery degradation. The app functions as a data-collection node for third-party advertising and attribution platforms.
+
+.SH 2. Psychological \"Dark Patterns\"
+The game employs several dark patterns:
+.IP \(bu
+.B Urgent Rewards:
+Strings like \"RewardedOffersRequest\" and \"getIsOfferwallAdReady\" confirm the use of Offerwalls, employing urgent language to pressure users into watching ads.
+.IP \(bu
+.B Idle Progression Hook:
+The app uses background services (androidx.work) to simulate progression, forcing user engagement via forced check-ins.
+
+.SH 3. Technical Security Findings
+.IP \(bu
+.B Excessive Tracking:
+Integrated with Singular, AppLovin, Facebook SDK, and MBridge for cross-app profiling using Android Advertising ID (AD_ID).
+.IP \(bu
+.B Hardware Abuse:
+.I BatteryChargingProxy
+and
+.I WAKE_LOCK
+permissions allow the app to prevent CPU sleep and wake on charger connection, leading to thermal throttling and battery degradation.
+.IP \(bu
+.B Native SDKs:
+Includes
+.I libFirebaseCppAnalytics.so
+for behavioral telemetry and
+.I liblofelt_sdk.so
+for haptic feedback monitoring.
+
+.SH 4. Recommendations
+.IP 1.
+Uninstall the application immediately to prevent permanent hardware damage.
+.IP 2.
+Reset the Android Advertising ID in Google Settings.
+.IP 3.
+Avoid granting biometric permissions to casual game applications.
