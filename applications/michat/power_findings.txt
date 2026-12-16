@@ -1,0 +1,14 @@
+$$place_autocomplete_powered_by_google
+ 1: Battery Manager 
+''background_ignore_battery_optimizations
+DDIgnore battery optimizations to avoid missing messages from friends.
+ignore_battery_bg
+ignore_battery_container
+ignore_battery_view
+##layout_ignore_battery_optimizations
+))place_autocomplete_item_powered_by_google
+++place_autocomplete_powered_by_google_height
+**place_autocomplete_powered_by_google_start
+powered_by_google_dark
+powered_by_google_light
+Step 1: Go to Battery Manager and set it to Performance mode.<br><br> Step 2: Open Protected Apps, enable MiChat, and make sure it's on the protected list.

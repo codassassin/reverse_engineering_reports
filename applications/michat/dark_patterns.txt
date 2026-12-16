@@ -1,0 +1,329 @@
+$$external_storage_permission_settings
+$$ia_skip_rewarded_dialog_close_button
+$$mbridge_reward_clickable_cta_btntext
+$$mbridge_reward_more_offer_default_bg
+$$mbridge_reward_shape_mof_like_normal
+$$mbridge_reward_six_black_transparent
+$$mbridge_reward_two_title_arabia_land
+$$mbridge_reward_two_title_france_land
+$$mbridge_reward_two_title_germany_por
+$$mbridge_reward_two_title_russian_por
+11fb_ts_mediation_network_status_missing_activities
+11tt_mediation_request_permission_descript_location
+11You will not be rewarded after closing the window
+2026 MICHAT PTE. LIMITED
+22fb_ts_mediation_network_status_missing_credentials
+22fb_ts_mediation_network_status_missing_permissions
+22huawei_boot_and_background_permissions_description
+22mbridge_reward_activity_video_templete_transparent
+44mbridge_reward_video_view_reward_time_left_skip_time
+88The file is temporarily inaccessible due to permissions.
+99tt_mediation_request_permission_descript_external_storage
+99tt_mediation_request_permission_descript_read_phone_state
+activity_permissions_setting
+))activity_recognition_permission_rationale
+((activity_recognition_permission_settings
+##activity_request_contact_permission
+##activity_request_fitness_permission
+##ai_idol_bg_dialog_story_reward_show
+ai_idol_bg_rewards
+ai_idol_bg_rewards2
+##ai_idol_button_checkin_reward_close
+ai_idol_container_border_reward
+ai_idol_daily_reward
+ai_idol_ic_limitedoffer
+ai_idol_reward
+ai_idol_reward_bg
+ai_idol_reward_dialog_title
+!!already_get_background_permission
+assets/idol_reward_light_effect.json\
+assets/idol_reward_light_effect.jsonPK
+assets/template/ec404/more_offer_item.xml
+assets/template/ec404/more_offer_item.xmlPK
+bg_gold_member_offer_price
+bg_price_offer_exclusive_tag
+bg_subscription_offer_bubble
+btnRewardedLoad
+btnRewardedShow
+camera_permission_rationale
+camera_permission_settings
+check_in_limited_activity
+cl_limited_offer
+..com_facebook_internet_permission_error_message
+,,com_facebook_internet_permission_error_title
+''common_contacts_request_permission_tips
+''common_contacts_setting_permission_tips
+&&common_fitness_request_permission_tips
+contacts_permission_rationale
+contacts_permission_settings
+Daily Reward
+DDIgnore battery optimizations to avoid missing messages from friends.
+DFYou missed yesterday's check-in 
+dialog_idol_checkin_reward
+dialog_idol_welcome_git_reward
+ di immissione Calendario
+ di immissione Testo
+Dismiss
+dismiss_button_description
+Dismiss forever
+dismiss_icon_grey_500
+dismiss_icon_grey_700
+dyStrategy.permissionInfo
+es de permiss
+es > Permiss
+%%external_storage_permission_rationale
+**external_storage_permission_settings_11_12
+--external_storage_permission_settings_above_13
+--external_storage_permission_settings_below_10
+fb_ic_permissions_failure
+fb_ic_permissions_success
+fb_ic_rewarded
+**fb_ts_mediation_network_status_missing_sdk
+??fb_ts_mediation_network_status_only_admob_missing_configuration
+==fb_ts_mediation_network_status_only_gam_missing_configuration
+%%fb_ts_network_all_permissions_present
+  fb_ts_network_missing_activities
+!!fb_ts_network_missing_permissions
+&&fb_ts_network_placement_type_offerwall
+%%fb_ts_network_placement_type_rewarded
+fb_ts_popup_button_dismiss
+""fb_ts_popup_button_dismiss_forever
+Finish playing to get rewards
+##fragment_request_contact_permission
+Guia de permiss
+))ia_close_rewarded_button_background_color
+ia_close_rewarded_button_color
+##ia_close_rewarded_dialog_background
+!!ia_close_rewarded_sub_title_color
+ia_close_rewarded_title_color
+ia_layout_skip_rewarded_dialog
+%%ia_skip_rewarded_dialog_keep_watching
+!!ia_skip_rewarded_dialog_sub_title
+ia_skip_rewarded_dialog_title
+idol_dialog_story_reward_show
+ internet ou se seu dispositivo tem permiss
+layout_offerwall
+layout_permissions
+limited_offer_content
+Limited-time event
+ll instantly become friends and enjoy unlimited chats.
+ll_permissions
+ll_permissions_setting
+load_reward
+location_permission_rationale
+location_permission_settings
+mbridge_more_offer_activity
+mbridge_moreoffer_hls
+mbridge_more_offer_list_bg
+mbridge_more_offer_ll_item
+..mbridge_reward_activity_ad_end_land_des_rl_hot
+mbridge_reward_activity_open
+mbridge_reward_activity_stay
+&&mbridge_reward_activity_video_templete
+mbridge_reward_appdesc
+mbridge_reward_apptitle
+mbridge_reward_black
+mbridge_reward_bottom_layout
+mbridge_reward_bottom_widget
+!!mbridge_reward_choice_one_like_iv
+mbridge_reward_clickable_cta
+mbridge_reward_click_tv
+mbridge_reward_close
+mbridge_reward_close_ec
+mbridge_reward_cta_bg
+mbridge_reward_cta_layout
+mbridge_reward_desc_textcolor
+mbridge_reward_desc_tv
+mbridge_reward_dialog_close
+mbridge_reward_dialog_content
+mbridge_reward_dialog_continue
+mbridge_reward_dialog_title
+mbridge_reward_endcard_ad
+mbridge_reward_endcard_h5
+mbridge_reward_endcard_hor_bg
+mbridge_reward_end_card_item_iv
+%%mbridge_reward_end_card_item_title_tv
+mbridge_reward_endcard_land_bg
+((mbridge_reward_end_card_layout_landscape
+--mbridge_reward_end_card_layout_landscape_1302
+''mbridge_reward_end_card_layout_portrait
+,,mbridge_reward_end_card_layout_portrait_1302
+mbridge_reward_end_card_like_tv
+mbridge_reward_endcard_line_bg
+''mbridge_reward_end_card_more_offer_item
+%%mbridge_reward_end_card_more_offer_rl
+,,mbridge_reward_endcard_native_half_landscape
+++mbridge_reward_endcard_native_half_portrait
+!!mbridge_reward_endcard_native_hor
+""mbridge_reward_endcard_native_land
+&&mbridge_reward_end_card_offer_title_rl
+  mbridge_reward_end_card_shape_bg
+mbridge_reward_endcard_vast
+mbridge_reward_endcard_vast_bg
+""mbridge_reward_endcard_vast_notice
+##mbridge_reward_end_close_shape_oval
+mbridge_reward_end_land_shape
+mbridge_reward_end_pager_logo
+mbridge_reward_end_shape_oval
+mbridge_reward_flag_cn
+mbridge_reward_flag_en
+mbridge_reward_header_layout
+mbridge_reward_heat_count_unit
+mbridge_reward_icon_riv
+mbridge_reward_install
+mbridge_reward_kiloo_background
+mbridge_reward_layer_floor
+mbridge_reward_layer_floor_302
+""mbridge_reward_layer_floor_5002010
+mbridge_reward_layer_floor_802
+mbridge_reward_layer_floor_902
+mbridge_reward_layer_floor_904
+!!mbridge_reward_layer_floor_bottom
+((mbridge_reward_layer_floor_half_portrait
+mbridge_reward_layer_text_bg
+mbridge_reward_logo_iv
+mbridge_reward_minicard_bg
+mbridge_reward_more_offer_view
+mbridge_reward_notice
+mbridge_reward_popview
+mbridge_reward_popview_close
+mbridge_reward_root_container
+##mbridge_reward_scale_webview_layout
+""mbridge_reward_segment_progressbar
+mbridge_reward_shape_choice
+mbridge_reward_shape_choice_rl
+mbridge_reward_shape_end_pager
+  mbridge_reward_shape_mf_selector
+%%mbridge_reward_shape_mof_like_pressed
+mbridge_reward_shape_order
+""mbridge_reward_shape_order_history
+mbridge_reward_shape_progress
+&&mbridge_reward_shape_videoend_buttonbg
+%%mbridge_reward_six_black_transparent1
+%%mbridge_reward_six_black_transparent2
+mbridge_reward_sound_close
+mbridge_reward_sound_open
+mbridge_reward_stars_mllv
+mbridge_reward_theme
+mbridge_reward_title_textcolor
+mbridge_reward_title_tv
+##mbridge_reward_two_title_arabia_por
+  mbridge_reward_two_title_en_land
+mbridge_reward_two_title_en_por
+##mbridge_reward_two_title_france_por
+%%mbridge_reward_two_title_germany_land
+##mbridge_reward_two_title_japan_land
+""mbridge_reward_two_title_japan_por
+##mbridge_reward_two_title_korea_land
+""mbridge_reward_two_title_korea_por
+%%mbridge_reward_two_title_russian_land
+mbridge_reward_two_title_zh
+  mbridge_reward_two_title_zh_trad
+mbridge_reward_user
+mbridge_reward_vast_end_close
+mbridge_reward_vast_end_ok
+mbridge_reward_videoend_cover
+mbridge_reward_video_icon
+##mbridge_reward_video_progressbar_bg
+  mbridge_reward_video_progress_bg
+&&mbridge_reward_video_time_count_num_bg
+mbridge_reward_videoview_item
+..mbridge_reward_video_view_reward_time_complete
+**mbridge_reward_video_view_reward_time_left
+mbridge_reward_viewed_text_str
+mbridge_reward_view_tag_item
+mbridge_reward_white
+mbridge_splash_tv_permission
+mbridge_tv_reward_status
+MICHAT PTE. LIMITED
+microphone_permission_rationale
+microphone_permission_settings
+!!Missed new message notifications?
+Missing activities
+Missing credentials
+Missing permissions
+Missing SDK
+Navigeerimissahtli avamine
+nb_footer_reward_ad_hint_view2
+nb_reward_ad_hint_view
+nb_reward_ad_unlock
+nearby_reward_hint_button
+nearby_reward_hint_content
+nearby_reward_hint_title
+Nedladdningen misslyckades
+  notifications_permission_confirm
+  notifications_permission_decline
+notifications_permission_title
+offer_label
+offer_label_bg_gray
+offer_label_bg_red
+Offer wall
+./O login do WebView exige permiss
+o WebView requer a permiss
+package_permissions
+Permission Guide
+permission_guide_click_icon
+permission_guide_up_arrow
+permission_guile_title
+permission_icon
+permissionInfo
+Permissions found
+permissions_setting
+permission_title
+Please allow %1$s to access photos, media, and files on your device. Go to Settings > Permissions and enable "Files and media".
+PP%1$s won't run without Google Play services, which are missing from your device.
+primary_permissions_rationale
+))primary_permissions_rationale_with_notify
+""record_video_permissions_rationale
+!!record_video_permissions_settings
+revokePermission
+Reward
+Rewarded
+rewarded_control_button
+rewarded_control_view
+reward_gems
+rewards_title
+Reward verify error
+sale_quota
+sdk_dismiss_button
+sdk_loading_ui_dismiss_button
+--Selesaikan pemutaran untuk mendapatkan reward
+--Selesaikan video untuk mengeklaim reward Anda
+show_reward
+s left to be rewarded
+ssTo record audio, please allow %1$s to access your microphone. Go to Settings > Permissions and enable "Microphone".
+story_rewards
+story_reward_stand
+ streak reset. Today's a new Day 1.
+To help you connect with your friends and family on %1$s, please allow %1$s to access your contacts. Go to Settings > Permissions and enable "Contacts".
+To help you see which of your contacts are on MiChat and recommend people you may know, please allow MiChat to securely access your contacts and continuously upload them to MiChat's server. Go to Settings > Permissions and enable Contacts.
+To help you track your daily activity, please allow %1$s to access your physical activity data. Tap Settings > Permissions and turn "physical activity" on.
+To record videos, allow %1$s to access your microphone and camera. Go to Settings > Permissions and enable "Microphone" and "Camera".
+||To take photos and record videos, please allow %1$s to access your camera. Go to Settings > Permissions and enable "Camera".
+tt_dislike_animation_dismiss
+tt_error_verify_reward
+tt_mediation_permission_denied
+tt_reward_feedback
+tt_reward_full_feedback
+tt_reward_full_mute
+tt_reward_full_skip
+tt_reward_full_unmute
+tt_reward_msg
+tt_reward_screen_skip_tx
+tv_limited_offer
+tv_limited_time
+tv_offer
+tv_offer_type
+ve earned a reward!
+++Watch the entire video to claim your reward
+**WebView login requires Internet permission
+**WebView login requires INTERNET permission
+We noticed you have both AdMob and GAM integrated in your app, and this network is missing dashboard configuration. No need to worry, you can still use AdMob without issues.
+We noticed you have both AdMob and GAM integrated in your app, and this network is missing dashboard configuration. No need to worry, you can still use GAM without issues.
+wwPlease allow %1$s to access photos, media, and files on your device. Go to Settings > Permissions and enable "Storage".
+xxTo confirm your location, please allow %1$s to access your location. Go to Settings > Permissions and enable "Location".
+>>You are enjoying unlimited photo browsing privileges currently
+;;You are missing the FairBid SDK Plugin in your integration.
+you have been rewarded
+You will lose your reward
+zzPlease allow %1$s to access photos and videos on your device. Go to Settings > Permissions and enable "Photos and videos".
