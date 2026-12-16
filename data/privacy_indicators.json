@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "classification_note": "These are privacy-sensitive capabilities or implementation indicators described in existing static reports. They are not findings of malicious intent or proof that data was accessed, uploaded, or misused. Evidence labels preserve the report's stated certainty.",
+  "categories": [
+    {
+      "id": "gender-targeting",
+      "label": "Gender-targeted offers",
+      "description": "Gender-specific reward, offer, or monetization logic identified in report text.",
+      "severity": "review"
+    },
+    {
+      "id": "face-biometric",
+      "label": "Face capture / liveness",
+      "description": "Face detection, face verification, liveness or identity-verification components.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "contacts",
+      "label": "Contacts / address book",
+      "description": "Contact permission, contact-upload prompts, or contact-graph integration.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "gallery-media",
+      "label": "Gallery / media access",
+      "description": "Photo, video, audio or shared-storage access used for albums, uploads or media selection.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "camera-microphone",
+      "label": "Camera / microphone",
+      "description": "Camera or microphone capture capabilities associated with calls, video or verification.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "location",
+      "label": "Location access",
+      "description": "Coarse or precise location capability described in the report.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "session-replay",
+      "label": "Session replay / screenshots",
+      "description": "UX session recording, screen replay or screenshot capture components.",
+      "severity": "sensitive"
+    },
+    {
+      "id": "clipboard",
+      "label": "Clipboard access",
+      "description": "Clipboard-reading capability identified in report permissions or findings.",
+      "severity": "sensitive"
+    }
+  ],
+  "applications": {
+    "chillchat": [
+      {
+        "category": "face-biometric",
+        "evidence": "Face-liveness / KYC verification components are identified in the report (com.face.lv5.* and native liveness libraries).",
+        "evidence_level": "Inferred",
+        "source": "applications/chillchat/report.html"
+      },
+      {
+        "category": "gallery-media",
+        "evidence": "READ / WRITE_EXTERNAL_STORAGE and READ_MEDIA_AUDIO are described for albums and avatar uploads.",
+        "evidence_level": "Inferred",
+        "source": "applications/chillchat/report.html"
+      },
+      {
+        "category": "camera-microphone",
+        "evidence": "CAMERA and RECORD_AUDIO are described as live video/audio capture capabilities.",
+        "evidence_level": "Inferred",
+        "source": "applications/chillchat/report.html"
+      },
+      {
+        "category": "location",
+        "evidence": "ACCESS_COARSE_LOCATION is described as city-level location for room matching or ad targeting.",
+        "evidence_level": "Inferred",
+        "source": "applications/chillchat/report.html"
+      },
+      {
+        "category": "clipboard",
+        "evidence": "READ_CLIPBOARD is identified as a high-risk clipboard-reading capability; runtime reads are not demonstrated.",
+        "evidence_level": "Inferred",
+        "source": "applications/chillchat/report.html"
+      }
+    ],
+    "dostt": [
+      {
+        "category": "face-biometric",
+        "evidence": "ML Kit face-detection native library is identified in the report; this does not establish biometric identification or face upload.",
+        "evidence_level": "Inferred",
+        "source": "applications/dostt/report.html"
+      },
+      {
+        "category": "camera-microphone",
+        "evidence": "VisionCamera and camera/audio permissions are identified alongside real-time voice/video calling capabilities.",
+        "evidence_level": "Inferred",
+        "source": "applications/dostt/report.html"
+      },
+      {
+        "category": "location",
+        "evidence": "Location modules and coarse/precise location permissions are identified in the report.",
+        "evidence_level": "Inferred",
+        "source": "applications/dostt/report.html"
+      }
+    ],
+    "frnd": [
+      {
+        "category": "gender-targeting",
+        "evidence": "The report identifies gender-targeted cash-back in the reward/monetization layer; the exact targeting rules and runtime decisions are not demonstrated.",
+        "evidence_level": "Inferred",
+        "source": "applications/frnd/report.html"
+      },
+      {
+        "category": "contacts",
+        "evidence": "READ_CONTACTS is identified alongside Truecaller/Otpless phone-auth integration; the report does not establish contact upload.",
+        "evidence_level": "Inferred",
+        "source": "applications/frnd/report.html"
+      },
+      {
+        "category": "camera-microphone",
+        "evidence": "CAMERA and RECORD_AUDIO with typed foreground-service variants are described for live media capture.",
+        "evidence_level": "Inferred",
+        "source": "applications/frnd/report.html"
+      },
+      {
+        "category": "location",
+        "evidence": "ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION are described as potential social-matching or ad-targeting capabilities.",
+        "evidence_level": "Inferred",
+        "source": "applications/frnd/report.html"
+      }
+    ],
+    "michat": [
+      {
+        "category": "face-biometric",
+        "evidence": "Face-liveness / KYC native libraries are identified in the report.",
+        "evidence_level": "Inferred",
+        "source": "applications/michat/report.html"
+      },
+      {
+        "category": "contacts",
+        "evidence": "The report identifies READ_CONTACTS and strings prompting continuous contact upload; actual upload is not runtime-confirmed.",
+        "evidence_level": "Inferred",
+        "source": "applications/michat/report.html"
+      },
+      {
+        "category": "gallery-media",
+        "evidence": "Storage and READ_MEDIA permissions are described for albums and avatar uploads.",
+        "evidence_level": "Inferred",
+        "source": "applications/michat/report.html"
+      },
+      {
+        "category": "camera-microphone",
+        "evidence": "CAMERA and RECORD_AUDIO permissions are described for live video/audio features.",
+        "evidence_level": "Inferred",
+        "source": "applications/michat/report.html"
+      },
+      {
+        "category": "location",
+        "evidence": "Precise/coarse location and activity recognition are described for People Nearby and ad targeting.",
+        "evidence_level": "Inferred",
+        "source": "applications/michat/report.html"
+      }
+    ],
+    "netmirror": [
+      {
+        "category": "gallery-media",
+        "evidence": "READ_EXTERNAL_STORAGE and READ_MEDIA_AUDIO/IMAGES/VIDEO are identified as local media access capabilities.",
+        "evidence_level": "Inferred",
+        "source": "applications/netmirror/report.html"
+      }
+    ],
+    "wintwealth": [
+      {
+        "category": "face-biometric",
+        "evidence": "HyperVerge HyperKYC / HyperSnap and face-liveness components are identified for KYC workflows.",
+        "evidence_level": "Inferred",
+        "source": "applications/wintwealth/report.html"
+      },
+      {
+        "category": "camera-microphone",
+        "evidence": "CAMERA and RECORD_AUDIO are declared; the report identifies face-capture/KYC components. Microphone use is not established.",
+        "evidence_level": "Inferred",
+        "source": "applications/wintwealth/report.html"
+      },
+      {
+        "category": "location",
+        "evidence": "ACCESS_FINE_LOCATION is declared in the report's sensitive-permissions inventory; purpose/runtime use is not established.",
+        "evidence_level": "Unverified",
+        "source": "applications/wintwealth/report.html"
+      },
+      {
+        "category": "session-replay",
+        "evidence": "UXCam session replay and Sentry screenshot capture components are identified; whether sensitive fields are reliably redacted is unknown.",
+        "evidence_level": "Inferred",
+        "source": "applications/wintwealth/report.html"
+      }
+    ]
+  }
+}
