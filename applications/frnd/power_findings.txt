@@ -1,0 +1,220 @@
+$Cancelling WebSocketKeepAliveWorker 
+$com.android.internal.os.PowerProfile
+$VOICE_AI_TUNER_POWERFUL_MALE_SINGING
+1gads:maybe_use_new_api_for_battery_signal:enabled
+1Lcom/zoho/messenger/api/WebSocketKeepAliveWorker;
+3Lcom/google/android/gms/common/stats/WakeLockEvent;
+4com.google.firebase.iid.WakeLockHolder.wakefulintent
+4[Lcom/google/android/gms/common/stats/WakeLockEvent;
+4Lio/agora/rtc2/internal/gdp/GDPAndroid$BatteryLevel;
+5Lcom/google/android/gms/common/stats/WakeLockTracker;
+8Landroid/os/PowerManager$OnThermalStatusChangedListener;
+addThermalStatusListener
+,android.intent.action.ACTION_POWER_CONNECTED
+/android.intent.action.ACTION_POWER_DISCONNECTED
+%android.intent.action.BATTERY_CHANGED
+!android.intent.action.BATTERY_LOW
+"android.intent.action.BATTERY_OKAY
+)android.os.action.POWER_SAVE_MODE_CHANGED
+(androidx.contentpager.content.wakelockid
+androidx.content.wakelockid
+(An error occurred getting battery state.
+AquaPowerM
+BALANCED_POWER_ACCURACY
+battery
+BatteryChrgTracker
+BatteryData(level=
+Battery intent unavailable
+battery_level
+batteryLevel
+BatteryLevel
+BATTERY_LEVEL
+batterymanager
+BatteryNotLowTracker
+battery_pct
+, batteryPct=
+batteryPercentage
+battery_saver
+ batteryVelocity
+, batteryVelocity=
+batteryVelocity
+bLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryLevelPercentResult;
+bLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryLowPowerModeResult;
+bLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryStatusStringResult;
+)</b>, the highest Spade card.<br>Note: the Ace of Spades is the most powerful card in Call Break.
+BWebSocketKeepAliveWorker ignored due to empty connectionIdentifier
+cLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryPluggedSourceResult;
+%CONNECTION_CHANGED_KEEP_ALIVE_TIMEOUT
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `period_start_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL DEFAULT -1, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807, `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0, `stop_reason` INTEGER NOT NULL DEFAULT -256, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL DEFAULT -1, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807, `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0, `stop_reason` INTEGER NOT NULL DEFAULT -256, `trace_tag` TEXT, `backoff_on_system_interruptions` INTEGER, `required_network_type` INTEGER NOT NULL, `required_network_request` BLOB NOT NULL DEFAULT x'', `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+Device{batteryLevel=
+DLcom/zoho/salesiqembed/android/tracking/VTSWebSocketKeepAliveWorker;
+eLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryStatusSignal;
+Error checking power save mode
+Error getting battery level
+ExoPlayer:WakeLockManager
+.Failed to register receiver for battery status
+fLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryCurrentNowMicroAResult;
+ftux_powered_by
+%gads:battery_caching_expiry_ms:expiry
+*gads:battery_signal_timeout_duration_in_ms
+%gads:cache:bind_on_request_keep_alive
+getBattery
+getBatteryCapacity
+getBatteryLevel
+getBatteryLevelSafe
+getBatteryLevelSafe timeout
+getBatteryLifePercent
+getCurrentThermalStatus
+getPauseOnBatterySaver
+getPauseOnThermal
+!getStunCandidateKeepaliveInterval
+hLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryIsPresentSignal;
+hLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryVoltageMvSignal;
+hLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryTemperatureTenthsCResult;
+Idle worker keep alive time 
+iLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryTechnologySignal;
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT OR IGNORE INTO `WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`trace_tag`,`backoff_on_system_interruptions`,`required_network_type`,`required_network_request`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+isPowerSaveMode
+jLcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryChargeCounterMicroAhResult;
+jp_powered_axis
+jp_powered_axis_npci
+jp_powered_axis_npci_juspay
+keep-alive
+	keepAlive
+Keep-Alive
+kLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryLevelPercentSignal;
+kLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryLowPowerModeSignal;
+kLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryStatusHealthSignal;
+k(Lcom/fingerprintjs/android/fpjs_pro/tools/threading/SafeWithTimeoutProContext;)Landroid/os/BatteryManager;
+,kotlinx.coroutines.DefaultExecutor.keepAlive
++kotlinx.coroutines.scheduler.keep.alive.sec
+()Landroid/os/BatteryManager;
+Landroid/os/BatteryManager;
+Landroid/os/PowerManager;
+"Landroid/os/PowerManager$WakeLock;
+\Lcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryHealthResult;
+_Lcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryIsPresentResult;
+`Lcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryTechnologyResult;
+_Lcom/fingerprintjs/android/fpjs_pro/raw_signal_providers/battery_status/BatteryVoltageMvResult;
+'Lcom/google/android/gms/stats/WakeLock;
+.Lio/agora/utils2/internal/PowerChangeReceiver;
+lLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryPluggedSourceSignal;
+	LOW_POWER
+max_thermal_status
+, maxThermalStatus=
+maxThermalStatus
+mBatteryPercentage
+min_battery_pct
+minBatteryPct
+misuse_of_power
+Misuse of Power
+&ModerationRuntimeConfig(minBatteryPct=
+mPowerChangeReceiver
+mThe download/install is not allowed, due to the current device state (e.g. low battery, low disk space, ...).
+)must be power of 2 between 2^1 and 2^30: 
+newWakeLock
+oLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryCurrentNowMicroASignal;
+onPowerChange
+onPowerChange() 
+onThermalStatusChanged
+pause_on_battery_saver
+, pauseOnBatterySaver=
+pauseOnBatterySaver
+pause_on_thermal
+, pauseOnThermal=
+pauseOnThermal
+, pauseOnThermalStatus=
+Power_2_Pro
+Power_5
+power64
+Power Ballad
+PowerChangeReceiver
+powered_axis
+Powered by
+Powered by :
+Powered by:
+Powered by Flipkart
+powered_by_juspay
+:PowerManager is null, therefore not creating the WakeLock.
+Power manager unavailable
+POWER_MISUSE
+, power of 2 sample size: 
+], power of two scaled: [
+power_pc
+powerpc
+	powerpc64
+power_pc64
+power_rs
+power_rs64
+power_save_mode
+POWER_SAVE_MODE
+power-saving-mode
+ PRIORITY_BALANCED_POWER_ACCURACY
+PRIORITY_LOW_POWER
+PRIORITY_NO_POWER
+q in FRND App. You can also win! - Best Friends, Power to Girls, Secret Chat - https://frndapp.app.link/sK8Ftq6Kh1
+qLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryTemperatureTenthsCSignal;
+removeThermalStatusListener
+            `requires_battery_not_low`,
+requires_battery_not_low
+, requiresBatteryNotLow=
+                `requires_battery_not_low` INTEGER NOT NULL,
+,,res/drawable/jp_powered_axis_npci_juspay.png
+res/drawable/jp_powered_axis_npci_juspay.png
+res/drawable/jp_powered_axis_npci_juspay.pngPK
+%%res/drawable/jp_powered_axis_npci.png
+res/drawable/jp_powered_axis_npci.png
+res/drawable/jp_powered_axis_npci.pngPK
+  res/drawable/jp_powered_axis.png
+res/drawable/jp_powered_axis.png
+res/drawable/jp_powered_axis.pngPK
+res/drawable/powered_axis.png
+res/drawable/powered_axis.pngPK
+""res/drawable/powered_by_juspay.png
+res/drawable/powered_by_juspay.png
+res/drawable/powered_by_juspay.pngPK
+RuntimeDto(minBatteryPct=
+Runtime(minBatteryPct=
+rx2.io-keep-alive-time
+sActiveWakeLocks
+SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN (
+SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN (SELECT work_spec_id FROM workname WHERE name=?)
+setKeepAliveTime
+setPowerRequirement
+setRequiresBatteryNotLow
+sLcom/fingerprintjs/android/fpjs_pro/api/fetch_visitor_id_request/signals/battery/BatteryChargeCounterMicroAhSignal;
+supercoins_powered_by_flipkart
+%/sys/class/thermal/thermal_zone0/temp
+%/sys/class/thermal/thermal_zone1/temp
+%/sys/class/thermal/thermal_zone3/temp
+%/sys/class/thermal/thermal_zone4/temp
+//sys/devices/virtual/thermal/thermal_zone0/temp
+//sys/devices/virtual/thermal/thermal_zone1/temp
+'/sys/kernel/debug/tegra_thermal/temp_tj
+thermal
+thermal_status
+, thermalStatus=
+Thermal status 
+!This service may contain translations powered by Google. Google disclaims all warranties related to the translations, express or implied, including any warranties of accuracy, reliability, and any implied warranties of merchantability, fitness for a particular purpose and noninfringement.
+>TopicsSyncTask's wakelock was already released due to timeout.
+tv_powered_by
+&Unable to create PowerChangeReceiver, 
+UNKNOWN_BATTERY_PERCENTAGE
+%%Unlimited hosting power of
+UPDATE OR ABORT `WorkSpec` SET `id` = ?,`state` = ?,`worker_class_name` = ?,`input_merger_class_name` = ?,`input` = ?,`output` = ?,`initial_delay` = ?,`interval_duration` = ?,`flex_duration` = ?,`run_attempt_count` = ?,`backoff_policy` = ?,`backoff_delay_duration` = ?,`last_enqueue_time` = ?,`minimum_retention_duration` = ?,`schedule_requested_at` = ?,`run_in_foreground` = ?,`out_of_quota_policy` = ?,`period_count` = ?,`generation` = ?,`next_schedule_time_override` = ?,`next_schedule_time_override_generation` = ?,`stop_reason` = ?,`trace_tag` = ?,`backoff_on_system_interruptions` = ?,`required_network_type` = ?,`required_network_request` = ?,`requires_charging` = ?,`requires_device_idle` = ?,`requires_battery_not_low` = ?,`requires_storage_not_low` = ?,`trigger_content_update_delay` = ?,`trigger_max_content_delay` = ?,`content_uri_triggers` = ? WHERE `id` = ?
++wake:com.google.firebase.iid.WakeLockHolder
+WakeLock
+"WakeLock: context must not be null
+WakeLockManager
+	WakeLocks
+(WakeLock: wakeLockName must not be empty
+&WebSocketKeepAliveWorker UUID is null 
+X-Powered-By

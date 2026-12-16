@@ -1,0 +1,227 @@
+Package: com.dating.for.all
+Version: 2.374.2
+
+--- PERMISSIONS ---
+  android.permission.ACCESS_ADSERVICES_AD_ID
+  android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+  android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE
+  android.permission.ACCESS_ADSERVICES_TOPICS
+  android.permission.ACCESS_COARSE_LOCATION
+  android.permission.ACCESS_FINE_LOCATION
+  android.permission.ACCESS_NETWORK_STATE
+  android.permission.ACCESS_WIFI_STATE
+  android.permission.BLUETOOTH
+  android.permission.BLUETOOTH_CONNECT
+  android.permission.CAMERA
+  android.permission.CHANGE_NETWORK_STATE
+  android.permission.FOREGROUND_SERVICE
+  android.permission.FOREGROUND_SERVICE_CAMERA
+  android.permission.FOREGROUND_SERVICE_DATA_SYNC
+  android.permission.FOREGROUND_SERVICE_MICROPHONE
+  android.permission.FOREGROUND_SERVICE_PHONE_CALL
+  android.permission.GET_TASKS
+  android.permission.INTERNET
+  android.permission.MANAGE_OWN_CALLS
+  android.permission.MODIFY_AUDIO_SETTINGS
+  android.permission.NFC
+  android.permission.POST_NOTIFICATIONS
+  android.permission.READ_BASIC_PHONE_STATE
+  android.permission.READ_CONTACTS
+  android.permission.READ_EXTERNAL_STORAGE
+  android.permission.READ_PHONE_STATE
+  android.permission.RECORD_AUDIO
+  android.permission.SYSTEM_ALERT_WINDOW
+  android.permission.USE_BIOMETRIC
+  android.permission.USE_FINGERPRINT
+  android.permission.USE_FULL_SCREEN_INTENT
+  android.permission.VIBRATE
+  android.permission.WAKE_LOCK
+  android.permission.WRITE_EXTERNAL_STORAGE
+  com.android.vending.BILLING
+  com.android.vending.CHECK_LICENSE
+  com.dating.for.all.BIND_GET_INSTALL_REFERRER_SERVICE
+  com.dating.for.all.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  com.dating.for.all.permission.WRITE_SCHEDULE
+  com.google.android.c2dm.permission.RECEIVE
+  com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+  com.google.android.gms.permission.AD_ID
+  com.google.android.providers.gsf.permission.READ_GSERVICES
+  com.samsung.android.mapsagent.permission.READ_APP_INFO
+  com.truecaller.permission.sdk.internal.read_account_state
+
+--- SERVICES (background execution) ---
+  com.dating.chat.utils.notification.FcmMessageReceiver
+  com.dating.chat.chat.voice.CallService
+  com.dating.chat.chat.video.VideoCallService
+  com.dating.device.notification.TimerNotificationService
+  com.dating.chat.games.superfrnd.base.SuperFrndCallService
+  com.dating.chat.games.superfrnd.base.AudioGameService
+  com.dating.chat.antakshari.AntakshariAudioService
+  com.dating.chat.withdraw.BankDocumentUploadService
+  com.dating.chat.frndlive.moderatedstage.ModAudioService
+  androidx.work.impl.foreground.SystemForegroundService
+  com.google.firebase.components.ComponentDiscoveryService
+  com.google.firebase.sessions.SessionLifecycleService
+  com.google.android.gms.ads.AdService
+  com.google.firebase.messaging.FirebaseMessagingService
+  androidx.camera.core.impl.MetadataHolderService
+  androidx.work.impl.background.systemjob.SystemJobService
+  androidx.room.MultiInstanceInvalidationService
+  androidx.credentials.playservices.CredentialProviderMetadataHolder
+  com.google.android.gms.auth.api.signin.RevocationBoundService
+  com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+  com.google.android.gms.metadata.ModuleDependencies
+  com.google.android.gms.measurement.AppMeasurementService
+  com.google.android.gms.measurement.AppMeasurementJobService
+  io.livekit.android.room.track.screencapture.ScreenCaptureService
+  com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+  com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+  com.dating.transcription.engine.AsrDecodeService
+
+--- RECEIVERS (system-event wakeups) ---
+  com.zoho.livechat.android.NotificationDeleteReceiver
+  com.zoho.salesiqembed.android.TriggerReceiver
+  com.google.firebase.iid.FirebaseInstanceIdReceiver
+  com.otpless.autoread.main.OtplessAutoReadZeroTapReceiver
+  androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+  androidx.work.impl.background.systemalarm.RescheduleReceiver
+  androidx.work.impl.diagnostics.DiagnosticsReceiver
+  in.juspay.hypersmshandler.SmsRetrieverReceiver
+  com.google.android.gms.measurement.AppMeasurementReceiver
+  com.facebook.CurrentAccessTokenExpirationBroadcastReceiver
+  com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver
+  androidx.profileinstaller.ProfileInstallReceiver
+  com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+  com.razorpay.UpiChooserSelectionReceiver
+
+--- ACTIVITIES (foreground UI) ---
+  com.dating.chat.main.ai_companion.AiChatActivity
+  com.dating.chat.main.Profile.customerSupport.CustomerSupportActivity
+  com.dating.chat.main.chat_list.v2.ChatV2RoomActivity
+  com.dating.chat.main.chat_list.v2.media.ChatMediaPickerActivity
+  com.dating.chat.main.chat_list.v2.media.MediaViewerActivity
+  com.dating.chat.main.chat_list.v2.ChatV2BubbleActivity
+  com.dating.chat.mrFRND.ui.MrFrndSingleEventActivity
+  com.facebook.FacebookActivity
+  com.facebook.CustomTabActivity
+  com.dating.chat.onboarding.newFemaleUser.NewFemaleUserOnboardingActivity
+  com.dating.chat.damsharas.endGameSummaryScreen.DamSharasEndGameSummaryActivity
+  com.dating.chat.main.MainActivity
+  com.dating.chat.cardleague.CardLeagueActivity
+  com.dating.chat.frnddit.FrndditActivity
+  com.dating.chat.splash.SplashActivity
+  com.dating.chat.invite.FemaleReferralInviteActivity
+  com.dating.chat.games.loveskool.LoveskoolCelebAcitivty
+  com.dating.chat.onboarding.OnBoardingActivity
+  com.dating.chat.invite.InviteActivity
+  com.dating.chat.voice.VoiceCheckActivity
+  com.dating.chat.qna.QuestionAndAnswersActivity
+  com.dating.chat.userProperties.UserPropertiesActivity
+  com.dating.chat.games.recommended_host.FrndRecommendedHostsActivity
+  com.dating.chat.main.explore.exploreUserProfile.ExploreUserProfileActivity
+  com.dating.chat.utils.FullScreenActivity
+  com.dating.chat.chat.voice.VoiceCallActivity
+  com.dating.chat.main.Profile.ModerationActivity
+  com.dating.chat.main.match.VideoTourActivity
+  com.dating.chat.purchase.PurchaseActivity
+  com.dating.chat.purchase.payment.DodoRedirectHandlerActivity
+  com.dating.chat.purchase.RazorPayActivity
+  com.dating.chat.main.badgeupgrade.BadgeUpgradeActivity
+  com.dating.chat.purchase.LandscapePurchaseActivity
+  com.dating.chat.chat.video.VideoCallActivity
+  com.dating.chat.games.superfrnd.voice.SuperFrndGameActivity
+  com.dating.chat.frndgames.FrndGamesMainActivity
+  com.dating.chat.playground.PlaygroundActivity
+  com.dating.chat.frndgames.call.FrndGamesCallActivity
+  com.dating.chat.games.superfrnd.loveskool.LoveSkoolGameActivity
+  com.dating.chat.games.superfrnd.video.VideoVoiceMatchGameActivity
+  com.dating.chat.main.match.matchV2.MatchActivity
+  com.dating.chat.games.rrcp.RrcpGameActivity
+  com.dating.chat.games.rsp.RspGameActivity
+  com.dating.chat.games.html5.HtmlGameLoaderActivity
+  com.dating.chat.games.html5.HtmlGameOpeningActivity
+  com.dating.chat.main.homev2.all.HomeV2SectionActivity
+  com.dating.chat.main.game.MoreGameActivity
+  com.dating.chat.games.gjb.GjbGameActivity
+  com.dating.chat.games.bjg.BjgGameActivity
+  com.dating.chat.games.mm.MatchMakingGameActivity
+  com.dating.chat.games.mm.video.MatchMakingVideoGameActivity
+  com.dating.chat.games.livestream.LiveStreamActivity
+  com.dating.chat.games.videolivestream.VideoLiveStreamActivity
+  com.dating.chat.onboarding.police.PoliceDeclarationActivity
+  com.dating.chat.onboarding.userUnblock.UserUnBlockActivity
+  com.dating.chat.chat.callRating.CallRatingActivity
+  com.dating.chat.games.onboarding.GameOnboardingActivity
+  com.dating.chat.web.WebActivity
+  com.dating.chat.userProperties.rjProfile.RjProfileActivity
+  com.dating.chat.leaderboard.LeaderBoardActivity
+  com.dating.chat.tasks.TasksActivity
+  com.dating.chat.helper.UniversalVideoPlayerActivity
+  com.dating.chat.games.superfrnd.base.SuperFrndCallActivity
+  com.dating.chat.games.superfrnd.roomBubble.RoomOfflineActivityDialog
+  com.dating.chat.games.superfrnd.roomBubble.RoomJoiningNotAllowedActivityDialog
+  com.dating.chat.games.superfrnd.roomBubble.MinimizedRoomCallActivity
+  com.dating.chat.onboarding.appLanguagePreference.AppLanguagePreferenceActivity
+  com.dating.chat.voice.VoiceReVerificationActivity
+  com.dating.chat.clubs.ClubsActivity
+  com.dating.chat.damsharas.DamSharasActivity
+  com.dating.chat.damsharas.DamSharasRoomActivity
+  com.dating.chat.withdraw.WithdrawScreenVideoPlayerActivity
+  com.dating.chat.withdraw.AddBankDetailsActivity
+  ui.DamSharasGameAppActivity
+  com.dating.chat.stories.upload.mediaSelection.StoriesGalleryActivity
+  com.dating.chat.stories.upload.editStories.StoriesMediaEditActivity
+  com.zoho.livechat.android.ui.activities.ChatActivity
+  com.dating.chat.antakshari.presentation.ui.AntakshariRoomActivity
+  com.dating.chat.circle.presentation.ui.CircleActivity
+  com.dating.chat.main.gold.GoldActivity
+  com.zoho.livechat.android.modules.common.ui.activities.PreChatFormActivity
+  com.zoho.livechat.android.modules.messages.ui.activities.MobilistenImageViewerActivity
+  com.zoho.livechat.android.modules.common.ui.activities.SalesIQActivity
+  com.zoho.livechat.android.ui.activities.ArticlesActivity
+  com.zoho.livechat.android.ViewBotCardImageActivity
+  com.zoho.livechat.android.modules.notifications.ui.activities.NotificationReceiverActivity
+  com.google.android.gms.ads.AdActivity
+  com.google.android.gms.ads.OutOfContextTestingActivity
+  com.google.android.gms.ads.NotificationHandlerActivity
+  in.juspay.hypernfc.NfcActivity
+  com.cashfree.pg.ui.hidden.checkout.CashfreeNativeCheckoutActivity
+  com.cashfree.pg.ui.hidden.seamless.CFDropSeamlessActivity
+  com.cashfree.pg.core.api.ui.CFCoreUPIPaymentActivity
+  com.cashfree.pg.core.api.ui.CFCoreModalActivity
+  com.cashfree.pg.core.api.ui.CashfreeCoreNativeVerificationActivity
+  com.cashfree.pg.core.api.ui.CashfreeSubscriptionVerificationActivity
+  com.cashfree.pg.core.api.ui.CashfreeSubscriptionCheckoutActivity
+  com.cashfree.pg.core.api.ui.CFSubsCoreUpiPaymentActivity
+  com.cashfree.pg.core.api.ui.CFSubsCoreModalActivity
+  com.cashfree.pg.core.api.ui.CashfreeWebCheckoutActivity
+  in.juspay.hypersdk.core.CustomtabActivity
+  in.juspay.hypersdk.core.CustomtabResult
+  in.juspay.hypersdk.core.RedirectResponseActivity
+  com.google.android.play.core.hsdp.service.HsdpShimActivity
+  com.facebook.CustomTabMainActivity
+  com.facebook.ads.AudienceNetworkActivity
+  com.android.billingclient.api.ProxyBillingActivity
+  com.android.billingclient.api.ProxyBillingActivityV2
+  androidx.credentials.playservices.HiddenActivity
+  com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+  com.google.android.gms.common.api.GoogleApiActivity
+  com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+  com.razorpay.DeeplinkActivity
+
+--- SDK / AD-TRACKING INVENTORY (string evidence, base.apk) ---
+  com.truecaller : 226 occurrences
+  com.facebook.ads : 223 occurrences
+  com.google.android.gms.ads : 982 occurrences
+  com.appsflyer : 717 occurrences
+  clevertap : 4 occurrences
+  com.zoho : 1099 occurrences
+  com.otpless : 157 occurrences
+  in.juspay : 725 occurrences
+  com.cashfree : 835 occurrences
+  com.razorpay : 263 occurrences
+  agora : 1381 occurrences
+  livekit : 551 occurrences
+  tensorflowlite : 12 occurrences
+  sentry : 5 occurrences
+  crashlytics : 91 occurrences

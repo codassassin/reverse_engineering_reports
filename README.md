@@ -17,6 +17,7 @@ The goal is to make application behavior easier to examine and discuss: document
 | [NetMirror](applications/netmirror/) | `com.streamhub.streamhub_app` | [HTML report](applications/netmirror/report.html) | [Manifest findings](applications/netmirror/manifest_findings.txt) · [Dark-pattern string leads](applications/netmirror/dark_patterns.txt) · [Power-related string leads](applications/netmirror/power_findings.txt) · [APK hashes](applications/netmirror/artifacts.sha256) |
 | [MiChat](applications/michat/) | `com.michatapp.im` | [HTML report](applications/michat/report.html) | [Manifest findings](applications/michat/manifest_findings.txt) · [Dark-pattern string leads](applications/michat/dark_patterns.txt) · [Power-related string leads](applications/michat/power_findings.txt) · [APK hashes](applications/michat/artifacts.sha256) |
 | [Dostt](applications/dostt/) | `live.friend.dostt` | [HTML report](applications/dostt/report.html) | [Manifest findings](applications/dostt/manifest_findings.txt) · [Dark-pattern string leads](applications/dostt/dark_patterns.txt) · [Power-related string leads](applications/dostt/power_findings.txt) · [APK hashes](applications/dostt/artifacts.sha256) |
+| [FRND](applications/frnd/) | `com.dating.for.all` | [HTML report](applications/frnd/report.html) | [Manifest findings](applications/frnd/manifest_findings.txt) · [Dark-pattern string leads](applications/frnd/dark_patterns.txt) · [Power-related string leads](applications/frnd/power_findings.txt) · [APK hashes](applications/frnd/artifacts.sha256) |
 
 Reports and supporting artifacts may evolve as analysis is reviewed. Read each report's methodology and limitations before relying on an individual conclusion.
 
@@ -79,7 +80,8 @@ See [docs/evidence-classification.md](docs/evidence-classification.md) for the r
     ├── netmirror/
     ├── chillchat/
     ├── michat/
-    └── dostt/
+    ├── dostt/
+    └── frnd/
 ```
 
 ## Contributing
