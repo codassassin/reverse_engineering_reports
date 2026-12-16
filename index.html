@@ -34,14 +34,19 @@ function setupVisitorCounter(){
  if(!/^[a-z0-9-]+$/i.test(code)){state.textContent='Visitor counter configuration is invalid';return;}
  const endpoint='https://'+code+'.goatcounter.com';
  const tracker=document.createElement('script');
- tracker.async=true;tracker.src='https://gc.zgo.at/count.js';tracker.dataset.goatcounter=endpoint+'/count';
- tracker.onload=()=>{state.textContent='Counting visits · privacy-friendly analytics';};
+ tracker.async=true;
+ tracker.src='https://gc.zgo.at/count.js';
+ tracker.dataset.goatcounter=endpoint+'/count';
+ tracker.onload=()=>{
+  if(window.goatcounter&&typeof window.goatcounter.visit_count==='function'){
+   window.goatcounter.visit_count({append:'#visitor-count',path:'TOTAL',no_branding:true});
+   state.textContent='Total visits · privacy-friendly analytics';
+  }else{
+   state.textContent='Analytics loaded, but the visitor count is not available yet';
+  }
+ };
  tracker.onerror=()=>{state.textContent='Analytics service could not be reached';};
  document.head.appendChild(tracker);
- fetch(endpoint+'/counter//.json',{cache:'no-store'})
-  .then(r=>{if(!r.ok)throw Error('Counter unavailable');return r.json();})
-  .then(v=>{count.textContent=v.count||'0';state.textContent='Total unique visits';})
-  .catch(()=>{count.textContent='—';state.textContent='Enable public visitor counts in GoatCounter site settings';});
 }
 
 function load(){fetch('./data/research_statistics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('data missing');return r.json()}).then(async d=>{data=d;data.applications=await Promise.all(data.applications.map(async a=>{try{let r=await fetch('https://raw.githubusercontent.com/codassassin/reverse_engineering_reports/master/'+a.report);if(!r.ok)return a;let doc=new DOMParser().parseFromString(await r.text(),'text/html'),title=doc.querySelector('title')?.textContent||a.slug,h=[...doc.querySelectorAll('h2')].find(x=>/executive summary/i.test(x.textContent));return {...a,name:doc.querySelector('.header-box > div[style*="font-size: 18px"]')?.textContent?.trim()||title.split(/\s+[—|–-]\s+/)[0],summary:h?.nextElementSibling?.textContent?.trim()||''}}catch{return a}}));draw();$('search').addEventListener('input',render);$('sort').addEventListener('change',render)}).catch(e=>{$('cards').innerHTML='<div class="empty">Unable to load research data. Refresh the page later.</div>'})}setupVisitorCounter();
