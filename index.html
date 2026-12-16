@@ -33,16 +33,15 @@ function setupVisitorCounter(){
  if(!code){state.textContent='Analytics setup pending · configure analytics-config.js';return;}
  if(!/^[a-z0-9-]+$/i.test(code)){state.textContent='Visitor counter configuration is invalid';return;}
  const endpoint='https://'+code+'.goatcounter.com';
- // Use the site's own page to send a tracking pixel. This avoids loading
- // GoatCounter's separately hosted gc.zgo.at/count.js script.
+ // Aggregate all pages under "/" so the public counter represents the whole site.
  const pixel=new Image();
- pixel.referrerPolicy='strict-origin-when-cross-origin';
- pixel.src=endpoint+'/count?p='+encodeURIComponent(location.pathname)+'&t='+encodeURIComponent(document.title)+'&r='+encodeURIComponent(document.referrer||'');
- pixel.onerror=()=>{state.textContent='Could not send visit to analytics service';};
- fetch(endpoint+'/counter/TOTAL.json',{mode:'cors',cache:'no-store'})
+ pixel.onload=()=>{state.textContent='Visit recorded · refreshing total';};
+ pixel.onerror=()=>{state.textContent='Tracking pixel was blocked by the browser or network';};
+ pixel.src=endpoint+'/count?p=%2F&rnd='+Date.now();
+ fetch(endpoint+'/counter//.json',{mode:'cors',cache:'no-store'})
   .then(r=>{if(!r.ok)throw Error('Counter unavailable');return r.json();})
-  .then(v=>{count.textContent=v.count||'0';state.textContent='Total pageviews · privacy-friendly analytics';})
-  .catch(()=>{state.textContent='Visit tracking enabled · public count unavailable';});
+  .then(v=>{count.textContent=v.count||'0';state.textContent='Total website pageviews';})
+  .catch(()=>{state.textContent='Visit tracking available · public count could not be loaded';});
 }
 
 function load(){fetch('./data/research_statistics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('data missing');return r.json()}).then(async d=>{data=d;data.applications=await Promise.all(data.applications.map(async a=>{try{let r=await fetch('https://raw.githubusercontent.com/codassassin/reverse_engineering_reports/master/'+a.report);if(!r.ok)return a;let doc=new DOMParser().parseFromString(await r.text(),'text/html'),title=doc.querySelector('title')?.textContent||a.slug,h=[...doc.querySelectorAll('h2')].find(x=>/executive summary/i.test(x.textContent));return {...a,name:doc.querySelector('.header-box > div[style*="font-size: 18px"]')?.textContent?.trim()||title.split(/\s+[—|–-]\s+/)[0],summary:h?.nextElementSibling?.textContent?.trim()||''}}catch{return a}}));draw();$('search').addEventListener('input',render);$('sort').addEventListener('change',render)}).catch(e=>{$('cards').innerHTML='<div class="empty">Unable to load research data. Refresh the page later.</div>'})}setupVisitorCounter();
