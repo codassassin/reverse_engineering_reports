@@ -1,0 +1,1505 @@
+$$com_facebook_button_background_color
+$$design_dark_default_color_background
+$$m3_sys_color_dynamic_dark_background
+$$m3_textfield_filled_background_color
+$$paused_in_debugger_dialog_background
+$$sentry_oval_button_ripple_background
+$Background event processing time, ms
+$) but did not provide ForegroundInfo
+$design_dark_default_color_background
+$Failed to acquire proximity wakelock
+$Failed to release proximity wakelock
+$getBackgroundModeEnabled$annotations
+$isChargingBatteryPercentageThreshold
+$Lapp/notifee/core/ForegroundService;
+$m3_sys_color_dynamic_dark_background
+$m3_textfield_filled_background_color
+$Mandatory param "background" missing
+$MaterialCardView_cardForegroundColor
+$pageBackgroundColor
+00abc_background_cache_hint_selector_material_dark
+00apps_dostt_assets_images_dostt_purple_background
+00apps_dostt_assets_images_dostt_update_background
+00res/anim/rns_ios_from_right_background_close.xml
+00res/anim/rns_ios_from_right_foreground_close.xml
+00res/color/abc_hint_foreground_material_light.xml
+00swipeRefreshLayoutProgressSpinnerBackgroundColor
+0abc_background_cache_hint_selector_material_dark
+0android.permission.FOREGROUND_SERVICE_MICROPHONE
+0com.supersami.foregroundservice.service_run_task
+0Core_GlobalAppStateNotifier onAppBackground() : 
+0Core_GlobalAppStateNotifier onAppForeground() : 
+0ForegroundLinearLayout_android_foregroundGravity
+0swipeRefreshLayoutProgressSpinnerBackgroundColor
+0You must call this method on a background thread
+11abc_background_cache_hint_selector_material_light
+11abc_list_selector_background_transition_holo_dark
+11apps_dostt_assets_images_paymentgatewaybackground
+11com_facebook_button_send_background_color_pressed
+11res/color/m3_button_background_color_selector.xml
+11res/color/m3_button_foreground_color_selector.xml
+11res/color/m3_navigation_item_background_color.xml
+11res/color-v31/m3_dynamic_dark_hint_foreground.xml
+1abc_background_cache_hint_selector_material_light
+1abc_list_selector_background_transition_holo_dark
+1AppCompatTheme_selectableItemBackgroundBorderless
+1BatteryHighThresholds(batteryPercentageThreshold=
+1com.samsung.android.sm.battery.ui.BatteryActivity
+1com.samsung.android.sm.ui.battery.BatteryActivity
+1Connecting to the background licensing service...
+1Core_ReportsManager backgroundSync() : SyncType: 
+1Failed to start the expo-video foreground service
+1Failed to stop keep call alive foreground service
+1ForegroundService: Notification config is invalid
+1InApp_10.3.0_InAppController onAppBackground() : 
+1Proximity wakelock ACQUIRED (screen off near ear)
+22abc_list_selector_background_transition_holo_light
+22res/color/m3_textfield_filled_background_color.xml
+2abc_list_selector_background_transition_holo_light
+2An error occurred while executing doInBackground()
+2App backgrounded, failed to update data. Message: 
+2App foregrounded, failed to update data. Message: 
+2com.google.firebase.perf.TraceEventCountBackground
+2com.google.firebase.perf.TraceEventCountForeground
+2com.supersami.foregroundservice.notification_color
+2Failed to start keep call alive foreground service
+2foregroundUpdater.setFor
+2measurement.sgtm.client.upload_on_backgrounded.dev
+2measurement.sgtm.upload.min_delay_after_background
+2mtrl_textinput_filled_box_default_background_color
+2Not authorized to use background location services
+33apps_dostt_assets_images_background_gradient_footer
+33res/color/m3_fab_efab_background_color_selector.xml
+33res/color/m3_fab_efab_foreground_color_selector.xml
+33res/color/m3_timepicker_button_background_color.xml
+33res/color/material_timepicker_button_background.xml
+33res/color/mtrl_navigation_item_background_color.xml
+3 doWork() : Scheduling background sync if required.
+3Lcom/supersami/foregroundservice/ForegroundService;
+3MaterialAutoCompleteTextView_dropDownBackgroundTint
+44notification_material_background_media_default_color
+44res/color/m3_timepicker_display_background_color.xml
+4android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+4androidx.camera.camera2.pipe.core.WakeLock$release$2
+4BatteryAverageThresholds(batteryPercentageThreshold=
+4com.asus.mobilemanager.powersaver.PowerSaverSettings
+4com.google.firebase.iid.WakeLockHolder.wakefulintent
+4com.google.firebase.perf.NetworkEventCountBackground
+4com.google.firebase.perf.NetworkEventCountForeground
+4common_google_signin_btn_icon_dark_normal_background
+4common_google_signin_btn_text_dark_normal_background
+4InApp_10.3.0_InAppModuleManager onAppBackground() : 
+4notification_material_background_media_default_color
+4Shows when audio is being recorded in the background
+5android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS
+5android.settings.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+5Cannot set popup background for MODE_DIALOG, ignoring
+5common_google_signin_btn_icon_light_normal_background
+5common_google_signin_btn_text_light_normal_background
+5Core_ReportsManager setupForegroundPeriodicFlush() : 
+5Lcom/supersami/foregroundservice/ForegroundService$a;
+5Must be called on a background thread, was called on 
+5ReactInstanceManager.createReactContextInBackground()
+66res/color/m3_text_button_background_color_selector.xml
+66res/color/m3_text_button_foreground_color_selector.xml
+6androidx.work.CoroutineWorker$getForegroundInfoAsync$1
+6BatteryExcellentThresholds(batteryPercentageThreshold=
+6Core_LifecycleManager removeAllBackgroundListeners(): 
+6Failed to execute task CaptureStrategy.runInBackground
+6ForegroundService: Foreground service failed to start.
+6getNativeContainerBackgroundColor()Ljava/lang/Integer;
+6 handleBackgroundImageForResizeableNudge() : completed
+6hidesSharedBackground prop is not available on Android
+6measurement.config.bundle_for_all_apps_on_backgrounded
+6measurement.config.notify_trigger_uris_on_backgrounded
+6[module] stopBackgroundTask: Failed to start service: 
+6[notifications] clearAnchor: foreground anchor cleared
+6[service] registerCall: Starting foreground for call: 
+7androidx.work.impl.background.systemalarm.UpdateProxies
+7App backgrounded, but local SessionData not initialized
+7App foregrounded, but local SessionData not initialized
+7Invalid app start data: app not launched in foreground.
+7Landroid/app/ForegroundServiceStartNotAllowedException;
+7Landroidx/work/impl/foreground/SystemForegroundService;
+7Lcom/blinkit/droiddex/battery/models/BatteryThresholds;
+7Lcom/supersami/foregroundservice/ForegroundServiceTask;
+7[module] startBackgroundTask: Failed to start service: 
+7[notifications] commitAnchor: foreground anchor is now 
+7ReactInstanceManager.recreateReactContextInBackground()
+7[service] repromoteForegroundIfNeeded: Re-anchoring to 
+8battery optimization settings is not available on device
+8CameraSessionConfiguration(allowBackgroundAudioPlayback=
+8com.coloros.powermanager.fuelgaue.PowerSaverModeActivity
+8Landroid/os/PowerManager$OnThermalStatusChangedListener;
+8material_personalized_color_text_hint_foreground_inverse
+8[module] startCall: Failed to start foreground service: 
+8VIDEO_DEVICE_NOT_AVAILABLE_WITH_MULTIPLE_FOREGROUND_APPS
+99apps_dostt_src_features_aichat_assets_ai_agent_background
+99apps_dostt_src_features_aichat_assets_aichattabbackground
+9androidx.camera.camera2.pipe.core.WakeLock$startTimeout$1
+9com.android.vending.licensing.IBackgroundLicensingService
+9com.coloros.powermanager.fuelgaue.PowerUsageModelActivity
+9com.supersami.foregroundservice.notification_channel_name
+9Landroidx/work/impl/foreground/SystemForegroundService$a;
+9Landroidx/work/impl/foreground/SystemForegroundService$b;
+9()Lcom/blinkit/droiddex/battery/models/BatteryThresholds;
+9Lcom/supersami/foregroundservice/ForegroundServiceModule;
+9measurement.rb.attribution.service.bundle_on_backgrounded
+9Synchronous send timed out, continuing in the background.
+ABackground licensing service does not support full license check.
+''abc_action_bar_item_background_material
+'abc_action_bar_item_background_material
+abc_cab_background_internal_bg
+abc_cab_background_top_material
+!abc_cab_background_top_mtrl_alpha
+abc_control_background_material
+abc_dialog_material_background
+!!abc_hint_foreground_material_dark
+!abc_hint_foreground_material_dark
+""abc_hint_foreground_material_light
+"abc_hint_foreground_material_light
+abc_item_background_holo_dark
+abc_item_background_holo_light
+abc_popup_background_mtrl_mult
+,,abc_seekbar_track_background_height_material
+,abc_seekbar_track_background_height_material
+))abc_spinner_textfield_background_material
+)abc_spinner_textfield_background_material
+  --accent-background: please set the 'react-native' -> ' but this module could not be found.Couldn't find a LinkingContext context./md5WithRSAEncryptionSettingsRequestModeEnumeric-0-circle-outline?anon_0_reconnectFast, type-safe native modules for React Native with statically compiled JSI bindings./pad-nopaddingHorizontal prop cannot be toggled, you can use a key on FlashList to recreate it./rabbit-legacyInterceptorReqResOrderingetPrimeWeChat session with AI Dostt is currently unavailable, please try
+  --accent-foreground: pub: has declined your requestCallbacksAfrica/Maputo|Matola|Nampula|Beiraised_ticket_tab-pluseExpertRealtimeStatuseFetchLanguagestureDetectorBridgetDefaultThresholdsourceMappingURL not foundMathOperationsmiddotseqprimessagePrototypeviewHoverEnter PAN NumberCircleEighttp://ip-api.com/jsonIdprocessShadowOffsetCaptioningetSameObject cachess-kingetInAppClickDataJsonboardingVersionRNSVGEllipse Path 1UttarakhandlePromise constructor's argument is not a function AddToFavouriteBannerTsx4(){const{interpolateColor,addedProgress,buttonText,buttonTextAdded}=this.__closure;const color=interpolateColor(addedProgress.value,[0,1],[buttonText,buttonTextAdded]);return{color:color};}MOE_INAPP_SCREEN_NAMESSAGINGOPERATIONVALUES_PROCESS_RESULTireact.strict_model/mtlocalstorage-tank-outlinegetInteractionCountForNavigation dispatch to screen to get rid of this error.sentry-react-native-unmask:not(.sentry-react-native-mask *) > *iso-2022-cn-extendAppSetupLoadingScreen Recording
+!access$getBackgroundDispatcher$cp
+!access$getBatteryStatusFromIntent
+%access$getSBackgroundTaskConsumers$cp
+access$isInForeground$p
+access$sendPowerModeEvent
+%access$setSBackgroundTaskConsumers$cp
+ACCESS_BACKGROUND_LOCATION
+Acom.evenwell.powersaving.g3.exception.PowerSaverExceptionActivity
+- A compiler tries to "inline" JSX instead of using the runtime.A dehydrated suspense component was completed without a hydrated node. This is probably a bug in React.A promise cannot be resolved with itself.A shutdown LoggerProvider cannot provide a LoggerA shutdown MeterProvider cannot provide a MeterAIChatUserGuidelinesModalvalidateAbortSignal.any requires every item to be an AbortSignal.timeout requires a number.Accept button pressedAccount SettingsAccountPrivacyScreenAccumulated items must not be null or undefined.hasOrAddIconButtonAeAggressive device detected, implementing additional error handling permissions: An error occurred while reading an observableAn error occurred while updating interests. Please try again.An iterable object provided no iterator.next() did not return an objectAn object is not an iterable. This error is likely caused by a bug in React. Please file an issue.AnimatedInterpolationAnimatedMultiplicationAnimatedScrollViewWithOrWithoutInvertedRefreshControlApp Check debug token:App services initialization failed:App version changedAppContainerAppContentAppFeedbackScreenAppLaunchEffectsAppNavigatorAppStoreProviderAppleWebKit\/(\d+)\.(\w+)$AppsFlyer user anonymizedAppsFlyer user de-anonymizedAppsFlyerConstantsparseXhrUrlArgument must be a BufferArgument type: string expectedAssistantAudioDeviceModuleEvents: native module not availableAudioLevel$TypeAudioRecordTimerAuth hydration failed:Auto OTP login successful, user authenticated, auto generated firebase id token, Firebase ID token: Auto login verification failed:Auto-fetched OTP using DetectOTP: Auto-recovery failed:Auto-refreshing host feed...AvatarTextBLockedBanModalBRRendererparseBackgroundSizeCSSStringet AlertBad iterationsBad object
+Acquiring wakelock 
+ActionBar_background
+ ActionBarBackgroundDrawable.java
+ActionBar_backgroundSplit
+ActionBar_backgroundStacked
+actionBarItemBackground
+actionModeBackground
+ActionMode_background
+ActionMode_backgroundSplit
+actionModeSplitBackground
+ACTION_START_FOREGROUND
+ACTION_STOP_FOREGROUND
+, activityBackgroundColor=
+ACTIVITY_ENTERS_BACKGROUND
+ACTIVITY_ENTERS_FOREGROUND
+addBackgroundTaskConsumer
+addThermalStatusListener
+allowBackgroundAudioPlayback
+allowsBackgroundRecording
+<although theyfollowed by amore powerfulresulted in aUniversity ofHowever, manythe presidentHowever, someis thought tountil the endwas announcedare importantalso includes><input type=the center of DO NOT ALTERused to referthemes/?sort=that had beenthe basis forhas developedin the summercomparativelydescribed thesuch as thosethe resultingis impossiblevarious otherSouth Africanhave the sameeffectivenessin which case; text-align:structure and; background:regarding thesupported theis also knownstyle="marginincluding thebahasa Melayunorsk bokm
+Ameasurement.client.sessions.enable_pause_engagement_in_background
+!android_background_activity_names
+,android.intent.action.ACTION_POWER_CONNECTED
+/android.intent.action.ACTION_POWER_DISCONNECTED
+%android.intent.action.BATTERY_CHANGED
+!android.intent.action.BATTERY_LOW
+"android.intent.action.BATTERY_OKAY
+'android.intent.action.QUICKBOOT_POWERON
+)android.os.action.POWER_SAVE_MODE_CHANGED
+-android.permission.ACCESS_BACKGROUND_LOCATION
+*android.permission.BODY_SENSORS_BACKGROUND
+%android.permission.FOREGROUND_SERVICE
+,android.permission.FOREGROUND_SERVICE_CAMERA
+.android.permission.FOREGROUND_SERVICE_LOCATION
+(android_task_executor_keep_alive_seconds
+(androidx.contentpager.content.wakelockid
+androidx.content.wakelockid
+:androidx.work.impl.utils.WorkForegroundKt$workForeground$2
+(An error occurred getting battery state.
+anr_background
+anr_foreground
+app_background
+APP_BACKGROUND
+AppBackgroundData.kt
+app_backgrounded
+App backgrounded on 
+APP_BACKGROUND_FALLBACK
+ AppBackgroundListenerInternal.kt
+AppBackgroundListener.kt
+APP_BACKGROUND_PERIODIC_FLUSH
+AppBarLayout_android_background
+ AppBarLayout_statusBarForeground
+AppCompatBackgroundHelper.java
+!!appcompat_dialog_background_inset
+!appcompat_dialog_background_inset
+&AppCompatTheme_actionBarItemBackground
+#AppCompatTheme_actionModeBackground
+(AppCompatTheme_actionModeSplitBackground
+&AppCompatTheme_colorBackgroundFloating
+ AppCompatTheme_controlBackground
+!AppCompatTheme_editTextBackground
+,AppCompatTheme_listChoiceBackgroundIndicator
+AppCompatTheme_panelBackground
+'AppCompatTheme_selectableItemBackground
+%AppCompatTheme_tooltipForegroundColor
+%AppCompatTheme_tooltipFrameBackground
+APP_FOREGROUND
+App foregrounded on 
+APP_FOREGROUND_PERIODIC_FLUSH
+app_in_background
+-Application backgrounded at: timestamp_millis
+#Application going to the background
+(app.notifee.core.ForegroundService.START
+'app.notifee.core.ForegroundService.STOP
+,app.notifee.foreground-service-headless-task
+app_screen_background
+..apps_dostt_assets_images_background_green_glow
+//apps_dostt_assets_images_feature_sdt_background
+;;apps_dostt_src_features_widgets_assets_common_backgroundday
+==apps_dostt_src_features_widgets_assets_common_backgroundnight
+APP_STATE_BACKGROUND
+AquaPowerM
+asForegroundService
+assignBoxBackgroundByMode
+`Attempted to get ShapeAppearanceModel from a MaterialButton which has an overwritten background.
+^Attempted to set ShapeAppearanceModel on a MaterialButton which has an overwritten background.
+**autofill_inline_suggestion_chip_background
+autoManageModelOnBackground
+, background=
+background
+	Background: 
+Background
+Background 
+BACKGROUND
+BackgroundAlpha
+background-anr
+Background ANR
+BackgroundBlurFactory.kt
+BackgroundBlurHeavy
+BackgroundBlurLight
+BackgroundBlurMedium
+background-clip:
+background-color
+background-color:
+, backgroundColor=
+backgroundColor
+Background(color=
+BackgroundColor
+&Background color has not been defined.
+Background color not defined.
+  background-color: rgba(0, 0, 0, 0.05);
+    background-color: var(--overlay-color);
+backgroundDispatcher
+BackgroundDrawable.kt
+backgrounded
+Background execution failure.
+backgroundExecutor
+BackgroundExecutor.java
+backgroundExecutorService
+!!background_floating_material_dark
+!background_floating_material_dark
+""background_floating_material_light
+"background_floating_material_light
+backgroundGradient
+backgroundImage
+BackgroundImage
+backgroundImageBitmap
+BackgroundImageDrawable.kt
+BackgroundImageLayer.kt
+  background-image: repeating-linear-gradient(
+backgroundImageUrlString
+BackgroundInitializer.java
+backgroundInsetBottom
+backgroundInsetEnd
+backgroundInsetStart
+backgroundInsetTop
+Background.java
+Background.kt
+!backgroundLicensingServiceEnabled
+(Background location notification channel
+background_material_dark
+background_material_light
+!, backgroundModeDataSyncInterval=
+backgroundModeEnabled
+  background: none;
+backgroundOverlayColorAlpha
+backgroundPaint
+backgroundPaint$delegate
+!backgroundPaint_delegate$lambda$9
+backgroundParams
+backgroundPosition
+BackgroundPosition
+BackgroundPosition.kt
+BackgroundPoster.java
+BackgroundPriorityRunnable.java
+  --background: pushProviderName=ReactNativeBlobUtilStreamVideoReactNative_PIP_CHANGE_EVENT_ABORT_ERR_BAD_OPTION_VALUEurope/Brussels CET METRIC_DOTNET_ASSEMBLY_COUNThe package 'react-native-cashfree-pg-api' doesn't seem to be linked. Make sure: 
++BackgroundRemoteNotificationTaskConsumer.kt
+backgroundRepeat
+BackgroundRepeat
+BackgroundRepeat.kt
+backgroundRunner
+'BACKGROUND_SERVICE_INTERFACE_CLASS_NAME
+backgroundSize
+BackgroundSize
+BackgroundSize.kt
+backgroundSplit
+backgroundStacked
+BackgroundStyleApplicator.kt
+BACKGROUND_SYNC_RETRY
+)Background task failed with a throwable: 
+BackgroundThreadHandoffProducer
+!BackgroundThreadStateHandler.java
+, backgroundTime=
+backgroundTime
+backgroundTimer
+BackgroundTimerModule.java
+BackgroundTimerPackage.java
+backgroundTimer.timeout
+backgroundTint
+backgroundTintMode
+  background: transparent;
+  background: var(--actor-background, var(--background));
+  background: var(--actor-hover-background, var(--background));
+  background: var(--button-background, var(--background));
+  background: var(--button-hover-background, var(--background));
+  background: var(--button-primary-background, var(--accent-background));
+  background: var(--button-primary-hover-background, var(--accent-background));
+  background: var(--dialog-background, var(--background));
+  background: var(--success-background, var(--background));
+&background work completed successfully
+#background work failed with error: 
+Badge_backgroundColor
+BALANCED_POWER_ACCURACY
+**Base.DialogWindowTitleBackground.AppCompat
+*Base_DialogWindowTitleBackground_AppCompat
+!BaseFocusedStateStyle(background=
+, battery=
+battery
+BATTERY
+BATTERY_CHANGED
+), BatteryChargingProxy (
+BatteryChargingProxy
+batteryChargingStateReceiver
+batteryChargingTracker
+BatteryChargingTracker.kt
+BatteryChrgTracker
+BatteryData(level=
+BatteryDetailedMetrics.kt
+(BatteryDetailedMetrics(performanceLevel=
+BATTERY_ERROR
+battery_level
+batteryLevel
+BATTERY_LEVEL
+BatteryNotLowProxy
+batteryNotLowTracker
+BatteryNotLowTracker
+BatteryNotLowTracker.kt
+, batteryPercentage=
+batteryPercentage
+batteryPercentageThreshold
+BatteryPerformanceManager.kt
+/BatteryRawPerformanceMetrics(batteryPercentage=
+BatteryRawPerformanceMetrics.kt
+batteryState
+BATTERY_STATE
+, batteryStatus=
+batteryStatus
+battery_temperature
+BatteryThresholds(excellent=
+BatteryThresholds.kt
+ batteryVelocity
+, batteryVelocity=
+batteryVelocity
+BCAMPAIGNS_CORE_1.6.0_UniversalLinkClickHandler onAppBackground(): 
+B()Lcom/blinkit/droiddex/battery/models/BatteryExcellentThresholds;
+BLcom/blinkit/droiddex/battery/models/BatteryRawPerformanceMetrics;
+BLorg/apache/commons/lang3/concurrent/MultiBackgroundInitializer$1;
+bLorg/apache/commons/lang3/concurrent/MultiBackgroundInitializer$MultiBackgroundInitializerResults;
+blurBackground
+B[module] displayIncomingCall: Failed to start foreground service: 
+<body starting withincreasingly the fact thatdiscussion ofmiddle of thean individualdifficult to point of viewhomosexualityacceptance of</span></div>manufacturersorigin of thecommonly usedimportance ofdenominationsbackground: #length of thedeterminationa significant" border="0">revolutionaryprinciples ofis consideredwas developedIndo-Europeanvulnerable toproponents ofare sometimescloser to theNew York City name="searchattributed tocourse of themathematicianby the end ofat the end of" border="0" technological.removeClass(branch of theevidence that![endif]-->
+bootsplash_background
+bootSplashBackground
+BottomAppBar_backgroundTint
+)BottomSheetBehavior_Layout_backgroundTint
+boxBackground
+boxBackgroundApplied
+boxBackgroundColor
+BOX_BACKGROUND_FILLED
+boxBackgroundMode
+BOX_BACKGROUND_NONE
+BOX_BACKGROUND_OUTLINE
+BProximity wakelock init failed (may be unsupported on this device)
+((bright_foreground_disabled_material_dark
+(bright_foreground_disabled_material_dark
+))bright_foreground_disabled_material_light
+)bright_foreground_disabled_material_light
+''bright_foreground_inverse_material_dark
+'bright_foreground_inverse_material_dark
+((bright_foreground_inverse_material_light
+(bright_foreground_inverse_material_light
+bright_foreground_material_dark
+  bright_foreground_material_light
+ bright_foreground_material_light
+buttonBackgroundColor
+calculateBoxBackgroundColor
+"CallableBackgroundInitializer.java
+Calling play() omitted due to COMMAND_PLAY_PAUSE not being available. If this play command has started the service for instance for playback resumption, this may prevent the service from being started into the foreground.
+#callStatsBackground background call
+Calls to setForegroundAsync() must complete before a ListenableWorker signals completion of work by returning an instance of Result.
+&camerax.core.thread.backgroundExecutor
+canDownloadInBackground
+?Cannot log screen view event when the app is in the background.
+CaptureStrategy.runInBackground
+cardBackgroundColor
+cardForegroundColor
+CardView_cardBackgroundColor
+cardview_dark_background
+cardview_light_background
+catalyst_logbox_background
+catalyst_performance_background
+catalyst_redbox_background
+Ccom.google.firebase.perf.SessionsMemoryCaptureFrequencyBackgroundMs
+Ccom.google.firebase.perf.SessionsMemoryCaptureFrequencyForegroundMs
+cCore_ReportsManager backgroundSync() : app is in foreground, background sync execution not required
+CCore_SessionHandler onEventTracked() : App is in foreground, return
+chipBackgroundColor
+Chip_chipBackgroundColor
+clockFaceBackgroundColor
+&ClockFaceView_clockFaceBackgroundColor
+CLorg/apache/commons/lang3/concurrent/CallableBackgroundInitializer;
+CMD_BACKGROUND_COLOR
+coincide with thetwo-thirds of theDuring this time,during the periodannounced that hethe internationaland more recentlybelieved that theconsciousness andformerly known assurrounded by thefirst appeared inoccasionally usedposition:absolute;" target="_blank" position:relative;text-align:center;jax/libs/jquery/1.background-color:#type="application/anguage" content="<meta http-equiv="Privacy Policy</a>e("%3Cscript src='" target="_blank">On the other hand,.jpg|thumb|right|2</div><div class="<div style="float:nineteenth century</body>
+colorBackgroundFloating
+colorOnBackground
+  color: var(--actor-color, var(--foreground));
+  color: var(--button-color, var(--foreground));
+  color: var(--button-primary-color, var(--accent-foreground));
+  color: var(--button-primary-hover-color, var(--accent-foreground));
+  color: var(--dialog-color, var(--foreground));
+:com.coloros.powermanager.fuelgaue.PowerConsumptionActivity
+com.evenwell.powersaving.g3
+##com_facebook_auth_dialog_background
+**com_facebook_auth_dialog_cancel_background
+**com_facebook_auth_dialog_header_background
+com_facebook_button_background
+--com_facebook_button_background_color_disabled
+,,com_facebook_button_background_color_pressed
+##com_facebook_button_like_background
+##com_facebook_button_send_background
+))com_facebook_button_send_background_color
+com_facebook_foreground_color
+!!com_facebook_sso_noapp_background
+@com.google.firebase.perf.SessionsCpuCaptureFrequencyBackgroundMs
+@com.google.firebase.perf.SessionsCpuCaptureFrequencyForegroundMs
+'com.htc.intent.action.QUICKBOOT_POWERON
+..com_moengage_core_background_data_sync_enabled
+((com_moengage_rtt_background_sync_enabled
+Communication mode keep-alive: 
+CommunicationModeKeepAlive.kt
+CompositeBackgroundDrawable.kt
+com.supersami.foregroundservice
+'com.supersami.foregroundservice.channel
+,com.supersami.foregroundservice.notif_config
+@com.supersami.foregroundservice.notification_channel_description
++com.supersami.foregroundservice.service_all
+-com.supersami.foregroundservice.service_start
+,com.supersami.foregroundservice.service_stop
+;com.supersami.foregroundservice.service_update_notification
++com.supersami.foregroundservice.task_config
+/Connectivity changed. Starting background sync.
+      content="width=device-width, button:active > ./aes3KeyM 0,0 L 0,(?![^()]*\))^rgba?\(\s*(100%|\d{1,2}(\.\d+)?%)\s*,\s*(100%|\d{1,2}(\.\d+)?%)\s*,\s*(100%|\d{1,2}(\.\d+)?%)\s*(?:,\s*(1|0(\.\d+)?|100%|\d{1,2}(\.\d+)?%)\s*)?\)$^data:application\/json;([\w=:"-]+;)*base64,|=(.+)home-floor-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz4iso-ir-100vhsmicrosoft-xbox-controller-battery-charging-100vwallet_screenableRemoveBottomMarginIfNestedeletePropertyjoinAttemptIdstubTruecallerIOSFailureact.tracing_markerheightAverageWindowashing-machine-offunction pnpm_LightspeedTs2(values){const{delayFunction,delay,withTiming,duration,animation,config,withSequence,initialValues,callback}=this.__closure;return{animations:{opacity:delayFunction(delay,withTiming(1,{duration:duration})),transform:[{translateX:delayFunction(delay,animation(0,{...config,duration:duration*0.7}))},{skewX:delayFunction(delay,withSequence(withTiming('-10deg',{duration:duration*0.7}),withTiming('5deg',{duration:duration*0.15}),withTiming('0deg',{duration:duration*0.15})))}]},initialValues:{opacity:0,transform:[{translateX:-values.windowWidth},{skewX:'45deg'}],...initialValues},callback:callback};}M102 60a10 10 0 1 1-10-10 10 10 0 0 1 10 10m62 10a10 10 0 1 0-10-10 10 10 0 0 0 10 10m-72 48a10 10 0 1 0 10 10 10 10 0 0 0-10-10m72 0a10 10 0 1 0 10 10 10 10 0 0 0-10-10m-72 68a10 10 0 1 0 10 10 10 10 0 0 0-10-10m72 0a10 10 0 1 0 10 10 10 10 0 0 0-10-10px 4px 24px 0px rgba(43, 34, 51, 0.12)ab8c1e086d04e813744a655b2df8d5f83b3cdc6faa3088c1d3aea1454e3a1d5function pnpm_RollTs1(values){const{delayFunction,delay,animation,config,initialValues,callback}=this.__closure;return{animations:{transform:[{translateX:delayFunction(delay,animation(0,config))},{rotate:delayFunction(delay,animation('0deg',config))}]},initialValues:{transform:[{translateX:-values.windowWidth},{rotate:'-180deg'}],...initialValues},callback:callback};}android.settings.REQUEST_SCHEDULE_EXACT_ALARM100 104a4 4 0 0 1 4-4h64a4 4 0 0 1 0 8h-64a4 4 0 0 1-4-4m4 36h64a4 4 0 0 0 0-8h-64a4 4 0 0 0 0 8m124 52a28 28 0 0 1-28 28H88a28 28 0 0 1-28-28V64a20 20 0 0 0-40 0c0 7.78 6.34 12.75 6.4 12.8a4 4 0 1 1-4.8 6.4c-.39-.29-9.6-7.34-9.6-19.2a28 28 0 0 1 28-28h136a28 28 0 0 1 28 28v108h12a4 4 0 0 1 2.4.8c.39.29 9.6 7.34 9.6 19.2m-120 0c0-7.78-6.34-12.75-6.4-12.8a4 4 0 0 1 2.4-7.2h92V64a20 20 0 0 0-20-20H59.57A27.9 27.9 0 0 1 68 64v128a20 20 0 0 0 40 0m112 0c0-6-3.74-10.3-5.5-12H112.61a23.3 23.3 0 0 1 3.39 12 27.94 27.94 0 0 1-8.42 20H200a20 20 0 0 0 20-20px 0px 0px 0pxM106 112a6 6 0 0 1 6-6h32a6 6 0 0 1 0 12h-32a6 6 0 0 1-6-6m124-40v128a14 14 0 0 1-14 14H40a14 14 0 0 1-14-14V72a14 14 0 0 1 14-14h42V48a22 22 0 0 1 22-22h48a22 22 0 0 1 22 22v10h42a14 14 0 0 1 14 14M94 58h68V48a10 10 0 0 0-10-10h-48a10 10 0 0 0-10 10ZM38 72v42.79A186 186 0 0 0 128 138a185.9 185.9 0 0 0 90-23.22V72a2 2 0 0 0-2-2H40a2 2 0 0 0-2 2m180 128v-71.63A198.1 198.1 0 0 1 128 150a198.05 198.05 0 0 1-90-21.62V200a2 2 0 0 0 2 2h176a2 2 0 0 0 2-25px; (ac[3-6]\d\w{2,8})( b|\))vopfunction pnpm_LightspeedTs1(values){const{delayFunction,delay,withTiming,duration,animation,config,withSequence,initialValues,callback}=this.__closure;return{animations:{opacity:delayFunction(delay,withTiming(1,{duration:duration})),transform:[{translateX:delayFunction(delay,animation(0,{...config,duration:duration*0.7}))},{skewX:delayFunction(delay,withSequence(withTiming('10deg',{duration:duration*0.7}),withTiming('-5deg',{duration:duration*0.15}),withTiming('0deg',{duration:duration*0.15})))}]},initialValues:{opacity:0,transform:[{translateX:values.windowWidth},{skewX:'-45deg'}],...initialValues},callback:callback};}RadioButtonContext/troffunction pnpm_FlipTs2(targetValues){const{initialValues,delayFunction,delay,animation,config,callback}=this.__closure;return{initialValues:{transform:[{perspective:500},{rotateY:'-90deg'},{translateX:-targetValues.targetWidth}],...initialValues},animations:{transform:[{perspective:delayFunction(delay,animation(500,config))},{rotateY:delayFunction(delay,animation('0deg',config))},{translateX:delayFunction(delay,animation(0,config))}]},callback:callback};}ATTR_DB_QUERY_TEXTAREA-CSS-?[0-9]*\.?[0-9]+(?:e[-+]?\d+)?anon_0_DetectOTP_LIMIT_REACHED_PAYOUTSEMRESATTRS_CLOUD_AVAILABILITY_ZONETHOSTCONNECTIONSUBTYPEVALUES_EVDO_0form__input form__input--textareact.block-users-fourisLetterCircleVLATEST_MISSED_CALL_TIMExpoLocalizationExternalWalletSelectionAll dostts are currently unavailable. Please try again in some timeZonesNamessaging.kafka.partitionCLSThresholdstyle-numsisConnecting.../../node_modules/typescript/bin/tsc index.d.tsetUTCFullYearrowStyleisDeleting Certificate.../../scripts/test-ts.sh __typetests__SENTRY_SUPPRESS_TRACING__Sentry.TouchEventBoundaryOTEL_SPAN_ATTRIBUTE_PER_LINK_COUNT_LIMITAP_SURGE_INFOREGROUND_SERVICE_TYPE_PHONE_CALL_ACCEPT_FAILED_DUE_TO_BOOKING_ERROR_IN_CRL_LAST_UPDATE_FIELDeleting Face Capture.../../scripts/validate-android.sh && ./android/gradlew -p android spotlessCheck -q && ../../scripts/cpplint.sh android/src && yarn format:android:cpp --dry-run -Werror && yarn lint:cmakePlayServicesAvailablecompareDescribe what happened.../../scripts/validate-apple.sh && yarn format:apple --dry-run -Werror-stack-parser must be boolean|regexp|function CurrencyToggleTsx1(){const{KNOB_INSET,progress,step}=this.__closure;return{transform:[{translateX:KNOB_INSET+progress.value*step}]};}@babel/plugin-transform-arrow-functionshowAvatar.Image was greater than 2mb. Please try again../../scripts/validate-common.sh && ../../scripts/cpplint.sh Common && yarn format:common --dry-run -Werror_in_call_creation-outlineAnother navigator is already registered for this container. You likely have multiple navigators under a single "NavigationContainer" or "Screen". Make sure each navigator is under a separate "Screen" container. See https://reactnavigation.org/docs/nesting-navigators for a guide on nesting./cipher-coreCountThresholdots-three-verticallSwitchModalConfignoring span as url matches ignored url(#unselectedGrad)_objectAssigning any falsy value to 'cancelBubble' property has no effect./coreact.consumerchantIdBumpeqBy continuing, you agree to use AI Dostt for respectful and appropriate conversations. AI Dostt is designed to offer general support and guidance, not professional medical, legal, or emergency advice. Messages that are abusive, harmful, or violate Dostt's terms may result in the conversation being ended or access being restricted. You understand that AI responses are automated and may not always be accurate or complete, and you are responsible for how you use the information shared./hmacStrengthamburger-removeCallbackCouldn't decline the call. Please try again./lib/module/index.jsSrcsDirandom_call_configet Share a quick review?anon_0__fetchCurrentStateCouldn't find a navigation context. Have you wrapped your app with 'NavigationContainer'? See https://reactnavigation.org/docs/getting-started for setup instructions./mode-cfblueGrey500AD_ATTRIBUTION_EVENT_IDon't share personal information during calls, report anyone who asks. Please follow community guidelines./mode-ctr-gladmanual.app.start.warmLanes[FD] Face Detection Custom Event Send Error capturing screenshot. Please try again./mode-ecbsum32_5imulKICK_USERNAME_RULES_MESSAGEN_AI_RESPONSE_STOP_REASON_ATTRIBUTEven if the user sounds upset, keep your voice calm and kind./mode-ofblueGrey600image/pjpeg$maxFailExpected ReactFiberErrorDialog.showErrorDialog to be a function./pad-ansix923android.settings.TETHER_PROVISIONING_UIBackgroundFetchResultFailed to add to favourites. Please try again./pad-iso10126_updateHighlightFor safety, your call is paused./platforms/1If you leave now, you'll need to restart later./rc44d12c7065d812e8acf28d7cbb19f9011ecd9e9fdf281b0e6a3b5e87d22e7db.mssql.instance_nameRowatering-can-outlineinitializeAuthErrorTokenSignatureInvalid OTP. Please try again./ripemd160WithRSAPrivateKey must be exactly GEOLOCATION_API_URLet the user speak fully before you reply.
+controlBackground
+%CoordinatorLayout_statusBarBackground
+;Core_ApplicationLifecycleHandler notifyOnAppBackground() : 
+/Core_AuthenticationHandler onAppBackground() : 
+CORE_BACKGROUND_DATA_SYNC
+<Core_DataUtils getBackgroundSyncInterval() : Sync Interval: 
+*Core_LifecycleManager onAppForeground() : 
+)Core_ReportsHandler onBackgroundSync() : 
+'Core_ReportsManager backgroundSync() : 
+@Core_SyncHandler scheduleBackgroundSyncIfRequired() : SyncType: 
+)Could not create silent keep-alive track.
++createCloseAppIntentOrExitIfAppInBackground
+      createRoutesFromChildren: must return `null` or a valid event.view_hierarchyper_linkedErrorsIntegration#eventCountshouldTrackUserAttributeBoolAsNumberapp_exception.message.compressed_sizerapplication/wasm exception.stacktrace()PARTNER_FACE_DETECTEDiacriticalTildexperimentalSetDeliveryMetricsExportedToBigQueryEnabled()_hasTriggeredInitialScrollToIndexpert-onboarding_initiatedisableAndroidIdTrackingetIntegrationsToSetupdateClosedCaptionSettingsairplane-remove-call-membersSubjectransformPanDatabIndexpertOnboardingApprovedScreendOfWeekeyboardHidesNavigationBarm-flex-outline_maxNormalLowerBoundaryIndexpert_availability_maybeScrollToInitialScrollIndexpert_onboarding_flower-tulip-outline_minNormalLowerBoundaryIndexpert_onboarding_role_selected_gift_costOverrideserializeDatap_reject_incoming_call_timeout_msms_statuseIsCallRecordingInProgresscreateEmptyTransitionConfigetInitialScrollIndexclude_experts.availability_pause_updatestOnly_onPressInCallGameInviteSheetSlotion-plus-outlineThe given view's buffer has been detached and so cannot be used as a response.output_item.doneLabelevatedTargetInteractiveSharedKeyIndexperts.availability_resume_updatestOnly_onPressOut_invSubKeyspliceChildrenderHostPastSessionItemojiRowCompactiveTabIndexperts.availability_subscribeToEventstartsInTextrustyleNonceInnerapplyInitialScrollIndexperts.availability_updateAnimatedStylesAndPropstateTransformerformat-line-heighttps://oauth-account-noneu.truecaller.com/v1/token_expired_logoutCompletelemetry.sdk.language-cppackageContainer?anon_0_fetchUriDatable-split-cellIndexpo.builtin_call_game_picker_tappedatalist2application/vnd.novadigm.externalFinishing background task for callCid: useIsScreenShareAudioConnecting user (wire type for key is not supported. This can lead to unexpected behavior/errors. Use string instead.
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `period_start_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL DEFAULT -1, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807, `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0, `stop_reason` INTEGER NOT NULL DEFAULT -256, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+CREATE TABLE IF NOT EXISTS `WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL DEFAULT -1, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807, `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0, `stop_reason` INTEGER NOT NULL DEFAULT -256, `trace_tag` TEXT, `required_network_type` INTEGER NOT NULL, `required_network_request` BLOB NOT NULL DEFAULT x'', `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))
+cropBackgroundColor
+CSSBackgroundDrawable.java
+CSwipeRefreshLayout_swipeRefreshLayoutProgressSpinnerBackgroundColor
+currentThermalState
+CYou need to add `ACCESS_BACKGROUND_LOCATION` to the AndroidManifest
+DCore_LifecycleManager onAppForeground() : Application in foreground.
+DCore_ReportsManager backgroundSync() : Background Sync Job Completed
+DCore_ReportsManager setupForegroundPeriodicFlush() : Will sync data.
+dCouldn't start the foreground service. Foreground service permissions were not found in the manifest
+DDo not set the background; Chip manages its own background drawable.
+DEFAULT_BACKGROUND_COLOR
+DEFAULT_BACKGROUND_COLOR_KEY
+&default failing getForegroundInfoAsync
+defaultFilledBackgroundColor
+''design_dark_default_color_on_background
+'design_dark_default_color_on_background
+design_default_color_background
+""design_default_color_on_background
+"design_default_color_on_background
+design_fab_background
+design_snackbar_background
+  design_snackbar_background_color
+ design_snackbar_background_color
+((design_snackbar_background_corner_radius
+(design_snackbar_background_corner_radius
+&Detected application was in foreground
+device.battery
+Device{batteryLevel=
+%%dim_foreground_disabled_material_dark
+%dim_foreground_disabled_material_dark
+&&dim_foreground_disabled_material_light
+&dim_foreground_disabled_material_light
+dim_foreground_material_dark
+dim_foreground_material_light
+DInApp_10.3.0_InAppController onAppBackground() : hasSessionChanged: 
+dInApp_10.3.0_InAppController onAppBackground() : Instance no longer initialised, will not sync data.
+disabledFilledBackgroundColor
+disableForegroundDispatch
+DISPOSE_TO_BACKGROUND
+		<div id="accelerationthrough the Hall of Famedescriptionstranslationsinterference type='text/recent yearsin the worldvery popular{background:traditional some of the connected toexploitationemergence ofconstitutionA History ofsignificant manufacturedexpectations><noscript><can be foundbecause the has not beenneighbouringwithout the added to the	<li class="instrumentalSoviet Unionacknowledgedwhich can bename for theattention toattempts to developmentsIn fact, the<li class="aimplicationssuitable formuch of the colonizationpresidentialcancelBubble Informationmost of the is describedrest of the more or lessin SeptemberIntelligencesrc="http://px; height: available tomanufacturerhuman rightslink href="/availabilityproportionaloutside the astronomicalhuman beingsname of the are found inare based onsmaller thana person whoexpansion ofarguing thatnow known asIn the earlyintermediatederived fromScandinavian</a></div>
+<div id="incorporate;</script><attachEventbecame the " target="_carried outSome of thescience andthe time ofContainer">maintainingChristopherMuch of thewritings of" height="2size of theversion of mixture of between theExamples ofeducationalcompetitive onsubmit="director ofdistinctive/DTD XHTML relating totendency toprovince ofwhich woulddespite thescientific legislature.innerHTML allegationsAgriculturewas used inapproach tointelligentyears later,sans-serifdeterminingPerformanceappearances, which is foundationsabbreviatedhigher thans from the individual composed ofsupposed toclaims thatattributionfont-size:1elements ofHistorical his brotherat the timeanniversarygoverned byrelated to ultimately innovationsit is stillcan only bedefinitionstoGMTStringA number ofimg class="Eventually,was changedoccurred inneighboringdistinguishwhen he wasintroducingterrestrialMany of theargues thatan Americanconquest ofwidespread were killedscreen and In order toexpected todescendantsare locatedlegislativegenerations backgroundmost peopleyears afterthere is nothe highestfrequently they do notargued thatshowed thatpredominanttheologicalby the timeconsideringshort-lived</span></a>can be usedvery littleone of the had alreadyinterpretedcommunicatefeatures ofgovernment,</noscript>entered the" height="3Independentpopulationslarge-scale. Although used in thedestructionpossibilitystarting intwo or moreexpressionssubordinatelarger thanhistory and</option>
+<div style='position:absolute;z-index:%s;%s:%.2f%%;%s:%s;%s:%s;text-align:%s;writing-mode:%s;font-size:%s;background-color:%s;transform:translate(%s%%,%s%%)%s;'>
+D()Lcom/blinkit/droiddex/battery/models/BatteryRawPerformanceMetrics;
+doInBackground
+doInBackgroundGuarded
+drawerBackgroundColor
+dropDownBackgroundTint
+D[service] repromoteForegroundIfNeeded: No anchor available, demoting
+EAn error occurred whilst trying to open battery optimization settings
+editTextBackground
+!EDIT_TEXT_BACKGROUND_RIPPLE_STATE
+EInApp_10.3.0_ViewEngineUtils removeViewOnAppBackgroundIfRequired() : 
+ENABLED_IN_BACKGROUND_MODE
+enableForegroundDispatch
+((enable_system_foreground_service_default
+ERe-initializing SystemForegroundService after a request to shut-down.
+Error checking power save mode
+Error getting battery level
+"Error getting battery temperature.
+#Error getting device battery level.
+(Error in CoreInitializer background task
+E[service] startForegroundSafely: Failed to start foreground service: 
+Event: _handleLayoutTransitionAwareHostComponent_handleLongDelay_handleMultiClickeyState_handleQueryLayoutube-gamingetValidatorForProperty_handleResponderGrantoggleTopicChiparse hostname_handleResponderReject button pressed_handleResponderReleasecondary30_handleResponderTerminationRequestSpanEnd_handleScrollShouldSetResponderelation-zero-or-one-to-zero-or-many_handleTouchEndockereadableAddChunknown_service:_handleTouchMove_Departed_handleTouchStartUpActionModal_handleWindowBluruharrow-top-right-bold-outline_hasConnectionID_hasDoublespeechActivity_hasInteractedoctoreadableStreamLikeToAsyncGenerator_1_hasMoreMissedCallsend_message-reply-text-outline_hasPressHandlerelation-zero-or-one-to-zero-or-one_hasScreenshotlpUrlogProductItem expected 'link' to be a stringenerateEntries_hashTypending_js_to_native_queueConfigResponsend-clock-outline_hasheroBlockStyle_headerLengthistle_headerReceivedCallback_Pnpm_EasingTs13FactoryapplyBackgroundImageFilterequest_headersToDictrackTapRatingSubmitcontentInsetAdjustmentBehaviorotr64_hiPriInProgresspeedometer-slowClickTimeoutoggleStackOnLongPress_hlabelTextLayoutrainingVideoScreendReason_hookspellCheckboxComponent_hoverOutDelayTimeoutbound-rtparseAnyDigitsSigned?anon_0_httpMethod_iKeyedropper-minuseBuildAction_iaddnativeIsReadyis_call_opted_inAsyncStateUpdateReplacertificateBucket_inFlightCloseRequesting per-call media factory creationDate_inFlightWriteRequesting to join video call with _incrementIndexBy_indicesToKeyspider-outline_infiniteTimeWindowall-sconce-round-outline(entity) {
+Event: MAWTRUECALLER_ANDROID_CONSENT_HEADING_PROCEED_WITHairDryergba(0, 0, 0, 0.02)MMTRUECALLER_ANDROID_CONSENT_HEADING_REGISTER_WITHaitildefaultStylesConfigetInstancestar-of-davideo-marker-outlineviewPlansCTAP_NEXTAP_PROCEED_TO_PAYMENT_GATEWAY_SCREENETHOSTCONNECTIONSUBTYPEVALUES_HSPAPPSFLYER_CAMPAIGNFDTRUECALLER_ANDROID_CONSENT_HEADING_SIGN_UP_WITHalifax|Sydney|Dartmouth|MonctonKeyUpCapturecent_transaction_shownativeBackgroundAndroidPAN_CARD_NOVTRUECALLER_ANDROID_CONSENT_HEADING_VERIFY_NUMBER_WITHamburgergba(0, 0, 0, 0.1)pitchforkliftNZDTRUECALLER_ANDROID_CONSENT_HEADING_VERIFY_PHONE_NO_WITHamiltonMessageSent()_asyncFuncurryNZSTRUECALLER_ANDROID_CONSENT_HEADING_VERIFY_PROFILE_WITHammergePropsetPurchaseRevenueDataSourceStoreKit2MPEG4AAC_LDOSTT_MODERATION_BLUR_TYPETSTRUECALLER_ANDROID_CONSENT_HEADING_VERIFY_YOUR_NO_WITHandArrowUpdating publish options after joining the call does not have an effectiveConnectionTypeMI 8 SEMANTIC_ATTRIBUTE_PREVIOUS_ROUTE_COMPONENT_TYPETTRUECALLER_ANDROID_CONSENT_HEADING_VERIFY_YOUR_PROFILE_WITHandCoinstantdb.hbase.namespace-invadersBAGGAGE_MAX_TOTAL_LENGTHandDepositxavg_decode_time_secondsInQuarterBRANCH_LENGTHandFistitchtilesetStringetScrollRespondereplaceTilde precomp_4ZInR0EdAY1i5GkFwrryr0MOE_KEY_VALUE_PAIRKTRUECALLER_ANDROID_CONSENT_HEADING_LOGIN_TO_WITH_ONE_TAP_ACCEPT_FROM_NOTIFICATION_COMMUNICATION_REQUEST_CALL_EXIT_PATHandGrabbingbottle-tonic-plus-outlinewithStackTrace$$deinstrumentDOMAIN_LOOKUP_END_CHAT_PATHandHeartHalfloorctrl:%setLogLevelInternal error: constructor URLSearchParams is not installed on the passed global objectFACE_VERIFICATION_LOCKEDEFAULT_JUSPAY_MERCHANT_IDBSYSTEMVALUES_TERADATA_LENGTHandPalmer|Rothera TimeJEPHEMERALREADY_IN_QUEUE_CALL_SCREENETHOSTCONNECTIONTYPEVALUES_WIREDOTNET_GC_HEAP_GENERATION_VALUE_LOHandPeacellphone-link-offunction convertOklabToRgb_Pnpm_oklabTs4(labColor){const{convertOklabToLrgb,lrgb}=this.__closure;const roundChannel=function(channel){return Math.ceil(channel*100_000)/100_000;};const lrgbColor=convertOklabToLrgb(labColor);const rgbColor=lrgb.convert.toRgb(lrgbColor);rgbColor.r=roundChannel(rgbColor.r);rgbColor.g=roundChannel(rgbColor.g);rgbColor.b=roundChannel(rgbColor.b);return rgbColor;}ATTR_EXCEPTION_MESSAGETYPEVALUES_RECEIVEDOM_COMPLETE_NOTIFICATION_COMMUNICATION_DELAYEDOTNET_GC_HEAP_GENERATION_VALUE_POHandPointingamepad-square-outlineMCP_SERVER_NAME_ATTRIBUTEHandSoapp_start_warmupdateLoopComputeCHILD_STATELEMETRY_SDK_LANGUAGE_VALUE_SWIFTAP_RATING_SUBMIT_LISTENER_FEEDBACK_LENGTHandSwipeLeftdock-rightTextransformQueueDatakeSnapshotGAME_PICK_WITHandTap an emoji to rate=%sHIGHLIGHTED_HandWavingamepad-updateBaseViewControllerJUSPAY_PAYMENT_PAGE_SHEET_COMPAT_MEDIUMAX_BAGGAGE_STRING_LENGTHandWithdraw AmountActionStateMAX_SAFE_BUILD_LENGTHandbagSimplev-plug-type2eeManagereconcileOrphanedTracks#nativeObserverHandleCallBackgroundStateSheetContentMAX_SAFE_COMPONENT_LENGTHandsClappingIntervalInMsMAX_WIDTHandsPrayingamepad-variant-outlineNeither '100' nor 'to' was specified in Keyframe definition. This may result in wrong final position of your component. One possible solution is to duplicate last timestamp in definition as '100' (or 'to') threw an exception.escapedHardDriveslint .opentelemetry.proto.metrics.v1.HistogramDataPoint.exemplars: object expectedcurrency-phprovxmlHardHatStarts indexedSetExistingetOtlpBaseUrlogInWithPermissionsVIEWED_EXIT_MODALegacyEventEmitterHaryanalyticsPropertiestore-marker-outline_doCryptBlockHashStraighttp.user_agent.originalColumnon-number value provided to metric Pick your usernameHeadlightsalmonitor-cellphone-star b 3isBluetoothHeadphonesConnectedSyncreateProfilePayloadTooLargest contentful paint-bucketCounts: integer|Long[] expectedviewed_in_call_recharge_bottom_sheetInitialDetentIndexpertAvailabilityIosWidgetBlockedUserListHeartStraightBreak8s.deployment.nametaTextWrapperson-simple-bike-fast_reconnect_deadline_secondsetLayersMIN_WIDTHeartbeatsubjectPrivateKeyQuick Help & SupportTabContentisNavigatedFromOutsideHelpAndSupportCategoryScreenStackHeaderLeftViewall-fire-truck-cargo-container.runtimeVersiono_face_detected_titlecreateHermesProfilingEventotpSecretryAfterisASCIIHexagonNext page fetched successfully!?anon_0_normalizeBodyInitAsyncar-keyboardDidHidenticalculateOutlinedIconAndAffixTopPositionSerializePOINTER_WIDTHimachal Pradeshape-polygon-pluseDismissedRouteError taking screenshotStrategyIN_CALL_RECHARGE_CARD_BACKGROUND_IMAGESEMATTRS_CODE_FILEPATHockeySplinesetPendingStatuseDetectorUpdaterautoFocustomerSupportHome screen WidgetPreviewSdkIntSyncomp_5VIEWED_CERTIFIED_LISTENER_BSIGNALR_TRANSPORT_VALUE_WEB_SOCKETSEMRESATTRS_PROCESS_EXECUTABLE_PATHonduraspberry-pinkA200VIEWED_CHAT_RATING_BSIGNIFICAND_WIDTHong Kong|Victoria|Tuen Mun|Sha TinAppCampaignShownLleftarrowtailight-content-dispositionTabSelectionRejectedACCORDING_TO_POLICY_STATEMENTER_UPI_ID_MAX_LENGTHoniara|Tandai|Malangoogle-hangoutsuspendedYield__rrweb_original__SENTRY__Honolulu|East Honolulu|Pearl City|Makakilo / Kapolei / Honokai HalephemeralWebSessionmultiplication-boxvHoodiev-stationFaceDetectionResultHorsensmlxMinYMindigoA700Hospitally-mark-5aboutXWeekstepCirclearHostAvailabilityStorefrontdsInfoWrapperaddPortal.HostCardActionsV1_reactNativeMicrotasksCallbackTabTextractOrgIdFromDsnHostCardActionsV2buildHostDetailsV2captureErrorCauseFetchHostEarningsScreenStackHeaderRightViewall-sconce-flat-outline_onRefreshHostFeedCarouselItemail-heart-outlinehelper_sectionBlockedImageLoaderegisterHostInterestsScrollView packages and choose to pay in your currency or INR.opentelemetry.proto.logs.v1.ResourceLogs.scopeLogs: object expectedHostLivestreamControlshowNextButtonusePendingHostToggleStorechargeButtonHeighttps://o447951.ingest.sentry.io/api/4509632503087104/envelope/?sentry_version=7&sentry_key=c1dfb07d783ad5325c245c1fd3725390&sentry_client=sentry.javascript.browser%2F1.33.7helpLinkContaineresolveBadgetDayOfYearParserializeHostTrainingScreenStackHeaderSearchBarViewall-sconce-flat-variant-outlinebrowserTracingIntegrationSelectItemitPeerConnectionSuccesset onloadendOfHourglassHigh Fidelity audio is not enabled for this callContaineresponseTimestampalegreenA200isThisHourglassSimpleHighLowebkitRTCPeerConnectionHouseSimpleventTypesetGlobalUserPropertiesHow was your experience?anon_0__collectCurrentChunknown type.How's your experience on Dostt App?anon_0__connect() - Error - HttpClient rendering an Activity suspended it again. This is a bug in React.apps-boxHuaweierpc.service.versionCtaPressHungaryacyHurricanet.peer.ipv6ImaginaryI AgreenBrightPropertiesaddSuffixImageSrcDimensionPropagationAPI Stay respectfulfillAnswerCallActionGestureRefunction pnpm_ZoomTs11(values){const{delayFunction,delay,animation,config,initialValues,callback}=this.__closure;return{animations:{transform:[{translateX:delayFunction(delay,animation(-values.windowWidth,config))},{scale:delayFunction(delay,animation(0,config))}]},initialValues:{transform:[{translateX:0},{scale:1}],...initialValues},callback:callback};}useWebviewBridgetBrowserPerformanceAPI help keep Dostt App safeJoinConsoleArgsetShowTooltip-jardiffuseConstantds_recovery_days_remaining_retriesLeftransformIcontent-save-minus-outlinegetFirstItemOffsetCollectIMEI want a call from Dostt teamviewerLeaveStreamButtongetAllKeysInvalid UPI ID. Please enter a valid UPI IDBTransaction ID: url: pending=unregisterKeyframesUsagetBootloaderSyncom.android.settings.sim.SIM_SUB_INFO_SETTINGSAVE_PROFILE_IN_CARETTRIMGElementContainer does not support insertBefore operation's PostgRESTFilterBuilderCOMPARATORTRIMGElementContentAltdotxn_datetime-local-participant-avatar-image_0TILDETRIMGElementContentError clearing data for key: ReactNativeBlobUtilServerPushimRemoteStreamsAPIMGElementContentSuccessrcsetClientDetailsAPP_TAGLINE-LX1application/vnd.previewsystems.boxHUAWEINVALID_CASHFREE_ENVIRONMENTITY_TYPE_PAYOUTLINE_MINIMIZED_LABEL_Y_OFFSET_FOOTER_HELPER_TEXTAP_TODAY_EARNINGSEMRESATTRS_WEBENGINE_NAMExpected one of ` of value `getSettledUpdates` is not available in JSReanimated.ATTR_URL_FULLPLAINVALID_CHECKOUT_URLImplbd376388 b5f723fb 4c22dfe6 cd4375a0 5a074764 44d58199 85007e34AI_TOOL_CALL_NAME_ATTRIBUTELEMETRY_SDK_LANGUAGE_VALUE_ERLANGCHAIN_ORIGINVALID_KEY_REGEXAMPLE_DYNAMIC_FLAG_NO_CLEAR_TASK_ON_HOMEpagehideOffscreenVirtualViewsOnIOSEMANTIC_ATTRIBUTE_ROUTE_HAS_BEEN_SEENOMINALANGGRAPH_ORIGINVALID_PATH_REGEXCELLENT 6.4FAIRKSTREAM_SESSION_IDM105.5 150.5A69.54 69.54 0 0 1 126 200a6 6 0 0 1-12 0 58 58 0 0 0-58-58 6 6 0 0 1 0-12 69.54 69.54 0 0 1 49.5 20.5M56 82a6 6 0 0 0 0 12 106 106 0 0 1 106 106 6 6 0 0 0 12 0A118 118 0 0 0 56 82m117.38.62A164.92 164.92 0 0 0 56 34a6 6 0 0 0 0 12 153 153 0 0 1 108.89 45.11A153 153 0 0 1 210 200a6 6 0 0 0 12 0 164.92 164.92 0 0 0-48.62-117.38M60 186a10 10 0 1 0 10 10 10 10 0 0 0-10-10b7770b2a3da4b3940310420ca9514579e88e2e47fd68b3ea10047e8460372android.settings.FIRST_DAY_OF_WEEK_SETTINGShippingContainergba(0,0,0,0.12)RNDeviceInfo_headphoneBluetoothConnectionDidChangetChannelslide_from_rightShift_JISO-8859-130degradation_preferencesSetStringetReanimatedLibm819RNFBTestartCryptoASCIISO-8859-146a778c04670c2f91b00af4680dfa8bce3490717d58ba889ddb5928366642beekeeperformanceTimestampProviderusingOldAPISO-8859-15degradationPreferenceEntityType`nonConfigurable`, if provided, must be a boolean or null is not a valid argument for URISO-8859-3_eventNameContaineregexSafecompositeKeyOrProvider must be a string value to match firebase-js-sdk APISO-8859-4Unable to fetch certificate data is undefined is not a valid argument for URISO-8859-5createFileASCIISO-8859-6ISO-8859-7ISO-8859-8-InfinityIS_WINDOWSAuthMessageProductsEnumeric-9-plus-box-multiple-outlineUNSAFE_componentWillMountRegistryRestartIceCreamber300isIceRestarting ICE connection not yet established, skipping restart-offunction pnpm_BottomSheetTsx22(_animatedPosition){const{_providedAnimatedPosition,topInset}=this.__closure;if(_providedAnimatedPosition){_providedAnimatedPosition.value=_animatedPosition+topInset;}}unsubscribeIceTrickleBufferPentagonPointerUpCapturecharge_alert_criticalculatePaddingetIconButtonColorenderSuggestionItem209.17 102.54-21.78-73.93a12 12 0 0 0-11.5-8.61H80.11a12 12 0 0 0-11.5 8.61l-21.78 73.93a67.45 67.45 0 0 0 18.53 68.72A91.32 91.32 0 0 0 116 195.2V228H88a12 12 0 0 0 0 24h80a12 12 0 0 0 0-24h-28v-32.8a91.32 91.32 0 0 0 50.65-23.94 67.45 67.45 0 0 0 18.52-68.72M89.08 44h77.84l18.38 62.41c-10.88 2.8-28.05 3-51.88-9.12C110.68 85.78 91.92 83 77.24 84.22ZM128 172a67.5 67.5 0 0 1-46.26-18.27 43.55 43.55 0 0 1-12-43.89c18.44-5.33 38.64 1.66 52.87 8.87 11.55 5.85 30.18 13.28 50.26 13.28a74 74 0 0 0 14.29-1.35 43.2 43.2 0 0 1-12.87 23.09A67.5 67.5 0 0 1 128 172Voice IdentificationBadgen2NgIf you block any Dostts, they will appear hereact.memo_cache_sentinelementsThatOverlapOffsetset iosPreventReattachmentOfDismissedScreensIf you block any Listener, they will appear hereact.portalNameparseRadialGradientCSSStringet AppState changed to: uses 'usePreventRemove' hook alongside 'headerBackButtonMenuEnabled: true', which is not supported. 
+exo_bottom_bar_background
+exo_controls_background
+exo_edit_mode_background_color
+ExoPlayer:BackgroundExecutor
+ExoPlayer:WakeLockManager
+##exo_styled_error_message_background
+^Expedited WorkRequests require a Worker to provide an implementation for `getForegroundInfo()`
+experimental_backgroundImage
+experimental_backgroundPosition
+experimental_backgroundRepeat
+experimental_backgroundSize
+_experiment_firstBackgrounding
+_experiment_firstForegrounding
+%ExpoBackgroundNotificationTasksModule
+(ExpoBackgroundNotificationTasksModule.kt
+expoCropBackgroundColor
+%expo.modules.BackgroundCoroutineScope
+-expo.modules.location.foreground_service_icon
+!Failed parsing background value: 
+Failed to get battery status
+Failed to handle notification response: could not recover notification data from intent extras. This may happen on some Android versions. Opening app to foreground.
+?Failed to promote the expo-audio playback service to foreground
+Failed to send app backgrounded
+.Failed to send app backgrounded to the service
+Failed to start foreground
+-Failed to start service while in background: 
+FBackground messages only work if the message priority is set to 'high'
+FCore_LifecycleManager onAppBackground() : Executed App background task
+FCore_LifecycleManager onAppForeground() : Executed App foreground task
+--.#ffebee-flower-outline#ffecb3312fa7 e23ee7e4 988e056b e3f82d19 181d9c6e fe814112 0314088f 5013875a c656398d 8a2ed19d 2a85c8ed d3ec2aefunction pnpm_RollTs3(values){const{delayFunction,delay,animation,config,initialValues,callback}=this.__closure;return{animations:{transform:[{translateX:delayFunction(delay,animation(-values.windowWidth,config))},{rotate:delayFunction(delay,animation('-180deg',config))}]},initialValues:{transform:[{translateX:0},{rotate:'0deg'}],...initialValues},callback:callback};}#ffee580e21dafc43da6a05a0518dcd3aa823#ffefd528ecd9b696b54c907a9ed045447a79bb408ec39b68df504bb51f459bc3ffc9#fff0f5#fff176e26989a43c9cfeba4029c202538c28172e566e3c4fce7322857f3be327d66#fff3e0319169eb9b85d5404795539a5e68fa1fbd583c064d2462b675f194a3ddb4#fff59dbf46f8c94759ba21277c33784f41645f7b44f6c596a58ce92e666191abe3e6bd1071a1e96aff57859c82d570f0330800661d1c952f9fe2694691d9b9e8#fff5eevolvector-linkStyle#fff8dc2412aafe3be5c4c5f37e0ecc5f9f6a446989af04c4e25ebaac479ec1c8c1e#fff8e1#fff9c40747cc9d012cb1a13b8148309c6de7ec25d6945d657146b9d5994b8feb1111#fffacdmicrom.+\bqbcore\/([\w\.]+).+micromessenger\/([\w\.]+)#fffaf05ab01061eb88eb2b0a2b9d68e1e7db.cassandra.table-alert#fffafaas.document.timeIconColor#fffbecome_a_superdostt_screen_blur_endedBySubjectrackCloseAppRatingBs./format-hexSvgFromUringetFetchRequestArgBody#fffde7#ffff00#ffff8d8b9855c7c052a34146fd20ffb658bea4b9f69e0d825ebec16e8c3ce2b526a1#ffffe06372b0f4a207adf5ea905e8f1771b4e7e8dbd1c6a6c5b725866a0ae4fce725#fffff0#ffffff00avatarImagetEntryFire Phone $1 BrowserApiErrorslope-uphill__defNormalProp$1$1 Secure BrowserProfiling events may only be attached to transactions, this should never occur.^[A-Za-z]:$1 Touch event within element: A$1$2$3C$1Browserss-boxvlivestreamVideoControlButtonotifyContainerMOE_CAMPAIGN_IDOSTT_IN_CALL_RECHARGE_SUCCESS_DURING_CALL_SWITCH_STATUS_IN_PROGRESSEMRESATTRS_SERVICE_VERSIONOT_RECORDING_LOCKED$1^ {4}... skipping (\d+) frames$P$1~parseISO-8859-10%E0%[AB][\dA-F]%[89AB][\dA-F] Fetching frames for root span start (alcatel|geeksphone|nexian|panasonic(?!(?:;|\.))|sony(?!-bra))[-_ ]?([-\w]*)OPEN_URISO-8859-250%E[1-9A-CEF](?:%[89AB][\dA-F]){2}M120 80a40 40 0 1 1-40-40 40 40 0 0 1 40 40m56 40a40 40 0 1 0-40-40 40 40 0 0 0 40 40m-96 16a40 40 0 1 0 40 40 40 40 0 0 0-40-40m96 0a40 40 0 1 0 40 40 40 40 0 0 0-40-40%F0%[9AB][\dA-F](?:%[89AB][\dA-F]){2}battery-charging-50%F4%8[\dA-F](?:%[89AB][\dA-F]){2}M152 36H72a4 4 0 0 0-4 4v128a76.08 76.08 0 0 0 76 76 4 4 0 0 0 4-4v-68h4a68 68 0 0 0 0-136M76 55.27 137.16 164H76Zm64 97.46L78.84 44H140ZM76.13 172H140v63.88A68.1 68.1 0 0 1 76.13 172m75.87-8h-4V44h4a60 60 0 0 1 0 120%F[1-3](?:%[89AB][\dA-F]){3}a=maxptime:%d %decodeURI%parseFloat%(?![0-9A-F]{2})a=ssrc:%d %s:%s,? & Guidelines -H asForegroundService=&#x2F; (b15q?|s22 flip|s48c|s62 pro)(?: bui|\))&(?:[a-zA-Z0-9]+|#[xX][\da-fA-F]+|#\d+); (energy ?\w+)(?: bui|\))var __t, __p = ''channel.importance' expected an Importance value.	- Unit 'tomorrow at' parameter.	- Value Type 'yesterday at' property from 'IntersectionObserverInit': The provided double value is non-finite.[v=\s]*( (ce|mobile); ppc;|\/[\w\.]+arm\b) for the group. It must be a non-empty string or 'undefined'.^\s?((?:<|>)?=?) for the notification trigger. Use "{ type: 'date', date: someValue }" instead.addMonthsla((?:fban\/fbios|fb_iab\/fb4a)(?!.+fbav)|;fbav\/([\w\.]+);) for the screen ' in a component from 'react-native-paper', but 'react-native-vector-icons/MaterialCommunityIcons' could not be loaded.Africa/Kigali|Gisenyi|Musanze|NyagatareCompositeKeysEqualpha-i-circle-outlineed server to load from((?:moto(?! 360)[\w\(\) ]+|xt\d{3,4}|nexus 6)(?= bui|\))) == null ? '' : __t) +
+filledDropDownMenuBackground
+  fill: var(--actor-color, var(--foreground));
+  fill: var(--button-color, var(--foreground));
+  fill: var(--button-primary-color, var(--accent-foreground));
+  fill: var(--button-primary-hover-color, var(--accent-foreground));
+  fill: var(--dialog-color, var(--foreground));
+Firebase Background
+Firebase Background Thread #
+#FloatingActionButton_backgroundTint
+'FloatingActionButton_backgroundTintMode
+fnull cannot be cast to non-null type com.facebook.react.uimanager.drawable.CompositeBackgroundDrawable
+focusedFilledBackgroundColor
+foreground
+FOREGROUND
+foreground-anr
+FOREGROUND_BACKGROUND
+foregroundColor
+foregroundInfo
+ForegroundInfo.java
+ForegroundInfo{mNotificationId=
+foregroundInsidePadding
+ForegroundLinearLayout
+)ForegroundLinearLayout_android_foreground
+.ForegroundLinearLayout_foregroundInsidePadding
+ForegroundLinearLayout.java
+foreground listener threw: 
+foregroundMaskBitmap
+foreground_material_dark
+foreground_material_light
+ FOREGROUND_NOTIFICATION_TASK_KEY
+foregroundPaint
+foregroundPaint$delegate
+!foregroundPaint_delegate$lambda$7
+foregroundProcessor
+foregroundService
+ForegroundService
+!ForegroundService: id is required
+ForegroundService.java
+FOREGROUND_SERVICE_KEY
+&ForegroundService: message is required
+ForegroundServiceModule.java
+ForegroundServicePackage.java
+*ForegroundService: ServiceType is required
+ForegroundServiceTask.java
+(Foreground service timed out, FGS type: 
+#ForegroundService: title is reqired
+foregroundServiceType
+foregroundServiceTypes
+ foreground service type(s) because the app manifest does not declare them. Camera/microphone may be suspended while the app is in the background.
+foregroundThreshold
+foregroundUpdater
+FrescoBackgroundExecutor
+#FrescoLightWeightBackgroundExecutor
+FROM_BACKGROUND
+fUnable to find com.supersami.foregroundservice.notification_color in manifest. Falling back to default
+(function(){background-image: url(/a></li><li><a href="h		<li><a href="http://ator" aria-hidden="tru> <a href="http://www.language="javascript" /option>
+gAttempted to set StateListShapeAppearanceModel on a MaterialButton which has an overwritten background.
+GCore_LifecycleManager onAppBackground() : Executing App background task
+GCore_LifecycleManager onAppForeground() : Executing App foreground task
+getAllowBackgroundAudioPlayback
+getAllowsBackgroundRecording
+(getAllowsBackgroundRecording$annotations
+getAsForegroundService
+getBackground
+getBackgroundColor
+getBackgroundDrawable
+getBackgroundExecutor
+getBackgroundModeEnabled
+getBackgroundOverlayColorAlpha
+getBackgroundPaint
+getBackgroundPermissionsAsync
+getBackgroundSubview
+getBackgroundTasks
+getBackgroundTint
+getBackgroundTintList
+getBackgroundTintMode
+: getBackgroundViewSize() : error styling resizeable nudge.
+getBattery
+getBatteryLevel
+getBatteryLevelSync
+getBatteryPercentage
+getBatteryPercentageThreshold
+getBatteryState
+getBatteryStatus
+getBatteryStatusFromIntent
+getBoxBackground
+getBoxBackgroundColor
+getBoxBackgroundMode
+getButtonBackgroundColor
+getCardBackgroundColor
+getCardForegroundColor
+getChipBackgroundColor
+getContentBackground
+getCurrentThermalStatus
+getDropDownBackground
+getDropDownBackgroundTintList
+getEditTextBoxBackground
+ getFilledBoxBackgroundWithRipple
+getForeground
+getForegroundColor
+getForegroundGravity
+getForegroundInfo
+getForegroundInfoAsync
+getForegroundPaint
+getForegroundPermissionsAsync
+getForegroundService
+ getForegroundService$annotations
+getForegroundServiceType
+getItemBackground
+getItemBackgroundRes
+getItemBackgroundResId
+getItemBackgroundResource
+getMaterialShapeBackground
+!getNativeContainerBackgroundColor
+getNavigationBarBackgroundColor
+getOpensAppToForeground
+#getOpensAppToForeground$annotations
+'getOrCreateFilledDropDownMenuBackground
+)getOrCreateOutlinedDropDownMenuBackground
+"getOutlinedBoxBackgroundWithRipple
+getPopupBackground
+getPowerManagerInfo
+getPowerState
+getPowerStateFromIntent
+getPowerStateSync
+getSBackgroundTaskConsumers
+getShouldPlayInBackground
+%getShouldPlayInBackground$annotations
+getStatusBarBackground
+getStatusBarBackgroundDrawable
+getStatusBarForeground
+!getStunCandidateKeepaliveInterval
+getSupportBackgroundTintList
+getSupportBackgroundTintMode
+getUseDrawableOnForeground
+Gexpo.modules.video.managers.PictureInPictureManager$onAppBackgrounded$2
+Gexpo.modules.video.managers.PictureInPictureManager$onAppForegrounded$1
+GMust pass the Facebook app a background asset, a sticker asset, or both
+GReactInstanceManager.recreateReactContextInBackgroundFromBundleLoader()
+- handleBackgroundImageForResizeableNudge() : 
+[ handleBackgroundImageForResizeableNudge() : onDisplaySizeChangeEnd(): currentDisplaySize: 
+] handleBackgroundImageForResizeableNudge() : onDisplaySizeChangeStart(): currentDisplaySize: 
+HandleCallBackgroundState
+hasBackgroundColor
+hasForegroundColor
+ has not backgrounded yet
+Hcom.google.firebase.sessions.SharedSessionRepositoryImpl$appBackground$1
+Hcom.google.firebase.sessions.SharedSessionRepositoryImpl$appForeground$1
+hidesSharedBackground
+hLexpo/modules/notifications/notifications/background/BackgroundRemoteNotificationTaskConsumer$Companion;
+            hl: is not of type 'URL'. Ignoring: creator rejectedLogRecords: integer|Long expected?anon_0_releaseBackgroundTaskipInterpolationfirebase.remoteConfig().defaultConfig: 'defaults' must be an object.?anon_0_removeDeviceLiteFailed to execute 'removeEventListener' on 'EventTarget': 2 arguments required, but only ?anon_0_removeItemFromPagesuserDetailsRoweb-removeSharedKeyconsentModecodeChildrenderLottieVieweather-night-partly-cloudygetRouteConfigsFromChildrenderMarkercreateIconSourceCacheckIfRootIsPrerenderingStartTime?anon_0_replaceTrackPausing replayIdResuming replayIntegrationumber-square-six__reportFatalRemoteError?anon_0_reportWidgetPresence	- create a new view with a name other than '
+hoveredFilledBackgroundColor
+https://github.com/browserify/crypto-browserifycreateDataChannelement.render_timer-check-outlinecreateDefaultIteratorunOnRuntimeSyncWithIdcreateDenyListAttributesProcessort-numeric-variantrace_idscreateDeprecationProxycreateDequeueMutationTraileringIconPressLinkcreateDeviceFactorycreateDirectorycreateDomStream closedcreateDosttAppRatingConfignoreCustomEventcreateDosttConfignoreErrorsRegexperts/face-capture/v1/verify/queues/exit/experts/bookings/?page_size=28createDosttOnboardingConfignoreHtmlcreateEazeFavouritesConfignoreMutationscreateEazeQueueConfignoreRetrievercreateEncodedStreamswitchMapToo many matching valuescreateEnqueueMutationTransitionProgresscreateEntriesIteratorunWhenableAutoSessionTrackinget ParticipantSourcecreateEnvelopenLeaveSheetcreateErrorHandlerv-truck-check-outlinecreateEventEnvelopeHeaderswitchMutationcreateFaceDetectorOutputStringetReducedMotionFromConfigetNativeTextReferencecreateFavouritesConfigetInitialStatecreateFetchTransportotal_male_avatarscreateFromError in toggling foreground service_serverscreateFromPartswitchOnBorderWidthandleNegativeFeedback submitted successfullycreateGestureHandlervManagercreateHeadersSafelycreateHybridObjectouch-text-outlinecreateInputf8_lengthasConsoleSubstitutionselfBrowserSurface-man-outlinecreateInstanceTypeCheckercreateInstrumentDescriptorWithViewarningDividerColorscreateInteractionHandlecreateIntersectionObserverEntrycreateInvalidObservableTypeError in updating booking details after call accepted:createLogLevelDiagLoggeradiogroupdateSelfHandledInAppStatuseFetchFeedbackChipscreateLoggingPartialSuccessResponseHandlerankinget BackHandlercreateMaterialTopTabNavigatorawToPerformanceEntryType: unexpected performance entry type received: createMcpNotificationSpan-top-righttps://github.com/indutny/elliptic/issuescreateMcpOutgoingNotificationSpan-updateFromMemberAddedcreateMediaStreamSourcecreateMediafile-cog-outlinecreateMetricEnvelopenDelayMscreateModuleNamespacecreateMultiAttributesProcessort-reverse-variantracerProvidercreateNativeFlagGetterbspEscapeIntoBinarycreateNativePropsBuilderbspEscapedLengthasBrowserPermission$createNativeReanimatedModulecreateNativeStackNavigatorbspUnescapeQuerySpacecreateNavigatorFactorycreateNextractLlmResponseAttributesetReactNativeAsyncStorage(*) 'asyncStorage.removeItem' must be a function.createNoopAttributesProcessort-variant-lock-open-variant-outlinecreateOtlpSendBeaconExportDelegate-orenderIndicatorDefaultcreateParamsFromActionUnhandledError saving data for key: createPeerConnectionConnectUserErrorcreatePermissionHookeyboard-spacecreatePortal$1createProfilingEventouchActioncreatePromiseHookeyboard-tab-reverseCounterget createPublicInstanceget createPublicRootInstanceget createPublicTextInstancecreateQueryFnContext()createQueueConfigetInitialVoipEventstar-and-crescentcreateReactDOMStylecreateReactNativeDocumentInstanceHandlecreateReactRouterV6CompatibleTracingIntegrationUnmountriggerWrappercreateRecordingOptionswitchRowContainercreateReleaseFromGlobalReleaseConstantswitchRowHorizontalInsetBackHandlercreateResourceEntrycreateResultouchActivecreateRetryereact-native-device-metrics: Failed to parse detailed performance data JSON from native module.createRetryingTransportouchBankcreateRuntimeForThreadBigInt64LEcreateSDTUpdateManagereact-native-device-metrics: Failed to parse raw performance data JSON from native module.createSafeAsyncSubscriptionUploadProgresscreateScreenFactorycreateSelectorswitchRowVerticalPaddingetStateFromRouteParamstylizeNoColorcreateSendBeaconTransportouchHistorycreateSerializableFunctionUserConfirmedCloselection-searchInputStylecreateSerializableImporting SearchBar is only valid on iOS and Android devices.createSerializableInitializereact-native-device-metrics: Failed to parse weighted performance levels JSON from native module.createSerializableObjectouchSoundDisabledcreateSerializableSetouchXcreateSerializableTurboModuleLikeepAliveIntervalidateInterpolationcreateSessionEnvelopenLeftcreateShareablecreateSignalClientcreateSpanJSONative part of Reanimated doesn't seem to be initialized.
+h. Without it the call cannot be kept alive in the background and the user will be dropped from the call.
+iAttempted to get StateListShapeAppearanceModel from a MaterialButton which has an overwritten background.
+ic_launcher_background
+ic_launcher_foreground
+iconBackground
+ICore_LifecycleManager onAppBackground() : Application goes to background.
+Idle worker keep alive time 
+ILandroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver;
+\InApp_10.3.0_ViewEngineUtils removeViewOnAppBackgroundIfRequired() : platform type is not tv
+_inBackground
+in_foreground
+In  powerPolski-colorjordanBottomStart -count2.htmlnews">01.jpgOnline-rightmillerseniorISBN 00,000 guidesvalue)ectionrepair.xml"  rights.html-blockregExp:hoverwithinvirginphones</tr>
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`
+INSERT OR IGNORE INTO `WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`trace_tag`,`required_network_type`,`required_network_request`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+insetForeground
+INVALID_BACKGROUND_COLOR
+INVALID_BUTTON_BACKGROUND_COLOR
+#INVALID_NAVIGATION_BACKGROUND_COLOR
+isAppInForeground
+, isBackgroundSyncEnabled=
+isBackgroundSyncEnabled
+isBackgroundThread
+isBackgroundThread()Z
+isBatteryCharging
+isBatteryChargingSync
+isBatteryOptimizationEnabled
+', isChargingBatteryPercentageThreshold=
+isForeground
+isForeGround
+isForegroundObserver
+isIgnoringBatteryOptimizations
+= is illegal; only @BoxBackgroundMode constants are supported.
+ is in foreground
+isInForeground
+isLowPowerModeEnabled
+isPowerSaveMode
+(, isPrewarm=false, isForegroundObserver=
+! isSelfHandledForegroundPush() : 
+itemBackground
+Jcom.google.firebase.sessions.SharedSessionRepositoryImpl$appBackground$1$1
+Jcom.google.firebase.sessions.SharedSessionRepositoryImpl$appForeground$1$1
+JDo not set the background color; Chip manages its own background drawable.
+JFailed to start the expo-audio foreground service for background recording
+JFailed to start the expo-audio foreground service for lock screen controls
+JLcom/streamvideo/reactnative/keepalive/StreamCallKeepAliveHeadlessService;
+(JLjava/lang/String;Ljava/lang/String;Lcom/blinkit/droiddex/cpu/models/CpuDetailedMetrics;Lcom/blinkit/droiddex/memory/models/MemoryDetailedMetrics;Lcom/blinkit/droiddex/network/models/NetworkDetailedMetrics;Lcom/blinkit/droiddex/storage/models/StorageDetailedMetrics;Lcom/blinkit/droiddex/battery/models/BatteryDetailedMetrics;JJJ)V
+(JLjava/lang/String;Ljava/lang/String;Lcom/blinkit/droiddex/cpu/models/CpuRawPerformanceMetrics;Lcom/blinkit/droiddex/memory/models/MemoryRawPerformanceMetrics;Lcom/blinkit/droiddex/network/models/NetworkRawPerformanceMetrics;Lcom/blinkit/droiddex/storage/models/StorageRawPerformanceMetrics;Lcom/blinkit/droiddex/battery/models/BatteryRawPerformanceMetrics;JJJ)V
+jp_powered_axis
+jp_powered_axis_npci
+jp_powered_axis_npci_juspay
+kCAMPAIGNS_CORE_1.6.0_UniversalLinkClickHandler scheduleRetry(): scheduling retry not required in background
+keep-alive
+	keepAlive
+Keep-Alive
+KEEP_ALIVE
+"KEY_BATTERY_CHARGING_PROXY_ENABLED
+!KEY_BATTERY_NOT_LOW_PROXY_ENABLED
+KEY_FOREGROUND_SERVICE_TYPE
+keywords" content="w3.org/1999/xhtml"><a target="_blank" text/html; charset=" target="_blank"><table cellpadding="autocomplete="off" text-align: center;to last version by background-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://
+KLandroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver$a;
+,kotlinx.coroutines.DefaultExecutor.keepAlive
++kotlinx.coroutines.scheduler.keep.alive.sec
+lambda$getForegroundInfoAsync$0
+lambda$getPowerManagerInfo$30
+&lambda$isBatteryOptimizationEnabled$29
+)lambda$openBatteryOptimizationSettings$28
+"lambda$openPowerManagerSettings$31
+lambda$stopForegroundService$32
+Landroid/os/PowerManager;
+"Landroid/os/PowerManager$WakeLock;
+(Landroid/text/style/BackgroundColorSpan;
+)[Landroid/text/style/BackgroundColorSpan;
+(Landroid/text/style/ForegroundColorSpan;
+)[Landroid/text/style/ForegroundColorSpan;
+;Landroidx/work/impl/background/systemalarm/ConstraintProxy;
+>Landroidx/work/impl/background/systemalarm/RescheduleReceiver;
+>Landroidx/work/impl/background/systemalarm/SystemAlarmService;
+:Landroidx/work/impl/background/systemjob/SystemJobService;
+<Landroidx/work/impl/background/systemjob/SystemJobService$a;
+<Landroidx/work/impl/background/systemjob/SystemJobService$b;
+/Lapp/notifee/core/event/ForegroundServiceEvent;
+largeTitleBackgroundColor
+>Lcom/blinkit/droiddex/battery/models/BatteryAverageThresholds;
+@()Lcom/blinkit/droiddex/battery/models/BatteryAverageThresholds;
+<Lcom/blinkit/droiddex/battery/models/BatteryDetailedMetrics;
+>()Lcom/blinkit/droiddex/battery/models/BatteryDetailedMetrics;
+@Lcom/blinkit/droiddex/battery/models/BatteryExcellentThresholds;
+(Lcom/blinkit/droiddex/battery/models/BatteryExcellentThresholds;Lcom/blinkit/droiddex/battery/models/BatteryHighThresholds;Lcom/blinkit/droiddex/battery/models/BatteryAverageThresholds;)V
+;Lcom/blinkit/droiddex/battery/models/BatteryHighThresholds;
+=()Lcom/blinkit/droiddex/battery/models/BatteryHighThresholds;
+(Lcom/blinkit/droiddex/memory/models/MemoryThresholds;Lcom/blinkit/droiddex/cpu/models/CpuThresholds;Lcom/blinkit/droiddex/network/models/NetworkThresholds;Lcom/blinkit/droiddex/storage/models/StorageThresholds;Lcom/blinkit/droiddex/battery/models/BatteryThresholds;)V
+)Lcom/ocetnik/timer/BackgroundTimerModule;
++Lcom/ocetnik/timer/BackgroundTimerModule$a;
++Lcom/ocetnik/timer/BackgroundTimerModule$b;
++Lcom/ocetnik/timer/BackgroundTimerModule$c;
+;Lcom/reactnativeandroidwidget/RNWidgetBackgroundTaskWorker;
+.Lcom/supersami/foregroundservice/MainActivity;
+LCore_ReportsManager setupForegroundPeriodicFlush() : Scheduling sync, time: 
+lExpedited WorkRequests require a ListenableWorker to provide an implementation for`getForegroundInfoAsync()`
+^Lexpo/modules/notifications/notifications/background/BackgroundRemoteNotificationTaskConsumer;
+[Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$1;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$2;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$3;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$4;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$5;
+Lexpo/modules/notifications/notifications/background/ExpoBackgroundNotificationTasksModule$definition$lambda$3$$inlined$AsyncFunction$6;
+listChoiceBackgroundIndicator
+ll_background
+LLcom/streamvideo/reactnative/keepalive/StreamCallKeepAliveHeadlessService$a;
+Ln: image/vnd.net-fpxveeimage/vnd.pco.b16image/vnd.valve.source.texture-boximage/x-3dshowInRecentsimage/x-cmu-rasterisk-simpleimage/x-picture-in-picture-bottom-right-outlineimage/x-portable-anymap-marker-check-outlineimage/x-portable-pixmap-marker-downotifyTaskFinishedimage/x-xbitmap-marker-left-outlineimage/x-xpixmap-marker-minus-outlineimageAttachementContaineresource_executionimageAttachementLoadingContaineresource_mime_typeimageAttachmentStyleimageBackgroundIdimageContaineresponse successSubscriptionimageKeyshowSupportNoticeimageNameimagePickeresponseDataReadyimagePreviewRetryIconSizeimageSlotshowTitle[RNScreens] Incorrect icon format for Android. You must provide `imageSource` or `drawableResource`.imageStyleimageWrappertenkpromiseWithOptionalCallbackground_image_url.path.parameter.imaglineimaskn works only with positive numbersimgStyleimmediateStoppedflushSyncWorkAcrossRoots_implForWrapperunContours?anon_0_importSharedKeyimulngsupper-latincrementBadgeCountrackViewedAlertToggle?anon_0_getCardBincrementLivenessRetryFailed to update your availability, please try againdexEndNo internet connection. Please refresh the page or try againdexStartrackViewedAppRatingBsCouldn't find values for transition progress. Are you inside a screen in Native Stack?anon_0_blockUser successfully logged indicatorContainerStylearrow-square-indicatorStylebeer-steindicatorWrapperformScrollSteparseAuthorityframe-corners-individualRecordingSubjectrackViewedAppRatingFeedbackBsisNodeEnvinfiniteQueryOptionsnippet_countparseNumericPatternormalizeRootMarginfinityparseUserinfoSheetCertificateTitleUnknown status_infoSheetCertificatesContaineretryTimedOutBoundarygrunt dist && git add dist/recordings/experts/earnings-dashboard/v2/tdr_infoSheetDividerLineUnable to fetch account deletion infoSheetGradientContainereturn __p
+Ln: Mass value must be greater than 0withMenuContext is deprecated and it might be removed in future releases, use MenuProvider instead.Mic init failedMicrophone permission grantedMigrating awayNot enough entropy. Minimum is: Missing Dodo checkout URLMissing configuration for PurchaseConnectorMissing index!Missing native implementation of MutationObserverManager: could not start observing target because MutationObserver with ID Missing or invalid FirebaseOptions property 'databaseURL'.Missing or invalid FirebaseOptions property 'messagingSenderId'.Missing or invalid FirebaseOptions property 'projectId'.Missing or invalid FirebaseOptions property 'storageBucket'.Missing required 'name' member of PermissionDescriptor.Missing the bundle start time on the global object.Missing the root component first constructor call timestamp.Missing/invalid value : MoEActiongetMoECampaignData(): Payload: MoEngage push registration failed:Mobile number before validation Moengage initializedMontCurveMtMust be between 0 and 63: Must provide a hilo val of "<" or ">"Must provide a valid failureCallbackMust set exactly one of itemVisiblePercentThreshold or viewAreaCoveragePercentThresholdcreateNativeThreadFactory[NATIVE] Failed to parse Hermes Profile JSONativeTiming is availableanimatedStyleHandleToJSONativeWorkletsconvertNativeSpansToSpanJSONavigating to deep link:handleAppsFlyerDeepLinkNavigation error: handleHomeNavigation to top lefthasOwnOrPrototypeToJSONeed Support for User: - FIREBASE_RAW_JSONeed x coordinateNegativeFlowModalNesting touch handlers with native animated driver is not supported yetNetwork listener calledNetwork request failedNetwork request timed out waiting for loopback streamsNew call created and registered: New web implementation is enabled by default. This function will be removed in Gesture Handler 3.NitroModules are not supported in Expo Go! Use EAS (`expo prebuild`) or eject to a bare workflow instead.No "projectId" found. If "projectId" can't be inferred from the manifest (for instance, in bare workflow), you have to pass it in yourself.No BannersNo DSN provided, client will not send events.No EarningsList query foundNo ExchangeRates query found in cache to refresh.No Intl support, please use an Intl polyfill!No Sentry client available, profiling is not startedNo UPI apps foundNo UserWallet query found in cache to refresh.No active call instance available for keep-alive task; skipping.No backend was added via i18next.use. Will not load resources.No background message handler has been set. Set a handler via the "setBackgroundMessageHandler" method.No call session provided. Ignoring call.rejected event.No callback found for timerID No callback provided to pbkdf2No calls yetNo client available to capture log.No client available to capture metric.No client configured on scope - will not capture event!No client configured on scope - will not capture exception!No client configured on scope - will not capture message!No client setup, cannot send feedback.No compatible image picker library found. Please provide a valid image picker library.No details availableNo dimension set for key No dsn provided, will not send outcomesNo element indexed by No events allowed.No fontFamily can be used for the provided options: No fontFamily can be used for the provided source: No info about this app.No matching valuesNo mutationFn foundNo permission to publish No publish options found for No quick help section matched title:No scrollTo method provided. This may be because you have two nested VirtualizedLists with the same orientation, or because you are using a custom component that does not implement scrollTo.No session description providedNo task registered for key No timeout provided.createNoAudioDetectorNoConnectivityScreenNoRandomHostFoundScreenNoise cancellation is disabled for this call type.Noise cancellation is not available.Non-whitespace before {[.
+loadBackgroundImage
+;Lorg/apache/commons/lang3/concurrent/BackgroundInitializer;
+;Lorg/apache/commons/lang3/concurrent/BackgroundInitializer<
+@Lorg/apache/commons/lang3/concurrent/MultiBackgroundInitializer;
+	LOW_POWER
+lowPowerMode
+LOW_POWER_MODE
+LPushBase_9.7.0_GlobalPushBaseStateObserver onStateChange(): APP_FOREGROUND: 
+##m3_button_background_color_selector
+#m3_button_background_color_selector
+##m3_button_foreground_color_selector
+#m3_button_foreground_color_selector
+m3_card_foreground_color
+m3_chip_background_color
+m3_dark_hint_foreground
+m3_dynamic_dark_hint_foreground
+m3_dynamic_hint_foreground
+!m3_elevated_chip_background_color
+%%m3_fab_efab_background_color_selector
+%m3_fab_efab_background_color_selector
+%%m3_fab_efab_foreground_color_selector
+%m3_fab_efab_foreground_color_selector
+m3_hint_foreground
+##m3_navigation_item_background_color
+#m3_navigation_item_background_color
+m3_popupmenu_background_overlay
+m3_sys_color_dark_background
+m3_sys_color_dark_on_background
+''m3_sys_color_dynamic_dark_on_background
+'m3_sys_color_dynamic_dark_on_background
+%%m3_sys_color_dynamic_light_background
+%m3_sys_color_dynamic_light_background
+((m3_sys_color_dynamic_light_on_background
+(m3_sys_color_dynamic_light_on_background
+m3_sys_color_light_background
+  m3_sys_color_light_on_background
+ m3_sys_color_light_on_background
+m3_tabs_background
+m3_tabs_transparent_background
+((m3_text_button_background_color_selector
+(m3_text_button_background_color_selector
+((m3_text_button_foreground_color_selector
+(m3_text_button_foreground_color_selector
+%%m3_timepicker_button_background_color
+%m3_timepicker_button_background_color
+&&m3_timepicker_display_background_color
+&m3_timepicker_display_background_color
+MAC_POWERPC
+Make sure that the expo-audio config plugin is properly configured with 'enableBackgroundPlayback: true' to avoid issues with lock screen controls and background audio playback.
+Make sure that the expo-audio config plugin is properly configured with 'enableBackgroundRecording: true' to avoid issues with background recording.
+Make sure that the expo-video config plugin is properly configured to avoid issues with displaying the now playing notification and sustaining background playback.
+Many artistspoweredperformfictiontype ofmedicalticketsopposedCouncilwitnessjusticeGeorge Belgium...</a>twitternotablywaitingwarfare Other rankingphrasesmentionsurvivescholar</p>
+markImportantWhileForeground
+maskedWalletDetailsBackground
+##maskedWalletDetailsButtonBackground
+)MaterialAlertDialog_backgroundInsetBottom
+&MaterialAlertDialog_backgroundInsetEnd
+(MaterialAlertDialog_backgroundInsetStart
+&MaterialAlertDialog_backgroundInsetTop
+"MaterialAlertDialog_backgroundTint
+!MaterialButton_android_background
+MaterialButton_backgroundTint
+!MaterialButton_backgroundTintMode
+MaterialButton manages its own background to control elevation, shape, color and states. Consider using backgroundTint, shapeAppearance and other attributes where available. A custom background will ignore these attributes and you should consider handling interaction states such as pressed, focused and disabled
+MaterialCalendar_backgroundTint
+%%material_emphasis_disabled_background
+%material_emphasis_disabled_background
+material_on_background_disabled
+)material_on_background_emphasis_high_type
+&material_on_background_emphasis_medium
+&material_personalized_color_background
+)material_personalized_color_on_background
+%material_personalized_hint_foreground
+-material_personalized_hint_foreground_inverse
+!MaterialTimePicker_backgroundTint
+%%material_timepicker_button_background
+%material_timepicker_button_background
+maybeStartForegroundService
+mBackgroundTintHelper
+MDo not set the background drawable; Chip manages its own background drawable.
+MDo not set the background resource; Chip manages its own background drawable.
+<measurement.client.sessions.enable_fix_background_engagement
+?measurement.id.client.sessions.enable_fix_background_engagement
+!MenuView_android_headerBackground
+MenuView_android_itemBackground
+, mForegroundServiceType=
+MLandroidx/work/impl/background/systemalarm/ConstraintProxy$NetworkStateProxy;
+mLastBatteryLevel
+mLastBatteryState
+mLastPowerSaveState
+MLcom/streamio/videofiltersreactnative/factories/VirtualBackgroundVideoFilter;
+mock_labelBackgroundColor
+"MockView_mock_labelBackgroundColor
+moe_debugger_background_color
+mOpensAppToForeground
+mPowerManager
+mrecreateReactContextInBackground should only be called after the initial createReactContextInBackground call.
+MThe "backgroundColor" is invalid, supported formats are #RRGGBB or #AARRGGBB.
+))mtrl_alert_dialog_background_inset_bottom
+)mtrl_alert_dialog_background_inset_bottom
+&&mtrl_alert_dialog_background_inset_end
+&mtrl_alert_dialog_background_inset_end
+((mtrl_alert_dialog_background_inset_start
+(mtrl_alert_dialog_background_inset_start
+&&mtrl_alert_dialog_background_inset_top
+&mtrl_alert_dialog_background_inset_top
+)mtrl_alert_dialog_picker_background_inset
+%%mtrl_calendar_dialog_background_inset
+%mtrl_calendar_dialog_background_inset
+mtrl_card_view_foreground
+mtrl_chip_background_color
+!!mtrl_choice_chip_background_color
+!mtrl_choice_chip_background_color
+mtrl_dialog_background
+mtrl_filled_background_color
+##mtrl_navigation_bar_item_background
+#mtrl_navigation_bar_item_background
+%%mtrl_navigation_item_background_color
+%mtrl_navigation_item_background_color
+mtrl_popupmenu_background
+!!mtrl_popupmenu_background_overlay
+!mtrl_popupmenu_background_overlay
+&&mtrl_snackbar_background_corner_radius
+&mtrl_snackbar_background_corner_radius
+,,mtrl_snackbar_background_overlay_color_alpha
+,mtrl_snackbar_background_overlay_color_alpha
+MultiBackgroundInitializer.java
+!MultiBackgroundInitializerResults
+mUnable to find com.supersami.foregroundservice.notification_channel_name in manifest. Falling back to default
+          must be between 1 and once with JS version is longer than 256 characterswireNetworkTaskAbortSignal.timeout requires a timeout between 0 and updates on WhatsApp/SMS./**/initializers.native.{js,ts}\b([yr]\d{2}) biz co com edu gov info net org store tv club com ebiz edu game gov idv mil net org co ed gv it og pb com edu gob net org com edu gov ind mil net org rochest w com edu gov mil net nom org com gov mil net org && <= and <= bytes, got options layoutHeighttpHeadersToSpanAttributesetProgress\b(dragon[- ]+touch |dt)(\w{5}) biz co edu gen gov info net org co com consulado edu embaixada gov mil net org principe saotome store co net org com edu gob nom org com edu gov inf name net org pro com edu gov mil net org per dni fed isa kids nsn + and reason: can be used only on Worklet Runtimes.opentelemetry.proto.resource.v1.Resource.entityRefs: object expected\b(k88) biz com de edu gov info mob net org tel co com edu gob info mil net org web com edu eun gov mil name net org sci com edu gob org red works only with positives\b(lvtel\-)?(v1[12]) biz com edu fam gob gok gon gop gos gov net org web co com edu gov mil net org rs unbi unmo unsa untz unze com edu fin gov info med mil net org pro com edu gov i mil net ngo org com edu gov info med net org tv com edu gov mil nom org prd tm du et om ov rg -> since tab moved to the background, op: and will be removed in the near futurechargeSubtitleFontWeighttps://sandbox.cashfree.com.android.settings.NAVIGATION_MODE_SETTINGSwitzerlandmarksubtitleNumberOfLines\b(ns-?\w{0,9}) biz com edu gov info name net org co com edu gov net nom org com edu gob gov int mil net org tur com edu gov i mil net org com edu gov int net nome org publ com edu gov mil org line (\d+).*script (?:in )?(\S+)(?:: in function (\S+))?$$typeofJsonValue\b(nx\d{3}j) biz com edu gov info net org co com gov ltd me net org plc com edu gob gov int mil net org tv com edu gov id med net org plc sch com edu gov med net org pub sch com edu gov net org plo sec wv\).+(chrome)\/([\w\.]+)\s+-\s+(?![^(]*\))\b(q(?:mv|ta)\w+) biz com edu gov mil mobi name net org sch co com k12 net org com edu gob ind mil net org com edu gov idn net org per com edu gov mil name net org sch com edu gov net org presse !importantForAccessibilityManagergb(233, 227, 241)Please describe the issue, min 15 characters. The second argument of `unloadAsync()` can only be used with a `string` value as the first argument.INVALID_SPAN_CONTEXThe 'navigation' object hasn't been initialized yet. This might happen if you don't have a navigator mounted, or if the navigator hasn't finished mounting. See https://reactnavigation.org/docs/navigating-without-navigation-prop#handling-initialization for more details.min.jsapplication/x-silverlight-app_open_from_widget_addedismissTooltipBehaviorIOSEVERITY_NUMBER_UNSPECIFIEDynamic require defined at line (\d+), column (\d+)\s*(?:in (?:<anonymous function: ([^>]+)>|([^)]+))\(.*\))? in (.*):\s*$$require_externalElementInspectionEnabled-strip-variant-offunction makeMutableUI_Pnpm_mutablesTs9(initial){const{mutableHostDecorator}=this.__closure;const mutable=mutableHostDecorator({value:initial});return mutable;}Failed to call into JavaScript module method is not implemented for encoding: exceeds the interval of Dostt. I also agree to receiving updates on WhatsApp/ SMS./**/runtimeKind.{js,ts}	- Type 'today at' parameter, you must also supply the ' found in path: is likely a misspelling of Dostt. I also agree to receiving updates on WhatsApp/SMS./**/serializable.native.{js,ts}Failed to match body of: " not one of Dostt. I also agree to receiving updates via Whatsapp/SMS./**/workletRuntimeEntry.native.{js,ts}Signature without r or sun4\w[;\)] Fetch frames for child span end (aeobc)\b((?:brt|eln|hey2?|gdi|jdn)-a?[lnw]09|(?:ag[rm]3?|jdn2|kob2)-a?[lw]0[09]hn)(?: bui|\)|;)_pendingMarkers {
+)must be power of 2 between 2^1 and 2^30: 
+NALTER TABLE workspec ADD COLUMN `run_in_foreground` INTEGER NOT NULL DEFAULT 0
+nativeBackgroundAndroid
+native_call_background
+nativeContainerBackgroundColor
+nativeForegroundAndroid
+navigationBarBackgroundColor
+ NavigationBarView_backgroundTint
+ NavigationBarView_itemBackground
+!NavigationView_android_background
+NavigationView_itemBackground
+<&nbsp;&nbsp;&nbsp;"><a href="http://style="float:left;concerned with the=http%3A%2F%2Fwww.in popular culturetype="text/css" />it is possible to Harvard Universitytylesheet" href="/the main characterOxford University  name="keywords" cstyle="text-align:the United Kingdomfederal government<div style="margin depending on the description of the<div class="header.min.js"></script>destruction of theslightly differentin accordance withtelecommunicationsindicates that theshortly thereafterespecially in the European countriesHowever, there aresrc="http://staticsuggested that the" src="http://www.a large number of Telecommunications" rel="nofollow" tHoly Roman Emperoralmost exclusively" border="0" alt="Secretary of Stateculminating in theCIA World Factbookthe most importantanniversary of thestyle="background-<li><em><a href="/the Atlantic Oceanstrictly speaking,shortly before thedifferent types ofthe Ottoman Empire><img src="http://An Introduction toconsequence of thedeparture from theConfederate Statesindigenous peoplesProceedings of theinformation on thetheories have beeninvolvement in thedivided into threeadjacent countriesis responsible fordissolution of thecollaboration withwidely regarded ashis contemporariesfounding member ofDominican Republicgenerally acceptedthe possibility ofare also availableunder constructionrestoration of thethe general publicis almost entirelypasses through thehas been suggestedcomputer and videoGermanic languages according to the different from theshortly afterwardshref="https://www.recent developmentBoard of Directors<div class="search| <a href="http://In particular, theMultiple footnotesor other substancethousands of yearstranslation of the</div>
+NCore_ReportsManager backgroundSync() : Initiating background for all instances
+NCore_SyncHandler scheduleBackgroundSync() : Scheduling background sync, type: 
+NDo not set the background tint list; Chip manages its own background drawable.
+NDo not set the background tint mode; Chip manages its own background drawable.
+NET_CAPABILITY_FOREGROUND
+NEW_BACKGROUND
+'newBackgroundThreadHandoffProducer(...)
+newBackgroundThreadSpec
+newUIBackgroundTreadSpec
+newWakeLock
+NForeground location task cannot be started while the app is in the background!
+NInApp_10.3.0_ViewEngineUtils removeViewOnAppBackgroundIfRequired() : removing 
+NLandroidx/work/impl/background/systemalarm/ConstraintProxy$BatteryNotLowProxy;
+NLandroidx/work/impl/background/systemalarm/ConstraintProxy$StorageNotLowProxy;
+NLorg/apache/commons/lang3/concurrent/BackgroundInitializer$InitializationTask;
+N(Lorg/json/JSONObject;)Lcom/blinkit/droiddex/battery/models/BatteryThresholds;
+notification_action_background
+notification_background
+notification_foreground
+notification_icon_background
+**notification_small_icon_background_padding
+*notification_small_icon_background_padding
+,Notifying background state change listeners.
+nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedresearchexchangefavoritetemplatemilitaryindustryservicesmaterialproductsz-index:commentssoftwarecompletecalendarplatformarticlesrequiredmovementquestionbuildingpoliticspossiblereligionphysicalfeedbackregisterpicturesdisabledprotocolaudiencesettingsactivityelementslearninganythingabstractprogressoverviewmagazineeconomictrainingpressurevarious <strong>propertyshoppingtogetheradvancedbehaviordownloadfeaturedfootballselectedLanguagedistanceremembertrackingpasswordmodifiedstudentsdirectlyfightingnortherndatabasefestivalbreakinglocationinternetdropdownpracticeevidencefunctionmarriageresponseproblemsnegativeprogramsanalysisreleasedbanner">purchasepoliciesregionalcreativeargumentbookmarkreferrerchemicaldivisioncallbackseparateprojectsconflicthardwareinterestdeliverymountainobtained= false;for(var acceptedcapacitycomputeridentityaircraftemployedproposeddomesticincludesprovidedhospitalverticalcollapseapproachpartnerslogo"><adaughterauthor" culturalfamilies/images/assemblypowerfulteachingfinisheddistrictcriticalcgi-bin/purposesrequireselectionbecomingprovidesacademicexerciseactuallymedicineconstantaccidentMagazinedocumentstartingbottom">observed: &quot;extendedpreviousSoftwarecustomerdecisionstrengthdetailedslightlyplanningtextareacurrencyeveryonestraighttransferpositiveproducedheritageshippingabsolutereceivedrelevantbutton" violenceanywherebenefitslaunchedrecentlyalliancefollowedmultiplebulletinincludedoccurredinternal$(this).republic><tr><tdcongressrecordedultimatesolution<ul id="discoverHome</a>websitesnetworksalthoughentirelymemorialmessagescontinueactive">somewhatvictoriaWestern  title="LocationcontractvisitorsDownloadwithout right">
+<null cannot be cast to non-null type android.os.PowerManager
+obscureBackground
+OLcom/streamio/videofiltersreactnative/factories/VirtualBackgroundVideoFilter$a;
+ on a background thread
+onAppEnteredBackground
+onAppEnteredForeground
+onApplyBoxBackgroundMode
+onBecameBackground
+onBecameForeground
+onForegroundServiceEvent
+onThermalStatusChanged
+openAppToForeground
+openBatteryOptimizationSettings
+openPowerManagerSettings
+opensAppToForeground
+open_search_view_background
+orker.id, foregroundInfo)
+or you can use record.mirror to access the mirror instance during recording. You likely started a manual root span that never called `.end()`.PokerChip_udppx)Polystar 1Polystar Path 1Ponta Delgadaptivector-ellipse-outline_isExportingetFramesToPoppins-RegulargeTitleHideShadowater-percent-alertPopsiclearLogscedilottie_url@babel/plugin-transform-optional-chainingetFabricUIManagerenderRootSyncash-clock-digital-oceandroid.permission.RECEIVE_MMSaint Peter Port Moresby|Lae|Mount Hagen|Popondettap_ai_intro_completeRoot node can have only one childPropsun-angle-outline_sctpPort-Vila|Luganvillegal bufferedRequestCountopRefreshimParameterlessSetLocalDescriptionPraia|Mindelo|Espargos|AssomadaptNavigationThemecomparePre-comp 1Preferred payment methodNamePremature close frameHeighttps://play.google.com/store/apps/details?id=live.friend.dostt.send.gift_sentryBundlerPluginAppKey:INFOREGROUND_SERVICE_TYPE_SHORT_SERVICE connection state changedFACE_VERIFICATION_STATUSER_QUICK_ACTIONS_IMAGE_EXTENSIONativePreviewViewritableLengthermometer-chevron-up-circle-outline_encodePrimitiveTagIntegration installed: headingEditProfileScreenchooseAudioDeviceEndpointbaseProfileSetupStackActionsign-direction-minuseDynamicForm184.57 128 27.71-27.72a40 40 0 1 0-56.56-56.56L128 71.43l-27.72-27.71a40 40 0 1 0-56.56 56.56L71.43 128l-27.71 27.72a40 40 0 1 0 56.56 56.56L128 184.57l27.72 27.71a40 40 0 1 0 56.56-56.56ZM167 55a24 24 0 1 1 34 34l-27.72 27.72-33.97-33.97Zm-5.09 73L128 161.94 94.06 128 128 94.06ZM55 89a24 24 0 1 1 34-34l27.72 27.72-33.97 33.97Zm34 112a24 24 0 1 1-34-34l27.72-27.72 33.94 33.94Zm112 0a24 24 0 0 1-34 0l-27.72-27.72 33.94-33.94L201 167a24 24 0 0 1 0 34m-85-73a12 12 0 1 1 12 12 12 12 0 0 1-12-12TURNED_ONativeBlurTargetViewConfiget ProgressBarAndroid has been extracted from react-native core and will be removed in a future release. It can now be installed and imported from '@react-native-community/progress-bar-android' instead of 'react-native'. See https://github.com/react-native-progress-view/progress-bar-android-movedUnblock UserMinuseTransitionProgressPiecdsa/rsack-percentDecodeBytesMPEGLAYER15 Providenciales|Cockburn TownonSerializableObject is not iterable.PuducherryPuerto RiconSourceUopfunction PulseRingsTsx1(){const{interpolate,progress,outerInset}=this.__closure;return{top:interpolate(progress.value,[0,1],[0,-outerInset.v]),bottom:interpolate(progress.value,[0,1],[0,-outerInset.v]),left:interpolate(progress.value,[0,1],[0,-outerInset.h]),right:interpolate(progress.value,[0,1],[0,-outerInset.h]),opacity:interpolate(progress.value,[0,0.2,0.7,1],[0,0.9,0.7,0])};}PunjabberunOnRuntimeSyncFromIdheaderTitleAllowFontScalinget PushNotificationIOS has been extracted from react-native core and will be removed in a future release. It can now be installed and imported from '@react-native-community/push-notification-ios' instead of 'react-native'. See https://github.com/react-native-push-notification/iosVersionoopener noreferrerClickTimestampSecondsandroid.settings.MANAGE_CLONED_APPS_SETTINGSmartTVOSTYPEVALUES_FREEBSDT_ACCESS_REQUEST_START_PHOTO_PLAYBACKEEP_ALIVE_STOP_DEBOUNCE_MSEMATTRS_MESSAGING_DESTINATION_KINDostPushNotificationManager is not available._ownerWritableStreamI18nProvideregisterForProvisionalPushPinSlasharedActionPuzzlePiecellphone-markerEndPvuHAGa0NtOeOnMcaPl9Yemenorah-fire-hydrant-alertScreenNameVIEWED_COMMUNITY_GUIDELINES_MODALegacyDCIMDirzp_test_OY0V6VLqVCRpeQ3BQ4MPEG4TWINVQYZTRUECALLER_ANDROID_FOOTER_BUTTON_LATERMS_AND_CONDITIONS_LABEL_PART_1MQclpcmykeyboard-outline?anon_0_generateQrCodeUrlQQQQQuarkoi8-u8mdns-outlinebeforeOutgoingRequestSpandroid.settings.APPLICATION_DEVELOPMENT_SETTINGSealQuestionMarkViewedRNSVGSvgIOSEMRESATTRS_K8S_CRONJOB_UIDosttQueueWaitingScreenQuezon City|Davao|Caloocan|ManilastRejectCallButtonInsetsChangetActualHostAvailabilityhandleNavigateToQuickHelpOptionScreenableImagePrefetchingAndroid .+?; ([\w\. -]+)( bui|\))QuickHelpScreenableImagePrefetchingJNIBatchingAndroid .+?; ([^;]+?)(?: bui|; wv\)|\) applew).+? mobile safari-extension:Quito|Guayaquil|Cuenca|Santo Domingo de los Coloradostt://app/WalletScreen?source=widget_flowBalanceRate_isCancelledError occurred while fetching competition data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAC4BAMAAABUVL5sAAAAD1BMVEUAAAA2Llo3LVk4LFg2LVmgcvrUAAAABHRSTlMAgL9ARyeO/QAAA7pJREFUeNrtWltynDAQFBIHIFUcgCQ6AIk5AAjd/0ypxFk3ouUCNJofl/rHy75a09MzI7Q2DQ0NDQ0NDQ0NDQ0N9eF+xPh9MKpwPv6FLss7R9yMImz8j8nowb9IglFDF6N+KCNIdqMFcGjpBbVUXdzHqKsXUhJGNb2g1vz6azRgX8XulUwMtVZjFsWkvFz10s0ooEO+9Vpxj/6rp9eI5VsdE6eJcDCxilqICiZWMHBSMkBVA2vq1SVrVyr6Ea5VMjHqjytTwcAgRVJ0DAy9VoWUTNT3tQysZGIYmGNTKHfK0q6oFkysYWCuHB0DaxX9yHLx5JKrhVC0TGwjWNRMvNAuW6PoR4TCepnqLLuiicEyKJq4g2C6Rc+hsInlgtHCF41OrD65INisObksbKy2/YJg9U08sGBTbRN3YaBQQu2i74/mcQil6vZr5C0dQpGbGKJvdOA1VDVxd5LHooPR5BJPdwql5vaLeq9FQZKJpa1kOoUSKpq45+m+ZK93aUpSwRyuafslUguCIZRZamKoBYQT80QmlqnF38p6bSIDcyg2q5fw/uo8dx0upZMLLdadQ1kgkNDEOOGiYYXjVKGJ8V00rEggcErurxAKCwQTi9RCAW7UFcUm5vPAOFNXFBY9DggQyp76jnIkOyBwaeqtyMScEu7w4JRNLnyQOjyvACcWpR145g6PV1fp9mvE0jMd3tWZXDR3/Ud2cSXZfmHhvNpEoFlgYsjFHX4AJc3kXXSTyEfDTrz94ptE1qvS9ouG1Ud2sQT5PVcHg3FL78FIYUpqxWK1yLzMxNzhHVaLzItMzB0eB/S4CDRHC+AzFTjhAiSSHx9tpgJXqnmhXi7VizM/F5v4V5oVqOIp81PpEW4Xt7PUA0kEe5WZ2PLt7ZopDg8Seue9GpxoU0WrHyFPgYlzmyrKPDxcpFeX3YRS5mGvxybmsC2tPhLJQxPzdsfliwMeLjAx9wcujoFIaEAX/KSYXz0s+9TE/E7LX0yF8lQvitl99sVjSgITl/yk6Lk48JjfGadnanHml8xjMvFTA+eL42CRwDKEZwbm4rBMyAmdH6UEz8HDTPj4d4ie1EJxJCQg56DXaxKOl0iGz0jcdebZluzhbFSA1yEZ2JzbHZKQe3I/EK4CErTHbwn84ZP+8Poxqrd/+I2cXJAw0v9VAkBiI3DhLryZEe6SXNeJk5HcHFu+Aom5wiIn2a7niZiE1WKMUhIOhNFJSQZzh0VG8tPcQufLSQI46sO9vcM0NDQ0NDQ0NDQ0NHxF/AFGJOBYBWrb5gAAAABJRU5ErkJggg==?$CRCTFBShareButtonScrollShouldSetResponderCapturecharge_coins_gifts_ctaButtonDisabledrawer-collapsed-itemContentrain-car-box-fullscreen-exit_reasonChipSelectedandroid.settings.WIFI_DPP_CONFIGURATOR_AUTH_QR_CODE_GENERATORCTImageViewRegistrysASPNETCORE_DIAGNOSTICS_EXCEPTION_RESULT_VALUE_HANDLEDBSYSTEMVALUES_COCKROACHDBCASSANDRACONSISTENCYLEVELVALUES_ANY_SDRCTModalHostViewerLivestreamTopViewall-sconce-outlineBAGGAGE_KEY_PAIR_SEPARATORCTRefreshControlley-suitcase-rollinget ExceptionsManagerWIDGET_REMOVED_OUTSIDEFAULT_AGGREGATION_SELECTORCTScrollView allowTransformPropluseDeleteFundAccountDatable-headers-eye-offunction pnpm_FadeTs8(){const{delayFunction,delay,animation,config,initialValues,callback}=this.__closure;return{animations:{opacity:delayFunction(delay,animation(0,config)),transform:[{translateX:delayFunction(delay,animation(-25,config))}]},initialValues:{opacity:1,transform:[{translateX:0}],...initialValues},callback:callback};}android.settings.MEDIA_BROADCAST_DIALOGIN_USING_SMSEMATTRS_MESSAGING_PROTOCOL_VERSIONOTATION_NODEFAULT_AGGREGATION_TEMPORALITY_SELECTORCTSelectableTextHThreexps:MUSIC_HIGH_QUALITYOUR_PAST_CALLS_WILL_BE_DISPLAYED_HERECHARGE_DURING_CALL_SWITCH_TO_DOSTT_SIDEFAULT_BUTTON_COLORCTSinglelineTextInputView config getter callback for component `%s` must be a function (received `%s`).%sINIT_CHATTR_ASPNETCORE_DIAGNOSTICS_HANDLER_TYPENDING_TRAINING_VIDEO_SWITCH_DATAP_AGENT_RATING_SUBMIT_APP_RATING_FLOW_STORE_RATING_FLOW_HOST_RATING_FLOW_APP_RATING_FLOW_RATING_TIPSEMRESATTRS_FAAS_VERSIONOTIFICATION_RINGTONE_TIME_PURCHASELECT_FACE_CAPTURE_LIMITS_EXHAUSTEDEFAULT_ICON_COLORCTTextCtoregisterMutationotifyListenersFILE_SIZE_EXCEEDEDEFAULT_KEYBOARD_BEHAVIORCTView config not found for component `%s`NativeEventEmitter.removeAllListener()` requires a non-null argument.IN_CALL_GAME_NEW_ROUND_STARTED_FOREGROUND_SERVICE_ENABLEDEFAULT_KEYBOARD_BLUR_BEHAVIORCTVirtualTextHTworklet_(\d+):(\d+):(\d+)MINIMUM_CHARACTERS_REQUIREDOSTT_CALL_TYPE_SWITCH_RESPONSES_TOOL_CALL_EVENT_TYPESaint Croix|Charlotte Amalien-outlinextHopProtocol "feBlendCallButtonEndNTAP_UPDATE_PROFILE_CTAP_HOME_FEED_BANNER_TEXT_NODEFAULT_BUTTON_SHAPESEMATTRS_AWS_DYNAMODB_SEGMENT_PATTERNCMaskedView: Invalid `maskElement` prop was passed to MaskedView. Expected a React Element. No mask will render.BODY_PARSE_TIMEOUTAP_START_RANDOM_CALL_TRANSACTIONSEMATTRS_AWS_LAMBDA_INVOKED_ARNCSafeAreaContext for key ${key} not passed to native SDK, because it contains non-serializable values truncated ...QUEUE_SOURCERTIFICATE_UPLOAD_FAILED_TO_ADD_FAVOURITE_SOURCE_SCREENO_CERTIFICATESEMRESATTRS_AWS_ECS_CONTAINER_ARNCSafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/AppAndFlow/react-native-safe-area-contextTypeswap-horizontal-hiddenSubtitleIdTAP_VIDEO_CALL_TRIGGERED_ON_SCREENO_WEBSOCKET_LOGSEMRESATTRS_AWS_ECS_TASK_ARNCViewPagergba(0, 0, 0, 0.85)OFFER_LAYOUT_DEFAULT_COLORSEMRESATTRS_AWS_EKS_CLUSTER_ARNCWebViewMessagingModulecfb7056cf1de042f9420bab396793c0c390bde74b4bbdff16a83ae09a9a7517applyRNFBAppCheckModuleventForIndexploreButtonTextractVersionResolvedisCameraPresentSyncreateSoundDetectoriginWhitelistToRegexpandCSSToRNFBAuthModuleventFunctionPUNJABIGINTEREST_IDEFAULT_PRESS_BEHAVIORNFBConfigModuleventImplINVALID_SPANIDEFAULT_STACK_BEHAVIORNFBCrashlyticsModuleventName: string expectedINVALID_UPI_ID_PLEASE_ENTER_A_VALID_UPI_IDEFAULT_TEXT_COLORNFBMessagingModulevent_processorstartOfWeekYearrow-bend-double-up-rightIS_CERTIFIEDH_NOT_SUITABLE_GENERATORNFBPerfModulexpo-audio: Failed to download asset, falling back to original source:FeFuncRNGestureHandlerModulexpo-audio: Failed to download source, using fallback:IRRNPDFPdfViewing Mobile Input Screen changed country, but a value of is requesting to share their camera_permission_nudgeBannerFACE_DETECTION_MODAL_STACK_BEHAVIORNPermissions RequestackedTopRadiuseEventListenerMOE_PUSH_CAMPAIGN_OBJ_ERRORNRendererenderActionStateTICKET_OPENAI_OPERATIONSEMRESATTRS_AWS_LOG_STREAM_ARNSModalScreenableImagePrefetchingOnUiThreadAndroid .+?; ([^;]+?)(?: bui|\) applew).+?(?! mobile) safari-web-extension:MOE_PUSH_TOKEN_OBJ_ERRORNSModulexpo-audio: Failed to download source, using original:MVRNSSafeAreaViewing Mobile Input Screen, calling loginUser opted to not give permissions to start a screen share stream.video.sfu.event.ICERestart$TypeMYRNSScreenContainergba(0, 0, 0, 0.90)MISSED_CALL_DATEXPERT_PERMISSION_CAMERA_PATH_IOSEMATTRS_FAAS_DOCUMENT_COLLECTIONOOP_LOGGER_PROVIDERNSScreenContentWrapperfMonitorV2EnabledisableIDFVCollectionopentagenderChangeInfolder-key-outlineandroid.settings.VOICE_CONTROL_AIRPLANE_MODERATEXPERT_PERMISSION_NOTIF_PATH_IOSEMATTRS_FAAS_DOCUMENT_OPERATIONOOP_METER_PROVIDERNSScreenFootertiary170ANDROID_THERMAL_STATE_SHEET_SNAP_POINTSEMRESATTRS_PROCESS_RUNTIME_DESCRIPTIONOT_INITIALIZED_ERRORNSScreenNavigationContainerInnerATTR_OTEL_STATUS_CODE_VALUE_ERRORNSScreenStackHeaderSubviewTargetAll()^RNSVGFeBlend-call-participants-spotlight-beam181.74 128 29.13-29.13a38 38 0 1 0-53.74-53.74L128 74.26 98.87 45.13a38 38 0 1 0-53.74 53.74L74.26 128l-29.13 29.13a38 38 0 1 0 53.74 53.74L128 181.74l29.13 29.13a38 38 0 1 0 53.74-53.74Zm-16.12-74.38a26 26 0 1 1 36.76 36.77l-29.13 29.13-36.76-36.77Zm-.85 74.38L128 164.77 91.23 128 128 91.23ZM53.62 90.38a26 26 0 1 1 36.76-36.76l29.13 29.13-36.76 36.77Zm36.76 112a26 26 0 1 1-36.76-36.76l29.13-29.13 36.76 36.76Zm112 0a26 26 0 0 1-36.76 0l-29.14-29.13 36.77-36.77 29.13 29.14a26 26 0 0 1 0 36.76M118 128a10 10 0 1 1 10 10 10 10 0 0 1-10-10?anon_0_resendOTP_PROVIDERNSVGFeFloodblackOpacityPH_CONSENT_LABEL_SEPARATORNSVGSvgViewModulexpo-device.family_namemagic-staffiliationPlayingetRNSentryOnDrawReporterNoopGaugeMetricReader can not be bound to a MeterProvider again.PLEASE_TRY_AGAIN_LATERNSentryReplayUnmaskFallbackNativeComponentPOORNWidgetBackgroundTaskEvent `ErrorEvent` captured as exception with message ` is invalid; the type checker function must return `null` or an `Error` but returned a stacked offer is cohort-ineligible for this userTransactionTypeg$parsewspanToTraceparentHeaderPUBLISH_TRACK_OUT_OF_ORDERNWidgetConfigurationScreenableImmediateUpdateModeForContentOffsetChangesdotologCrossPromotionAndOpenStoreactionsButtonDimmergeHeadersandroid.settings.USER_DICTIONARY_INSERTCRtpEncodingParametersafeValueVIEWED_RETRY_CONNECTION_CTAP_LEARN_MORE_ABOUT_DIAMONDS_CONVERSION_INFORCE_CHANGE_MAX_DURATION_SHORTCRtpSendParametersafety-gogglesFAASDOCUMENTOPERATIONVALUES_INSERTCVideoViewing OTP Verification Screen mobile: RTCViewPipIOSEMRESATTRS_K8S_DAEMONSET_UIDosttTextInputAdornment?anon_0_stopRTMPBroadcastRequestQualityEnumeric-4-box-multiple-outlineIS_AI_ONBOARDING_ENABLEDH_CHECK_P_NOT_SAFE_PRIMETRIC_KESTREL_REJECTED_CONNECTIONSEMATTRS_NET_TRANSPORTMPSettingsRequestQualityEnumeric-4-box-outlineHIGH_RATING_DENOMINATORacquetdsInfoTextPAST_SESSION_FAVOURITESEMRESATTRS_CLOUD_PROVIDERadioButton.Itemail-minus-outlinehandleAudioButtonPress in the scope of RadioButtonGroup will not be executed, use onValueChange insteaddIndexSizeError getting call:VIEWED_REPORT_OTHER_REASON_BSOCKET_STATUSEMRESATTRS_PROCESS_OWNERadioButtonIOSShowPreviewsSetting captured screenshot:MD3_ICON_OFFSET_SEAT_SETTINGS_IN_CARaise a complaintextDecoderBuffer overrunTransaction()application/vnd.kodak-descriptoreportUnhandledError sending healthCheckRequest to SFU_ERRORajasthankYouSubtitleflip-horizontalStackLayoutrackTapStartRandomCallScreenTestackedFABBackgroundColorVIEWED_INCHAT_RECHARGE_BSIMULATORankingas-station-in-use-outline_experimentsoundUrisValidSampleRate us on profiled eventContext/x-pascalability_model/obj || (obj = {});
+outlinedDropDownMenuBackground
+pageBackgroundColor
+panelBackground
+params.foregroundUpdater
+parseBatteryThresholds
+pauseAndAnalyzeBackgroundTrace
+paused_in_debugger_background
+people.in one =windowfooter_a good reklamaothers,to this_cookiepanel">London,definescrushedbaptismcoastalstatus title" move tolost inbetter impliesrivalryservers SystemPerhapses and contendflowinglasted rise inGenesisview ofrising seem tobut in backinghe willgiven agiving cities.flow of Later all butHighwayonly bysign ofhe doesdiffersbattery&amp;lasinglesthreatsintegertake onrefusedcalled =US&ampSee thenativesby thissystem.head of:hover,lesbiansurnameand allcommon/header__paramsHarvard/pixel.removalso longrole ofjointlyskyscraUnicodebr />
+PLandroidx/work/impl/background/systemalarm/ConstraintProxy$BatteryChargingProxy;
+popupMenuBackground
+#PopupWindow_android_popupBackground
+PopupWindowBackgroundState
+-PopupWindowBackgroundState_state_above_anchor
+Possible scales are:onVerificationComplete#ec407a9375ad6167ad54aa74c6348cc54d344cc5dc9487d847049d5eabb0fa03c8fbannersVersionRightAffixLayoutChangetAdvertisingId#eceff16f804244e46e2a09232d4aff3b59976b98fac14328a2d1a32496b49998f247#ede7f6#edededucedLayoutDirectionboardingStatuseConnectedUser entered OTP: #ee82eecf41253136e5f99966f21881fd656ebc4345405c520dbc063465b521409933#eee8aaclidwangle-obtuseCallSwitchModalActionsetUserAttributeISODateStringetScrollSize#eeeeeevdo_backpressureChangePromise_resolveComponentRefunction applyProgressToMatrix_Pnpm_utilTs6(progress,a,b){const{addMatrices,scaleMatrix,subtractMatrices}=this.__closure;return addMatrices(a,scaleMatrix(subtractMatrices(b,a),progress));}#eeff4119b88753c15bd6a693b03fcddbb45d5ac6be74ab5f0ef44b0be9475a7e4b40#ef535098ff1e1d9f14fb46a210fada6c903fef0fb7b4a1dd1d9ac60a0361800b7a00#ef6c00#ef9a9addRoutesToAllRoutestSet#efebe9#eff0f1#f0629248279b09b4d68dab21a9b066edda83263c3d84e09572e269ca0cd7f5453714#f08080#f0e68clkx-sjisAdvancedDuckingEnablediamondsuitoy-brick-minus-outline#f0e6c8k_4_3#f0f4c3b997d050ee5d423ebaf66a6db9f57b3180c902875679de924b69d84a7b375#f0f8ffefloodColoremoveIOSAudioSessionSubscriptionValidationResultFailureadUInt16BE#f0fcfeFuncRCTLog Out of range indexBaselectedDrawableIconResourceName#f0fff07f3118a9df035e9fad85eb6c7bfe42b02f01ca99ceea3bf7ffdba93c4750d#f0ffffffff ffffffff ffffffff fffffffe ffffffff ffffffff fffffffecomponenttransfer_transactionsetTransactionName#f1f8e9#f2f2f28773c2d975288bc7d1d205c3748651b075fbc6610e58cddeeddf8f19405aa8#f3e5f5c54754a8f71ee540b9b48728473e314f729ac5308b06938360990e2bfad125#f44336ca93621192daad9ffe7d92fa3830322b97701703b5cc40c951827c2b90db.operation.nameToKeyframes_frozenDscrew-flat-topAttached#f4511ec80fef360cbdd954160fadab352b6b92b53576a88fea4947173b9d4300bf19#f48fb1#f4a261ca7e64b7d605716c57706cef640b9addUnmountListenergba(149, 141, 165, 1)#f4a460a708f399ddebe8042ac0ab231d31f5#f4ff81#f50057#f554591ee355313d99721cf6993ffed1e3e301993ff3ed258802075ea8ced397e246#f57c00#f57f17#f5deb318e0ec3354028add669827f9d4b2870aaa971d2f7e5ed1d0b297483d83efd0#f5f5dcloneInstancellphone-screenshotInputrigger onPress#f5f5f5.9.6#f5fffaas.document.namedSetNew York City|Brooklyn|Queens|Philadelphiai_agent_background_gradient_footerLengthirdPartyErrorFilterIntegration#f6f6f6#f7f3fe_launchDarklyIntegrationormalizedSettings#f8bbd0#f8d9d895626548b65b81e264c7637c972877d1d72e5f3a925014372e9f6588f6c14baseTargetAudioBrowserPermission instance possibly disposed#f8f8ffefuncaughtException#f9a825e274d3d73766e63af7a487218e544e273adfc732221953b445397f3363145b9a89008199ecb62003c7f3bee9de9#f9fbe7#fa8072.16.840.1.101.3.4.1.43#faebd7924d4f7d43ea965a465ae3095ff41131e5946f3c85f79e44adbcf8e27e080e#faf0e6#fafad2a63a50ae401e56d645a1153b109a8fcca0a43d561fba2dbb51340c9d82b151#fafafaas.document.operationName#fb8c00fa9b18ebf331eb961537a45a4266c7034f2f0d4e1d0716fb6eae20eae29e994980d9917e22b76b061927fa04143d096ccc54963e6a5ebfa5f3f8e286c1#fbc02db.operation.batch.size-xsrfCookieName#fbe9e7#fce4ec-3#fdd835ac635d8 aa3a93e7 b3ebbd55 769886bc 651d06b0 cc53b0f6 3bce3c3e 27d2604b6dad0b5ae462507013ad06245ba190bb4850f5f36a7eeddff2c27534b458f2#fdf5e6#ff0000#ff00ffefuncblueGrey700#ff149370a4b5f43412ea25f514e8ecdad05266115e4a7ecb1387231808f8b45963#ff1744#ff3d00#ff4081#ff4500px-cp1255#ff5252%24#ff5722.16.840.1.101.3.4.1.44#ff6347d6d9a02c48927ebfb86c1359b1caf130a3c0267d11ce6344b39f99d43cc38#ff69b4c4fe99c775a606e2d8862179139ffda61dc861c019e55cd2876eb2a27d84b8a6d88f4ed9a925fc292c53b03300#ff6d00#ff6e4036edc931a60ae889353f77fd53de4a2708b26b6f5da72ad3394119daf408f9#ff6f00#ff70438136d603e858a3a5c440c38eccbaddc1d2942114e2eddd4740d098ced1f0d8#ff7c7c10dfb164c3425f5c71a3f9d7992038f1065224f72bb9d1d902a6d13037b47cameraFacing any issues?anon_0__addEventProcessort-clock-descending-outline#ff7f50#ff80abbreviationsuccequeueReactNativeMicrotaskull-scan-outline#ff8a65e4631150e62fb40d0e8c2a7ca5804a39d58186a50e497139626778e25b0674d#ff8a80#ff8c00#ff8f00#ff9100b610ec4ffb4760d5c1fc133ef6f6b12507a051f04ac5760afa5b29db83437#ff9800#ff9e808254be5797bb8f61c47c3dd523d68a80c8280bb840793234aa118f06231d6f1fc67e73c5a5deda0f5b496943e8#ffa000#ffa07ae96a2b657c07106e64479eac3434e99cf0497512f58995c1396c28719501ee#ffa500#ffa72600ca4b282cb986f85d0f1709979d8b44a09c07cb86d7c124497bc86f082120#ffab00#ffab4050a85 0c04b3ab f5413256 5044b0b7 d7bfd8ba 270b3943 2355ffb4#ffab91b649609489d613d1d5e590f78e6d74ecfc061d57048bad9e76f302c5b9c61#ffb300#ffb6c1#ffb74d9f92e716d1c73526fc99ccfb8ad34ce886eedfa8d8e4f13a7f7131deba9414685e97b1b5954bd46f730174136d57f1ceeb487443dc5321857ba73abeehive-outline#ffc00747a1317bbe9c6fc340b889ef8ab3aeefe93756b5340d2f3a4958a7abbf5e0146e77f6295a07b671cdc1cc107cefd#ffc0cbded9e4585a3d598f0442119b216e28#ffc107192b95 ffc8da78 631011ed 6b24cdd5 73f977a1 1e794811#ffc400#ffca28f0e773a8faa651c17eed746238fb7c481b9b5b43b2eb6374049bfa62c2e5e77f17fcc5298f44c8e3094f790313a69dce4a7d6c98e8d4a1aca87ef8d7003f83c230f3afa726ab40e52290be1c55#ffcc80#ffccbcy#ffcdd2#ffd180#ffd54fefuncgetDynamicSamplingContextFromClientrackRetryAlertCloseTapplication/ecmascript-text-play-outline#ffd600#ffd646e73150a76a697a29b2f4f4a7d3b55f3032f5892156e39ccd3d7915b9e1da2e6dac9e6f26e961118d14b8462e1661#ffd700#ffd740a30463a3305193378fedf31f7cc0eb7ae784f0451cb9459e71dc73cbef9482#ffdab9c398f186806f5d27561506e4557433a2cf15009e498ae7adee9d63d01b2396#ffdead12168595fe1be99252129b6e56b3391f7ab1410cd1e0ef3dcdcabd2fda224#ffe082#ffe0b268f5ef9ad51e4d78de3a750c2dc89b1e626d43505867999932e5db33af3d80#ffe4b5edd5cc23c51e87a497ca815d5dce0f8ab52554f849ed8995de64c5f34ce7143d100bfccc953b14aa980bf8207313e87b027d8514d35939f2e6892b19922154596941888336dc3563e3b8dba942#ffe4c49fc387f94a3022d00245e4590cc9feimage_11#ffe4e1#ffe57f97355b8db81c09abfb7f3c5b2515888b679a3e50dd6bd6cef7c73111f4cc0cameraPreviewActionsRoweather-partly-lightning-bolt-circle 5#ffe690#ffea00#ffeb3birthdate-yearpiecellphone-soundDetectorCleanupdateGcTime#ffebcdmiandroid.settings.DEVICE_NAMETRIC_DOTNET_JIT_COMPILATION_TIMEXPERT_CONSENT_CTA action is missing channels property: IN IP4 127.0.0.1
+POST_NOTIFICATIONS permission has not been granted. This permission is required when using background recording (allowsBackgroundRecording: true). Request notification permissions using AudioModule.requestNotificationPermissionsAsync() before calling prepareRecording().
+power
+power64
+Power Ballad
+powered_axis
+powered_by_juspay
+powerManager
+:PowerManager is null, therefore not creating the WakeLock.
+PowerManagerUtils
+, power of 2 sample size: 
+], power of two scaled: [
+power_pc
+powerpc
+POWERPC
+	powerpc64
+power_pc64
+powerReceiver
+power_rs
+power_rs64
+power_save_mode
+POWER_SAVE_MODE
+ProcessorForegroundLck
+progressBackgroundColor
+'Proximity wakelock RELEASED (screen on)
+QCore_ReportsManager backgroundSync() : Did report add succeed for all instances? 
+Q[headless] ensureReactContext: booting React context via keep-alive headless task
+QInApp_10.3.0_GlobalInAppStateObserver onStateChange(): processing app background 
+Q[service] repromoteForegroundIfNeeded: No next anchor candidate, not re-anchoring
+queryBackground
+RatingIconStyle{background:
+ReactBackgroundColorSpan.kt
+ReactForegroundColorSpan.kt
+<ReactInstanceManager.recreateReactContextInBackgroundInner()
+redbox_top_border_background
+"registerBackgroundBlurVideoFilters
+registerVirtualBackgroundFilter
+Releasing wakelock 
+removeBackgroundTaskConsumer
+removeThermalStatusListener
+!requestBackgroundPermissionsAsync
+!requestForegroundPermissionsAsync
+            `requires_battery_not_low`,
+requires_battery_not_low
+, requiresBatteryNotLow=
+                `requires_battery_not_low` INTEGER NOT NULL,
+//res/anim/rns_ios_from_left_background_close.xml
+res/anim/rns_ios_from_left_background_close.xmlPK
+res/anim/rns_ios_from_left_background_close.xmlu
+..res/anim/rns_ios_from_left_background_open.xml
+res/anim/rns_ios_from_left_background_open.xmlPK
+res/anim/rns_ios_from_left_background_open.xmlu
+//res/anim/rns_ios_from_left_foreground_close.xml
+res/anim/rns_ios_from_left_foreground_close.xmlPK
+res/anim/rns_ios_from_left_foreground_close.xmlu
+..res/anim/rns_ios_from_left_foreground_open.xml
+res/anim/rns_ios_from_left_foreground_open.xmlPK
+res/anim/rns_ios_from_left_foreground_open.xmlu
+res/anim/rns_ios_from_right_background_close.xmlPK
+res/anim/rns_ios_from_right_background_close.xmlu
+//res/anim/rns_ios_from_right_background_open.xml
+res/anim/rns_ios_from_right_background_open.xmlPK
+res/anim/rns_ios_from_right_background_open.xmlu
+res/anim/rns_ios_from_right_foreground_close.xmlPK
+res/anim/rns_ios_from_right_foreground_close.xmlu
+//res/anim/rns_ios_from_right_foreground_open.xml
+res/anim/rns_ios_from_right_foreground_open.xmlPK
+res/anim/rns_ios_from_right_foreground_open.xmlu
+>>res/color/abc_background_cache_hint_selector_material_dark.xml
+res/color/abc_background_cache_hint_selector_material_dark.xmlPK
+res/color/abc_background_cache_hint_selector_material_dark.xmluP
+??res/color/abc_background_cache_hint_selector_material_light.xml
+res/color/abc_background_cache_hint_selector_material_light.xmlPK
+res/color/abc_background_cache_hint_selector_material_light.xmluP
+//res/color/abc_hint_foreground_material_dark.xml
+res/color/abc_hint_foreground_material_dark.xml
+res/color/abc_hint_foreground_material_dark.xmlPK
+res/color/abc_hint_foreground_material_light.xml
+res/color/abc_hint_foreground_material_light.xmlPK
+res/color/m3_button_background_color_selector.xml
+res/color/m3_button_background_color_selector.xmlPK
+res/color/m3_button_foreground_color_selector.xml
+res/color/m3_button_foreground_color_selector.xmlPK
+&&res/color/m3_card_foreground_color.xml
+res/color/m3_card_foreground_color.xml
+res/color/m3_card_foreground_color.xmlPK
+&&res/color/m3_chip_background_color.xml
+res/color/m3_chip_background_color.xml
+res/color/m3_chip_background_color.xmlPK
+%%res/color/m3_dark_hint_foreground.xml
+res/color/m3_dark_hint_foreground.xml
+res/color/m3_dark_hint_foreground.xmlPK
+res/color/m3_fab_efab_background_color_selector.xml
+res/color/m3_fab_efab_background_color_selector.xmlPK
+res/color/m3_fab_efab_foreground_color_selector.xml
+res/color/m3_fab_efab_foreground_color_selector.xmlPK
+  res/color/m3_hint_foreground.xml
+res/color/m3_hint_foreground.xml
+res/color/m3_hint_foreground.xmlPK
+res/color/m3_navigation_item_background_color.xml
+res/color/m3_navigation_item_background_color.xmlPK
+res/color/m3_text_button_background_color_selector.xmlPK
+res/color/m3_text_button_background_color_selector.xmluP
+res/color/m3_text_button_foreground_color_selector.xml
+res/color/m3_text_button_foreground_color_selector.xmlPK
+res/color/m3_textfield_filled_background_color.xmlPK
+res/color/m3_textfield_filled_background_color.xmluP
+res/color/m3_timepicker_button_background_color.xmlPK
+res/color/m3_timepicker_button_background_color.xmluP
+res/color/m3_timepicker_display_background_color.xmlPK
+res/color/m3_timepicker_display_background_color.xmluP
+res/color/material_timepicker_button_background.xmlPK
+res/color/material_timepicker_button_background.xmluP
+''res/color/mtrl_card_view_foreground.xml
+res/color/mtrl_card_view_foreground.xml
+res/color/mtrl_card_view_foreground.xmlPK
+((res/color/mtrl_chip_background_color.xml
+res/color/mtrl_chip_background_color.xml
+res/color/mtrl_chip_background_color.xmlPK
+//res/color/mtrl_choice_chip_background_color.xml
+res/color/mtrl_choice_chip_background_color.xml
+res/color/mtrl_choice_chip_background_color.xmlPK
+**res/color/mtrl_filled_background_color.xml
+res/color/mtrl_filled_background_color.xml
+res/color/mtrl_filled_background_color.xmlPK
+res/color/mtrl_navigation_item_background_color.xml
+res/color/mtrl_navigation_item_background_color.xmlPK
+res/color-v31/m3_dynamic_dark_hint_foreground.xml
+res/color-v31/m3_dynamic_dark_hint_foreground.xmlPK
+,,res/color-v31/m3_dynamic_hint_foreground.xml
+res/color-v31/m3_dynamic_hint_foreground.xml
+res/color-v31/m3_dynamic_hint_foreground.xmlPK
+resumeBackgroundTrace
+/Retrying trigger URI registration in foreground
+RNBackgroundTimer
+(RNCore: recreateReactContextInBackground
+"RNDeviceInfo_batteryLevelDidChange
+RNDeviceInfo_batteryLevelIsLow
+ RNDeviceInfo_powerStateDidChange
+][RNScreens] Background subview is supported only for collapsing header types (medium, large).
+""rns_ios_from_left_background_close
+!!rns_ios_from_left_background_open
+""rns_ios_from_left_foreground_close
+!!rns_ios_from_left_foreground_open
+##rns_ios_from_right_background_close
+""rns_ios_from_right_background_open
+##rns_ios_from_right_foreground_close
+""rns_ios_from_right_foreground_open
+RNWidgetBackgroundTask
+!RNWidgetBackgroundTaskWorker.java
+rohit_bg_wakelock
+"RttConfig(isBackgroundSyncEnabled=
+            `run_in_foreground`,
+run_in_foreground
+                `run_in_foreground` INTEGER NOT NULL,
+runOnBackgroundThread
+rzp_poweredby
+said to havein the firstwhile othershypotheticalphilosopherspower of thecontained inperformed byinability towere writtenspan style="input name="the questionintended forrejection ofimplies thatinvented thethe standardwas probablylink betweenprofessor ofinteractionschanging theIndian Ocean class="lastworking with'http://www.years beforeThis was therecreationalentering themeasurementsan extremelyvalue of thestart of the
+sBackgroundTaskConsumers
+scaledForegroundBitmap
+scaledVirtualBackgroundBitmap
+scaleVirtualBackgroundBitmap
+&scheduled new background work with id 
+scrimBackground
+&ScrimInsetsFrameLayout_insetForeground
+<script </a></li></ul></div>associated with the programming language</a><a href="http://</a></li><li class="form action="http://<div style="display:type="text" name="q"<table width="100%" background-position:" border="0" width="rel="shortcut icon" h6><ul><li><a href="  <meta http-equiv="css" media="screen" responsible for the " type="application/" style="background-html; charset=utf-8" allowtransparency="stylesheet" type="te
+</script>other languagescompared to theportions of thethe Netherlandsthe most commonbackground:url(argued that thescrolling="no" included in theNorth American the name of theinterpretationsthe traditionaldevelopment of frequently useda collection ofvery similar tosurrounding theexample of thisalign="center">would have beenimage_caption =attached to thesuggesting thatin the form of involved in theis derived fromnamed after theIntroduction torestrictions on style="width: can be used to the creation ofmost important information andresulted in thecollapse of theThis means thatelements of thewas replaced byanalysis of theinspiration forregarded as themost successfulknown as &quot;a comprehensiveHistory of the were consideredreturned to theare referred toUnsourced image>
+SearchBar_backgroundTint
+SearchView_backgroundTint
+SearchView_queryBackground
+SearchView_submitBackground
+See https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#native-part-of-reanimated-doesnt-seem-to-be-initialized for more details.createSquareact-native-builder-bobDistancecreateStackParsereact-native-device-metrics: native module not found. Ensure the library is linked correctly. For Expo, use a development build (not Expo Go). For React Native CLI, rebuild the app.createStandardNavigationFactories only works with standard navigator objects, but got navigator of createStealthXhrTimeDurationoiseSuppressiono one acceptedNo `createStore` function was providedcreateStringifySafeWithLimitswitchTitlecreateSuspenseInfiniteQuerycreateSuspenseQuerycreateSynchronizablecreateTaskipIncomingPushInForegroundcreateTextShadowValuecreateThemeProvidercreateThemingetInitialsOfNamecreateTimeToInitialDisplay-box-multiple-outlinecreateTransformValuecreateTransportouchableDelayTimeoutcreateTurboModuleToExpoProxycreateUserFeedbackEnvelopenRightcreateV6CompatibleWithSentryReactRouterRoutingetInlineStylecreateV6CompatibleWrapUseRouteswitchTrackHeighttp.request.redirect_startCurrentProfileForActiveTransactioncreateValueIteratoreact-native-logs: crashlyticsTransport - No crashlytics instance providedcreateWebPropsBuildereact-native-logs: fileAsyncTransport - FileSystem not supportedcreateWebRuleBuildereact-native-logs: fileAsyncTransport - No FileSystem instance providedcreateWebSocketSignalChannelCall not createdBy$creationTimeuse-credentialscredit-card-chip-outlinecredit-card-clock-outlinecredit-card-edit-outlinecredit-card-fast-outlinecredit-card-lock-outlinecredit-card-marker-outlinecredit-card-refresh-outlinecredit-card-refund-outlinecredit-card-scan-outlinecredit-card-settings-outlinecredit-card-sync-outlinecredit-card-wireless-off-outlinecredit-card-wireless-outlinecreditedRowarningGradients'criticalAlert' expected a boolean value.crossOriginIframeStyleMirroreact-native-logs: sentryTransport - No sentry instance providedcrossOriginIsolatedragginguidelineTitlecrosshairs-gps-slashouldCenterContentoIntegercrowdrawable-crown-circle-outlinecryenginecustomerSupportTextractOffersV2ForAnalyticsatCardContainereact-native-network-logger: file-cssKeyframesRegistryfakeAvailabilityStatusForAnalyticssProcessorConfigetInnerSize@opentelemetry/api: Registered a global for language updated, refetching user home feedRefreshConfigetMaxListenersExceededWarninglobalSampleIntervalSecsupedots-triangle-down-outlineaes-128-ctrlKeycudarrlocalNamecularrpluralSeparatorcupcupboard-outlinecuporeact-native/Libraries/Blob/BlobManagercurXMLHttpRequest constructor calledcurYcurrencieswnwarhkcurrency-frac12currency-ilsymfonycurrency-inr_switchContainercurrency-jpycurrency-krwarningItemoticon-neutral-outlinecurrency-mntouchableGetPressRectOffsetBatchNotifyFunctioncurrency-ngnativeRuntimeSchedulerr_mediaCurrentTimecurrency-trycurrencySwitchConfigetInspectorDataForInstancecurrencySymbolsynagogue-outlinecurrency_typecurrentAgentimeZoneDelimitercurrentAnimationIDcurrentBookingIdribbble-logocurrentBorderRadiuseBlockDisclaimercurrentCentroidYOfTouchesChangedAftereactConsoleErrorHandlercurrentCodefaultBuffereadFloat_f32_cpycurrentColumn must be greater than or equal to 0, got currentEndpointTypecurrentGlobalOriginXMLHttpRequest doneResultcurrentGlobalOriginYcurrentInstancecurrentLanguageUtilcurrentObserverszlight-flood-updateEventHandlercurrentPageXMLHttpRequest errorIllustrationExpoWidgetsTokenReceivedcurrentPageYcurrentPropsafe-area-view-deprecatedcurrentPublishOptionsafeArea layout has changedcurrentReasonsafeCallbackcurrentRoundTripTimecurrentRouteCustom Screen Transition require screensRefs and currentScreenId to be provided.currentStickyIndexactUsedKeycurrentStreamCleanupsihandleOnUnmountrackTapContinueFaceCheckGuidelinecurrentTimeOffsetInMinutesafeNativeCall in connected state, syncing isCallAcceptedcurrentTimeScriptouchableHandleActivePressOutcurrentTimerIdrop-error-if-exclusively-contains-third-party-framescurrentlyFocusedFieldrop-shadowMenuContainermagnify-minus-cursor-default-outlinemagnify-plus-cursor-moveShouldSetResponderestoreDefaultscursorColoreactRouterV6Instrumentation was unable to wrap Routes because of one or more missing parameters.
+See https://docs.swmansion.com/react-native-worklets/docs/guides/troubleshooting#tried-to-synchronously-call-a-non-worklet-function-on-the-ui-thread for more details.opentelemetry.proto.trace.v1.TracesData.resourceSpans: object expected?anon_0_deleteNotificationChannelAsyncanRecord for at least 6 secondsInMonthandleFormChangetTransportTypesetNotificationHandlercreateMutationRecordButtonState_initializeRecording... useLocation: onremovetrack generation %dVIEWED_RAISED_COMPLAINT_SCREENotLessSlantEquallowsBackgroundRecordingRowBadgetChildNodeskphone-paddingInlineEndaws.dynamodb.selectSdtUserRectangle 1isTouchWithinInsetVoiceProcessingBypassedisc-alert-remove-outlinextGreaterSquareactionsButtonLayoutRectangle Path 1useRecyclerViewContextProviderefetchFundAccountspickSplatform_colorRedditLogobserveNotification handling timed out for ID buildStackedOffersSheetoRedmi 6 ProtobufLogsSerializerefJsonWriterWIDGET_COUNTAP_SEARCH_BARedmi 7TICKET_WAITING_ON_CUSTOMERedmi Note 7MCP_REQUEST_ID_ATTRIBUTECONNREFUSEDEFAULT_ENABLE_PAN_DOWN_TO_CLOSE_APP_RATING_SCREEN_LISTENER_FEEDBACK_CALL_WITH_EXPERTS_AVAILABILITY_PAUSE_UPDATESEMATTRS_EXCEPTION_STACKTRACE_PARENT_HEADERedmi Note 8 ProtobufMetricsSerializerefMethodfuseboxEnabledRelease to stop-broadcast-call_initiatedAttempted to log a message with an invalid logType (value: |
+selectableItemBackground
+""selectableItemBackgroundBorderless
+"selectableItemBackgroundBorderless
+SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN
+send_background
+sendPowerModeEvent
+ SentryReplayBackgroundProcessing
+.[service] demoteForeground: leaving foreground
+\[service] repromoteForegroundIfNeeded: Another call still holds the anchor, not re-anchoring
+=[service] repromoteForegroundType: nothing posted for anchor 
+setBackground
+setBackgroundColor
+setBackgroundDrawable
+setBackgroundDrawableResource
+setBackgroundImage
+setBackgroundInternal
+setBackgroundModeEnabled
+setBackgroundPosition
+setBackgroundRepeat
+setBackgroundResource
+setBackgroundSize
+setBackgroundTint
+setBackgroundTintList
+setBackgroundTintMode
+setBoxBackgroundColor
+setBoxBackgroundColorResource
+setBoxBackgroundColorStateList
+setBoxBackgroundMode
+setButtonBackgroundColor
+setCardBackgroundColor
+setCardForegroundColor
+setChipBackgroundColor
+setChipBackgroundColorResource
+setDrawerBackgroundColor
+setDropDownBackgroundDrawable
+setDropDownBackgroundResource
+setDropDownBackgroundTint
+setDropDownBackgroundTintList
+!setDropDownMenuBackgroundIfNeeded
+setForeground
+setForegroundAsync
+setForegroundGravity
+setForegroundService
+setForegroundServiceBehavior
+setHidesSharedBackground
+setImportantWhileForeground
+setInternalBackground
+setItemBackground
+setItemBackgroundRes
+setItemBackgroundResource
+setKeepAliveTime
+setLargeTitleBackgroundColor
+setNativeBackground
+setNativeBackgroundAndroid
+!setNativeContainerBackgroundColor
+setNativeForeground
+setNativeForegroundAndroid
+setNavigationBarBackgroundColor
+setObscureBackground
++setPendingIntentBackgroundActivityStartMode
+setPopupBackgroundDrawable
+setPopupBackgroundResource
+setPrimaryBackground
+setProgressBackgroundColor
+%setProgressBackgroundColorSchemeColor
+(setProgressBackgroundColorSchemeResource
+setRequiresBatteryNotLow
+setSBackgroundTaskConsumers
+setShutterBackgroundColor
+setSplitBackground
+setStackedBackground
+setStatusBarBackground
+setStatusBarBackgroundColor
+setStatusBarBackgroundResource
+setStatusBarForeground
+setStatusBarForegroundColor
+setStatusBarForegroundResource
+setSupportBackgroundTintList
+setSupportBackgroundTintMode
+-Setting a custom background is not supported.
+ setTranslucentBackgroundDrawable
+#setUpBackgroundViewElevationOverlay
+SETUP_SDK_FOR_BACKGROUND_MODE
+setUseDrawableOnForeground
+setWebViewTransparentBackground
+:[sgtm] Going background, trigger client side upload. appId
+&shouldDeliverCallbackOnForegroundClick
+shouldPlayInBackground
+shouldUseForegroundService
+'showPendingAlert() called in background
+shutter_background_color
+'SideSheetBehavior_Layout_backgroundTint
+*Silent keep-alive track not usable (state=
+)Silent keep-alive track refused to start.
+ skip_incoming_push_in_foreground
+skipIncomingPushInForeground
+*SnackbarLayout_backgroundOverlayColorAlpha
+SnackbarLayout_backgroundTint
+!SnackbarLayout_backgroundTintMode
+Spinner_android_popupBackground
+splashscreen_background
+start_background_task
+startBackgroundTask
+startBackgroundTrace
+Started foreground service 
+startForeground
+startForegroundService
+START_FOREGROUND_SERVICE_ERROR
+starting background work
+]: Starting foreground for call
+startNewBackgroundThread
+!startNewBackgroundThread$lambda$0
+startThermalStatusUpdates
+"startThermalStatusUpdates$lambda$2
+statusBarBackground
+statusBarBackgroundColor
+statusBarForeground
+staysActiveInBackground
+SThe "buttonBackgroundColor" is invalid, supported formats are #RRGGBB or #AARRGGBB.
+stopAndMaybeEmitBackgroundTrace
+stop_background_task
+stopBackgroundTask
+stopBackgroundTrace
+stopForeground
+stopForegroundService
+Stopping foreground service
+Stopping foreground work for 
+stopThermalStatusUpdates
+stream_call_foreground_service
+Stream call keep-alive
+"StreamCallKeepAliveHeadlessService
+%StreamCallKeepAliveHeadlessService.kt
+ stunCandidateKeepaliveIntervalMs
++ styleContainer() : background has content.
+submitBackground
+  --success-color: retrieving has member 'cancel' thattachedImagesContaineresetShadowRootsmusdr-8-bitRateLimitError encountered while fetching Expo token: model/vnd.usdarkencryptBlockRawPerformanceEntryTypeValues map doesn't contain: WIDGET_USER_TYPESPAN_STATUS_ERRORawRecordingSettingsResponseModeEnumeric-5-box-multiple-outlinecurrencyContainereact-native/Libraries/ReactNative/ReactFabricPublicInstance/ReactFabricPublicInstance?anon_0_registerBackgroundBlurVideoFiltersReactNativeBlobUtilCanceledFetchErrorRetryClassManagerefetchPastSessions[ReactNativeErrorHandlers] Error while flushing the event cache after uncaught error._syncStylePropsBackToReactNativeRenderer-dev\.js$pathToUrlEncodedStringetReactNavigationIntegrationavigateToHelpAndSupportActionItemoticon-wink-outlineapplication/vnd.adobe.fxplaceholderTinternalBinaryRead less than a secondary0beginCoordinatorWscrollResponderKeyboardDidShowMuchToReadCvLogobserveDevice registration failed:application/vnd.eszigno3+xmlbrkey2Realmedical-cotton-swabout {{count}} monthsInQuarteresponseInterceptorId#observershouldUseReanimatedCustomWebAnimationsStyleEndiversifyapplication/x-mswrite after endCallReason: can only be used on a ReadableStreamDefaultReader.prototype.parseFileHostCardCallCTAP_ADD_COINS_CTAP_AND_HOLD_TO_SPEAKERecent sessionsqsubeaker-remove-outlinewreathandleRecharge Wallet refreshed after payment:ATTR_DB_RESPONSE_STATUS_CODE_ERRORecharge to connect with your dostt.face_ack_statusBarColorVIEWED_LOW_BALANCE_BOTTOM_SHEETAP_RESOLVED_TICKET_BANNERecharge to keep talking. matchRoutes: on the UI thread.
+&SYNC_TYPE_APP_BACKGROUND_FALLBACK_SYNC
+SYNC_TYPE_APP_BACKGROUND_SYNC
+'SYNC_TYPE_BACKGROUND_MODE_PERIODIC_SYNC
+SYNC_TYPE_BACKGROUND_SYNC_RETRY
+"SYNC_TYPE_PERIODIC_BACKGROUND_SYNC
+systemDeterminedForeground
+SystemForegroundDispatcher.java
+SystemForegroundService.java
+tabBackground
+tabBarBackgroundColor
+!, tabBarItemBadgeBackgroundColor=
+tabBarItemBadgeBackgroundColor
+TabLayout_tabBackground
+%TabsAppearance(tabBarBackgroundColor=
+#tagWithPrefix("BatteryChrgTracker")
+%tagWithPrefix("BatteryNotLowTracker")
+tagWithPrefix("WakeLocks")
+'tagWithPrefix("WorkForegroundRunnable")
+tapp is in foreground and skipIncomingPushInForeground=true, letting JS handle call.ring 
+TCore_ReportsManager syncDataForAllInstances() : App in foreground, will not proceed.
+textBackground
+textBackgroundPanX
+textBackgroundPanY
+textBackgroundRotate
+textBackgroundZoom
+"TextInputLayout_boxBackgroundColor
+!TextInputLayout_boxBackgroundMode
+ The current box background mode 
+THERMAL_ERROR
+thermalStateDidChange
+thermalStatusListener
+ThreadConfig(defaultLightweightExecutor=null, defaultBackgroundExecutor=null, defaultBlockingExecutor=null, defaultCameraExecutor=
+THROTTLE_BACKGROUND
+<title>= window.determineer&quot; played byand early</center>from thisthe threepower andof &quot;innerHTML<a href="y:inline;Church ofthe eventvery highofficial -height: content="/cgi-bin/to createafrikaansesperantofran
+toggleWebviewBackground
+tooltip_background_dark
+tooltip_background_light
+Tooltip_backgroundTint
+tooltipForegroundColor
+tooltipFrameBackground
+top_background_color_list
+>TopicsSyncTask's wakelock was already released due to timeout.
+) to the foreground
+<!--towardsRecordsPrivateForeignPremierchoicesVirtualreturnsCommentPoweredinline;povertychamberLiving volumesAnthonylogin" RelatedEconomyreachescuttinggravitylife inChapter-shadowNotable</td>
+>tryStartForeground: Failed to start foreground service (types=
+tUnable to find com.supersami.foregroundservice.notification_channel_description in manifest. Falling back to default
+Type: isFlattenableAndroidAntialiasedBorderRadiusClipping-ponget Appearanceblueprinter-alertoThenableAndroidTextMeasurementOptimizationscnECould not load bundleLoadedFromServerCallContextControllereflectionScalarDefaultrackUsedThenableBridgelessArchitecturec b 3is_ticket_reopen_enableCppPropsIteratorSettertiary80image/x-pcx-amz-cf-popoverFullScreenableNetworkEventReportingetDsnackbarMessagetAuthTagetMinRecomputeIndexecuteSchedule?anon_0_enableSpeakingWhileMutedNotificationuvviewed_call_details_screenableVirtualViewDebugFeaturesendButtonWrapperformance_thresholdsapplication/x-dviewed_call_queue_screenable_timer_incoming_call_ui.action.touchExplorationDidChangen_ai.request.max_tokensureNativePropsetCurrentStateCdataEnd date is invalid encoding_parametersetJSRespondercreateSupportFormDataError while extracting response event form XHR response.function_call_arguments.deltaCompressionAlgorithmxmflex-endAt()Unknown message digesture-endBefore()@@transducer/step-endOfCandidatestOnly_onLongPressDetectedhyphen replaceAllive_ended_at_last_warning_reasonGroupsws_endpoint_limiterInternalSymbolanguageChangedbus-articulated-enduser.role_idisableStopPublishedStreamsOnEndStream error code phone-clock-enduser.scopeSpans.?anon_0_unenrollMultiFactorapplication/vnd.grafeqPropsetLastEventId?anon_0_getImageSourcesFromImagePropstandalone-time-code-equalTo()application/x-perlangdraw-pending_vbv?anon_0_acquireBackgroundTaskipHydrationprevious_language-csharpc.jsonrpc.error_message.typeanut-outline_writevdo_0initialTeardownormalizeDirectiono original to unwrap to -- has already been registered, but has a different description and is incompatible with another registered view.
+ type="text" name=">Privacy Policy</a>administered by theenableSingleRequeststyle=&quot;margin:</div></div></div><><img src="http://i style=&quot;float:referred to as the total population ofin Washington, D.C. style="background-among other things,organization of theparticipated in thethe introduction ofidentified with thefictional character Oxford University misunderstanding ofThere are, however,stylesheet" href="/Columbia Universityexpanded to includeusually referred toindicating that thehave suggested thataffiliated with thecorrelation betweennumber of different></td></tr></table>Republic of Ireland
+uCouldn't start the foreground service. Foreground service cannot be started when the application is in the background
+Uexpo.modules.audio.service.AudioControlsService$postOrStartForegroundNotification$1$1
+=Unable to find an activity to open the device's power manager
+"Unable to start foreground service
+!Unable to stop foreground service
+!Unknown foreground service type: 
+updateBackgroundDrawable
+updateEditTextBackground
+updateEditTextBoxBackground
+#updateEditTextBoxBackgroundIfNeeded
+UPDATE OR ABORT `WorkSpec` SET `id` = ?,`state` = ?,`worker_class_name` = ?,`input_merger_class_name` = ?,`input` = ?,`output` = ?,`initial_delay` = ?,`interval_duration` = ?,`flex_duration` = ?,`run_attempt_count` = ?,`backoff_policy` = ?,`backoff_delay_duration` = ?,`last_enqueue_time` = ?,`minimum_retention_duration` = ?,`schedule_requested_at` = ?,`run_in_foreground` = ?,`out_of_quota_policy` = ?,`period_count` = ?,`generation` = ?,`next_schedule_time_override` = ?,`next_schedule_time_override_generation` = ?,`stop_reason` = ?,`trace_tag` = ?,`required_network_type` = ?,`required_network_request` = ?,`requires_charging` = ?,`requires_device_idle` = ?,`requires_battery_not_low` = ?,`requires_storage_not_low` = ?,`trigger_content_update_delay` = ?,`trigger_max_content_delay` = ?,`content_uri_triggers` = ? WHERE `id` = ?
+'Updating proxies: (BatteryNotLowProxy (
+useBackgroundService
+useDrawableOnForeground
+UThe service connection is not bound, but `allowsBackgroundRecording` is set to `true`
+UThe service must be declared with a foregroundServiceType that includes mediaPlayback
+Vexpo/modules/location/taskConsumers/LocationTaskConsumer$maybeStartForegroundService$1
+(VIDEO_DEVICE_NOT_AVAILABLE_IN_BACKGROUND
+ViewBackgroundHelper
+'ViewBackgroundHelper_android_background
+#ViewBackgroundHelper_backgroundTint
+'ViewBackgroundHelper_backgroundTintMode
+VInApp_10.3.0_ViewEngineUtils removeViewOnAppBackgroundIfRequired() : view removed for 
+VirtualBackground-
+virtualBackgroundBitmap
+VirtualBackgroundFactory.kt
+VirtualBackgroundVideoFilter
+visa_background
+vnd.ms-powerpoint
+w.addEventListener?action="http://www.icon" href="http:// style="background:type="text/css" />
++wake:com.google.firebase.iid.WakeLockHolder
+wakeLock
+WakeLock
+WakeLock held for 
+WakeLockHolder.java
+WakeLock.kt
+WakeLockManager
+WakeLockManager.java
+	WakeLocks
+WakeLocks.kt
+(WakeLock: wakeLockName must not be empty
+,,wallet_bright_foreground_disabled_holo_light
+""wallet_bright_foreground_holo_dark
+##wallet_bright_foreground_holo_light
+((wallet_dim_foreground_disabled_holo_dark
+wallet_dim_foreground_holo_dark
+  wallet_hint_foreground_holo_dark
+!!wallet_hint_foreground_holo_light
+WEBVIEW_BACKGROUND
+<were createdmore generalinformation used for theindependent the Imperialcomponent ofto the northinclude the Constructionside of the would not befor instanceinvention ofmore complexcollectivelybackground: text-align: its originalinto accountthis processan extensivehowever, thethey are notrejected thecriticism ofduring whichprobably thethis article(function(){It should bean agreementaccidentallydiffers fromArchitecturebetter knownarrangementsinfluence onattended theidentical tosouth of thepass throughxml" title="weight:bold;creating thedisplay:nonereplaced the<img src="/ihttps://www.World War IItestimonialsfound in therequired to and that thebetween the was designedconsists of considerablypublished bythe languageConservationconsisted ofrefer to theback to the css" media="People from available onproved to besuggestions"was known asvarieties oflikely to becomprised ofsupport the hands of thecoupled withconnect and border:none;performancesbefore beinglater becamecalculationsoften calledresidents ofmeaning that><li class="evidence forexplanationsenvironments"></a></div>which allowsIntroductiondeveloped bya wide rangeon behalf ofvalign="top"principle ofat the time,</noscript>
+. while in foreground, but this is not allowed.
+worker.getForegroundInfoAsync()
+WorkForeground.kt
+WorkForegroundRunnable
+WorkForegroundUpdater.java
+XLexpo/modules/location/taskConsumers/LocationTaskConsumer$maybeStartForegroundService$1;
+X-Powered-By
+XThis will cause issues with now playing notification and sustaining background playback.
+You can use this API, and all others, in a development build. Learn more: https://expo.fyi/dev-client.addressupport_message-bookmark-outlineApple TV9AppleLogoogle.protobuf.Timestamp$TypeApplePodcastsLogoogle.protobuf.ValueSourcedilc_secretsfeComponentTransfer-Encodinget LinkingImplug-charginget AppleThermalStateGOOGLE_GENAI_SYSTEM_NAMExpoApplicationCacheckbox-marked-circle-minus-outlineisVideoCallParticipantsListImagetCellMetricsApproximateEquals_provideremoveAppCheckListenerAppsFlyerConsent.forGDPRUser is deprecated since version 6.16.2. Use the AppsFlyerConsent constructor instead for more flexibility with optional booleans.PCAppsFlyerInitial PiP mode on mount set to text-h-threeRNAppsFlyerPurchaseConnectorConfiguring audio for background playbackBarsContentoIntIfIntAprilbc2da82b6fa5b571a7f09049776a1ef7ecd292238051c198c1a84e95b2b4ae17Aquos S3 upload failed: Arawait_decision_screenReaderChangedisableTouchable: Unable to find HostComponent instance. Has your Touchable component been unmounted?anon_0_cancelScheduledNotificationAsyncanAskAgainboundFiltersIntegrationormalizeColorObjectranslate-offunction pnpm_FrameCallbackRegistryJSTs3(){const{callbackId,state}=this.__closure;global._frameCallbackRegistry.manageStateFrameCallback(callbackId,state);}?anon_0_getLastUpdateTimeAsyncapturePhotoToFileArchivector-circle-variantisNewArchoseBtnativeProfile-document-check-outlineArctic/LongyearbyenableEagerMainQueueModulesOnIOSCallManagerArmchair-rollingetImageInfoAsyncItemoticon-dead-outlineArmenia Summer Timemory_ram210.83 85.17-56-56A4 4 0 0 0 152 28H56a12 12 0 0 0-12 12v176a12 12 0 0 0 12 12h144a12 12 0 0 0 12-12V88a4 4 0 0 0-1.17-2.83M156 41.65 198.34 84H156ZM200 220H56a4 4 0 0 1-4-4V40a4 4 0 0 1 4-4h92v52a4 4 0 0 0 4 4h52v124a4 4 0 0 1-4 4m-44-68a4 4 0 0 1-4 4h-20v20a4 4 0 0 1-8 0v-20h-20a4 4 0 0 1 0-8h20v-20a4 4 0 0 1 8 0v20h20a4 4 0 0 1 4 4RN$enableMicrotasksInReactNativeNavigationArrowArcRightAngleBracketsSquareHalfBottomCardTypeer_disconnectedIS_IN_QUEUE_EXITEDoubleLongRightArrowBendDoubleUpLeftCeilingetFavouritesplitGradientsJOIN_FAILED_TO_LOAD_CERTIFICATE_INFOREGROUND_SERVICE_TYPE_DATA_SYNCaretCircleDoubleRightArrowBendDoubleUpRightCeilingetFeedbackLightThemevArrowFatLineDownTeeArrowBendDownLeftRightVectorTwoinitializeSensorContainereflectionMergePartialDoubleLongLeftArrowRightArrowBendDownRightTeeVectorgba(28, 27, 31, 1)PULL_DOWN_CLOSE_THRESHOLDoubleLeftTeeArrowBendLeftDownTeeVectorgba(96, 93, 98, 1)isSameHourglassLowerLeftArrowBendLeftUpDownVectorgba(99, 59, 72, 1)callManager stopped after leaving callControlsWrappermillisecondsInHourglassSimpleLowerRightArrowBendRightDownTeeVectorefetchQueriesQUESTION_IDoubleLongLeftRightArrowLeftArrowBendRightUpDownVectorefetchTypeCaretDoubleRightTeeArrowBendUpLeftDoubleBracketsCurlyarn workspace babel-plugin-worklets build && yarn set-version && bob build && yarn build:unpackershouldStorealsShortDownArrowBendUpRightDoubleBrackettle-outlineShortLeftArrowCircleDownLeftTeeVectorgba(255,255,255,0.8)ShortRightArrowCircleDownRightVectorBarcToCubicBezierEasingNameSymbol.iterator is not defined.ShortUpArrowCircleLeftFloorgba(98, 91, 113, 1)ACCELEROMETER_SAMPLE_INTERVAL_MSEMATTRS_NET_HOST_CARRIER_ICCaretDoubleUpDownArrowUpArrowDownArrowCircleRightFloorefetchTimelineimage/tiff-fxrArrowFatLineUpTeeArrowCircleUpLeft_1VCaretLineUpperLeftArrowCircleUpRightkestrel.tls_handshake.duration_elapsedTimeTextractTokensFromPayloadListenerefetchModeepExtendOfDecadefaultDrawDistanceisTagStartChartLineUpperRightArrowCounterClockwiseContourIntegralign-vertical-topAccessibilityActionbaseIsRegExpertPermissionGateScreenableIOSViewClipToPaddingBoxArrowDownLeftVectorBarrow-top-left-bold-outline^rtcp-fb:(\*|\d*) ([\w-_]*)(?: ([\w-_]*))?anon_0__unlinkFileCloudArrowDownRightarrow-collapse-updateConfignoreNamessage/rfc822mOneArrowElbowDownLeftarrow-collapse-leftContainerSplittleviewed_upload_initiated_screenablePercentWidthird_party_codefaultBeforeBreadcrumbaseURIUtilabelLayoutWidthand-pointing-downnhArrowElbowDownRighttp.client_ip_addressfilterRegistrationConcurrencyTagetMaxRecomputeIndexecuteOnUIRuntimeSyncom.android.settings.action.OPEN_PRIVATE_SPACE_SETTINGSyria TimeditationrArrowElbowLeftUpTeeVectorpstop-transcription-call-madecodeStringscheduleOnRuntimeFromIdisTestEnvlArrowElbowRightDownVectorBarchive-settings-outlineKYC_VERIFICATION_VERSIONo, go back /minAnswerDurationvrArrowElbowRightUpTeeVectorefinerminVersionwArrowElbowUpLeftueButtonContainerenderBadgetDataUrlPartsmiley-winkapplication/x-wais-source-branch-minuseEncodePolyfillWidthreshold_face_detection_area_widthasOnScrollogScreenEventransformCallSupportResponsendReconnectionTimeSecondswArrowFatDownBreversePrefixuArrowFatLeftueButtonTextnValueapplication/x-glulxhArrowFatLineLeftueContainerenderBlockContentArrowFatLinesDownarrow-allRejectionstopProfilerArrowFatLinesLeftueGradientOverlayArrowFatLinesUparrow-bottom-left-thickapproxArrowFatRighttp.request.method_originalConsoleMethodsArrowFatUpdownarrow-bottom-left-thin-circle-outlineArrowLineDownLeftrightarrow-collapse-rightButtonContainerArrowLineDownRighttp.request.resend_counterRendererouteStateArrowLineLeftueHandleContainerenderBlockingStatuseInCallPackagesArrowLineRighttp.request_content_length_uncompressedOpacityArrowLineUpLeftueLottieContainerenderCardArrowLineUpRighttp.response.status_codeSentHandlergba(138, 63, 252, 0.3)ArrowSquareDownLeftueSafeAreaContentrackPermissionDeniedError in FgService taskRunner:ArrowSquareDownRighttp.response_content_length_uncompressedatabase-settings-outlineArrowSquareIntersectionObserverManager: could not find registration data for targetxhvmlabel1Pacific/RarotongameClosedForVideoCameraSlashield-key-outlineArrowSquareLeftueSheetContentrackPitchBackTapplication/dicom.android.settings.BATTERY_SAVER_SCHEDULE_SETTINGSuspense Exception: This is not a real error! It's an implementation detail of `use` to interrupt the current render. You must either rethrow it immediately, or move the `use` call outside of the `try/catch` block. Capturing without rethrowing will lead to unexpected behavior.
+ZCrashlytics did not finish previous background initialization. Initializing synchronously.
+ZThe "navigationBarBackgroundColor" is invalid, supported formats are #RRGGBB or #AARRGGBB.
