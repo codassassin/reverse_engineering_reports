@@ -14,7 +14,7 @@
 <section id="reports"><div class="head"><div><div class="eyebrow">Investigation library</div><h2>Explore applications</h2><p>Search by app, package, capability, permission or evidence phrase.</p></div><a href="https://github.com/codassassin/reverse_engineering_reports/tree/master/applications">All artifacts ↗</a></div>
 <div class="toolbar"><input id="search" type="search" placeholder="Search apps, contacts, face capture, gallery access…"><select id="sort"><option value="name">Sort: A–Z</option><option value="indicators">Most privacy indicators</option><option value="permissions">Most permissions</option></select><span id="count" class="count"></span></div><div id="filters" class="filters"></div><div id="cards" class="cards"><div class="empty">Loading applications…</div></div></section>
 <section><div class="head"><div><div class="eyebrow">Research standard</div><h2>Capability is not proof of misuse</h2></div></div><div class="grid3"><article class="mini"><h3>Capability</h3><p>A permission or SDK suggests what an app may be able to do.</p></article><article class="mini"><h3>Behaviour</h3><p>Runtime observation requires documented testing, logs or network traces.</p></article><article class="mini"><h3>Intent</h3><p>Maliciousness requires evidence of harmful intent or misuse, not access alone.</p></article></div><p class="muted">Evidence labels: Confirmed · Observed · Inferred · Unverified. See the <a href="https://github.com/codassassin/reverse_engineering_reports/blob/master/docs/evidence-classification.md">classification standard</a>.</p></section>
-<section aria-label="Website readership" style="padding-bottom:18px"><div class="visitor-panel"><div class="visitor-copy"><strong>Community readership</strong><span>Unique visits to this research observatory</span></div><div style="text-align:right"><div class="visitor-count" id="visitor-count">—</div><div class="visitor-state" id="visitor-state">Visitor counter setup pending</div></div></div></section>
+<section aria-label="Website readership" style="padding-bottom:18px"><div class="visitor-panel"><div class="visitor-copy"><strong>Community readership</strong><span>Total pageviews across this research observatory</span></div><div style="text-align:right"><div class="visitor-count" id="visitor-count">—</div><div class="visitor-state" id="visitor-state">Visitor counter setup pending</div></div></div></section>
 <footer>© 2026 codassassin · <a href="https://github.com/codassassin/reverse_engineering_reports">GitHub repository</a></footer></div>
 <script src="./analytics-config.js"></script>
 <script>
@@ -33,20 +33,16 @@ function setupVisitorCounter(){
  if(!code){state.textContent='Analytics setup pending · configure analytics-config.js';return;}
  if(!/^[a-z0-9-]+$/i.test(code)){state.textContent='Visitor counter configuration is invalid';return;}
  const endpoint='https://'+code+'.goatcounter.com';
- const tracker=document.createElement('script');
- tracker.async=true;
- tracker.src='https://gc.zgo.at/count.js';
- tracker.dataset.goatcounter=endpoint+'/count';
- tracker.onload=()=>{
-  if(window.goatcounter&&typeof window.goatcounter.visit_count==='function'){
-   window.goatcounter.visit_count({append:'#visitor-count',path:'TOTAL',no_branding:true});
-   state.textContent='Total visits · privacy-friendly analytics';
-  }else{
-   state.textContent='Analytics loaded, but the visitor count is not available yet';
-  }
- };
- tracker.onerror=()=>{state.textContent='Analytics service could not be reached';};
- document.head.appendChild(tracker);
+ // Use the site's own page to send a tracking pixel. This avoids loading
+ // GoatCounter's separately hosted gc.zgo.at/count.js script.
+ const pixel=new Image();
+ pixel.referrerPolicy='strict-origin-when-cross-origin';
+ pixel.src=endpoint+'/count?p='+encodeURIComponent(location.pathname)+'&t='+encodeURIComponent(document.title)+'&r='+encodeURIComponent(document.referrer||'');
+ pixel.onerror=()=>{state.textContent='Could not send visit to analytics service';};
+ fetch(endpoint+'/counter/TOTAL.json',{mode:'cors',cache:'no-store'})
+  .then(r=>{if(!r.ok)throw Error('Counter unavailable');return r.json();})
+  .then(v=>{count.textContent=v.count||'0';state.textContent='Total pageviews · privacy-friendly analytics';})
+  .catch(()=>{state.textContent='Visit tracking enabled · public count unavailable';});
 }
 
 function load(){fetch('./data/research_statistics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('data missing');return r.json()}).then(async d=>{data=d;data.applications=await Promise.all(data.applications.map(async a=>{try{let r=await fetch('https://raw.githubusercontent.com/codassassin/reverse_engineering_reports/master/'+a.report);if(!r.ok)return a;let doc=new DOMParser().parseFromString(await r.text(),'text/html'),title=doc.querySelector('title')?.textContent||a.slug,h=[...doc.querySelectorAll('h2')].find(x=>/executive summary/i.test(x.textContent));return {...a,name:doc.querySelector('.header-box > div[style*="font-size: 18px"]')?.textContent?.trim()||title.split(/\s+[—|–-]\s+/)[0],summary:h?.nextElementSibling?.textContent?.trim()||''}}catch{return a}}));draw();$('search').addEventListener('input',render);$('sort').addEventListener('change',render)}).catch(e=>{$('cards').innerHTML='<div class="empty">Unable to load research data. Refresh the page later.</div>'})}setupVisitorCounter();
