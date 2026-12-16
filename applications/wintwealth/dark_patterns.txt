@@ -1,0 +1,866 @@
+$compose:lazy:prefetch:execute:urgent
+$Default deeplink is missing or empty
+$ensureDeallocationBacktraceIsMutable
+$Expected camera missing from device.
+  $ic_right_deal_for_you_golden__0
+$ic_sip_discount_25__0
+$ID token missing required field: sub
+$()Landroid/webkit/PermissionRequest;
+$Ljava/util/MissingResourceException;
+$Missing required properties: content
+$No permission to connect to service.
+$onDismiss called for DialogFragment 
+$permissionsActivityLauncher$lambda$1
+$shouldShowRequestPermissionRationale
+$, showSignupDiscountExtendedDelight=
+$UserSignupDiscountDetail(expiryTime=
+0android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+0 Commission
+0 Exit Load & Commission
+0FragmentMonitor: missed a fragment trace from %s
+0Landroid/webkit/GeolocationPermissions$Callback;
+0PriorityMapping is missing known Priority value 
+0Response is missing nextRequestWaitMillis field.
+0). SDK will continue with limited functionality.
+11res/drawable/$ic_right_deal_for_you_golden__0.xml
+1Flag variant missing required 'variant_key' field
+1Lcom/digio/digio_permissions/PermissionsActivity;
+1TEXT_CONFIG_DOC_LOCATION_PERMISSION_CANCEL_BUTTON
+1Unable to log event: analytics library is missing
+1We put our own money into every SIP bond we offer
+2A dialog should be displayed for missing feature: 
+2APP2-KYC_CHANGE_BANK_ACCOUNT-CTA-CAMERA_PERMISSION
+2com.google.firebase.messaging.NOTIFICATION_DISMISS
+2[EXECUTOR] Backend session ID missing for session 
+2IAB_TCF_PURPOSE_USE_LIMITED_DATA_TO_SELECT_CONTENT
+2()Landroid/webkit/GeolocationPermissions$Callback;
+2Lorg/bouncycastle/crypto/CryptoServicesPermission;
+2One or more ExoPlayer library files are missing!!!
+2TEXT_CONFIG_FACE_LOCATION_PERMISSION_CANCEL_BUTTON
+2The UTC offset at the end of the string is missing
+3androidx.activity.result.contract.extra.PERMISSIONS
+3Landroid/content/DialogInterface$OnDismissListener;
+3(Landroid/webkit/GeolocationPermissions$Callback;)V
+3 requires the Google Play Store, but it is missing.
+3[sgtm] Missing sgtm_setting in remote config. appId
+3TEXT_CONFIG_DOC_LOCATION_PERMISSION_SETTINGS_BUTTON
+4Error creating media file, check storage permissions
+4Failed to turn on database read permission for owner
+4Flag definition missing required 'variant_key' field
+4Lco/hyperverge/hypersnapsdk/utils/PermissionManager;
+4Missing sync point for query tag that we're tracking
+4. Sale of bond depends on availability of the buyer.
+4TEXT_CONFIG_FACE_LOCATION_PERMISSION_SETTINGS_BUTTON
+4Unexpected error, device missing required algorithms
+4User does not have permission to access this object.
+50,000 to minimize resubmissions. If you earn more than this, please submit the form again to continue getting 0 TDS.
+5Actions is missing or empty. Not showing notification
+5com.google.android.gms.auth.api.phone.permission.SEND
+5Failed to parse server message: missing message type:
+5Failed to turn on database write permission for owner
+5K SIP if you are starting your investing journey, want to invest smaller amounts, or prefer building consistency before committing higher sums. It is ideal for beginners or users who want a simple, low-commitment way to start monthly bond investing.
+5Missing android.support.FILE_PROVIDER_PATHS meta-data
+5Missing required properties: tokenExpirationTimestamp
+5 requires Google Play services, but they are missing.
+6Lco/hyperverge/hypersnapsdk/utils/PermissionManager$1;
+6Lcom/uxcam/screenshot/model/UXCamOccludeAllTextFields;
+6Mandatory field Application Integration URL is missing
+6No additional encoders allowed, limited by CPU cores (
+6Populate EES config from database on cache miss. appId
+7Could not read data collection permission from manifest
+7Invalid or missing parameter section for pseudo class: 
+7Landroid/widget/AutoCompleteTextView$OnDismissListener;
+7Lco/hyperverge/hyperkyc/utils/WebViewPermissionHandler;
+7Missing event cache, even though we have a server cache
+7Provider does not allow for granting of Uri permissions
+8App in Landscape, dismissing portrait InApp Notification
+8App in Portrait, dismissing landscape InApp Notification
+8user/nominee-details/submission-form/vendor-sdk-response
+9Can't insert content from IME; requestPermission() failed
+9Lco/hyperverge/hyperkyc/utils/WebViewPermissionHandler$a;
+9ms Error=MissingDataObject Result=FAILURE Retryable=false
+9Permission request result delivered for unknown Fragment 
+9The media route button placeholder missing layout params.
+9[VIDEO-RECOVERY] Encrypted file missing after encrypting 
+a502c92fc574ab958138f4c6e0a4fc025ff90ee48c3a00e6c67dd364c56da8c0Location permission not available while location config is set to true
+AAInternal error occurred within the SDK. Face Detector is missing.
+'access$setAwaitingPermissionsResponse$p
+,active config is missing - fetching from CDN
+addAllDeallocationBacktrace
+addDeallocationBacktrace
+	ad_reward
+AInvalid app configuration provided. Missing UseCaseConfigFactory.
+'AI text occlusion fallback is missing: 
+AI Text Occlusion is enabled but 'uxcam-ai-text-occlusion' dependency is missing.
+aLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;
+America/North_Dakota/New_Salem
+ AndroidManifest.xml. If it is missing or contains tools:node="remove", and you
+)android.permission.ACCESS_COARSE_LOCATION
+'android.permission.ACCESS_FINE_LOCATION
+'android.permission.ACCESS_NETWORK_STATE
+android.permission.BLUETOOTH
+android.permission.CAMERA
+android.permission.INTERNET
+android.permission.NFC
+%android.permission.POST_NOTIFICATIONS
+)android.permission.READ_BASIC_PHONE_STATE
+#android.permission.READ_PHONE_STATE
+android.permission.RECORD_AUDIO
+android.permission.SEND_SMS
+&android.permission.UPDATE_DEVICE_STATS
+android.permission.WAKE_LOCK
+<androidx.activity.result.contract.action.REQUEST_PERMISSIONS
+@androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS
+ AnyRuntimePermission(permission=
++APP2-KYC_BANK_ACCOUNT-CTA-CAMERA_PERMISSION
+%APP2-KYC_SELFIE-CTA-CAMERA_PERMISSION
+(APP2-KYC_SIGNATURE-CTA-CAMERA_PERMISSION
+,APP2-ORDERS-DETAIL-BONDS-ICON-DEAL_ID_COPY-{
+.App is missing ACCESS_NETWORK_STATE permission
+"App is missing INTERNET permission
+App key is missing or invalid
+appodeal
+APPODEAL
+AppsFlyer dev key is missing
+Asia/Jerusalem
+askPermissionsFromSettings
+#attestation object missing authData
+)Auxiliary File Upload: missing S3 payload
+bAccount ID or Account token is missing from AndroidManifest.xml, unable to create default instance
+BCalling connect() while still connected, missing disconnect() for 
+BHuawei referrer collection disallowed by missing content provider.
+, blockForm15Submissions=
+blockForm15Submissions
+BNot showing push permission request, permission is already granted
+bPublicKeyCredentialCreationOptions PublicKeyCredentialParameter type missing or unexpectedly empty
+, brokerageDiscountEligible=
+brokerageDiscountEligible
+Brokerage is the amount charged by Wint Wealth for offering bonds on the platform as a broker. Wint charges upto 0.25% YTM of the offered bonds total YTM, ensuring a net 
+Brokerage is the amount charged by Wint Wealth for offering PTC on the platform as a broker. Wint charges upto 0.25% YTM of the offered PTC total YTM, ensuring a net 
+BTo capture your image, please enable permission to access camera.
+"Bundle was missing exception type.
+		but emission happened in 
+', but it was missing
+&, but then emission attempt of value '
+', but they were missing
+ Button label is missing or empty
+[CACHE_FALLBACK_MISS] AppKey=
+, cacheMisses=
+  Cache Misses: 
+callbackPermissionRequest
+camera_permission
+Camera permission
+CameraPermissionBottomSheet
+Camera permission denied
+Camera Permission Denied
+Camera Permission Granted
++Camera permission is needed to take a photo
+Camera Permission Requested
+canDismissLoader
+ Cannot set template as dismissed
+ccom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail.$serializer
+CHANNEL_ID_MISSING_IN_PAYLOAD
+checkAndRequestPermissions
+checkAnyPermissions
+checkCallingOrSelfPermission
+checkIfPermissionsGranted
+checkPermission
+checkPermissions
+checkSelfPermission
+C is not accessible, please ensure necessary permissions are granted
+c()Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;
+cLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail$Companion;
+clearDeallocationBacktrace
+clearDeallocationTid
+clearPermission
+cMessage was missing required fields.  (Lite runtime could not determine which fields were missing).
+CNoOp AI Text Occlusion engine missing; falling back to inline stub.
+(CodecId is missing in TrackEntry element
+*CODE_SCANNER_CAMERA_PERMISSION_NOT_GRANTED
+..com_facebook_internet_permission_error_message
+,,com_facebook_internet_permission_error_title
+'com.facebook.platform.extra.PERMISSIONS
+~com.fourdegreewater.wintwealth.feature.account.family_account.success_and_failure_submit.FamilyMemberSubmissionStatusViewModel
+_com.fourdegreewater.wintwealth.kmm_umbrella.models.remote.user.UserForm15LatestSubmissionDetail
+'com.google.android.c2dm.permission.SEND
+'com.google.android.gms.permission.AD_ID
+:com.google.android.providers.gsf.permission.READ_GSERVICES
+ COSE key missing required fields
+Could not get last known location. This is probably because the app does not have any location permissions. Falling back to hardcoded sunrise/sunset values.
+>Couldn't fetch Amazon Advertising ID (Ad-Tracking is limited!)
+ctsystem_pushpermission
+CurrentActivity reference is null. SDK can't prompt the user with Notification Permission! Ensure the following things:
+', daysLeftForSignupDiscountEligibility=
+Dconnection failed: missing header field in server handshake: Upgrade
+D[CRASH-RECOVERY] Encrypted file missing after recovery for session: 
+	, dealId=
+Deal ID
+Deal ID copied to clipboard
+Deal_id_copy
+deallocateBitmap
+deallocationBacktrace_
+#DEALLOCATION_BACKTRACE_FIELD_NUMBER
+deallocationTid_
+DEALLOCATION_TID_FIELD_NUMBER
+declined_permissions
+Deeplink is missing or empty
+, deferFDApplicationSubmission=
+deferFDApplicationSubmission
+>Did not find measurement config or missing version info. appId
+DIGIO_PERMISSIONS_REQUIRED
+DigioPermissions.Transparent
+Disabling data collection. Found google_app_id in strings.xml but Google Analytics for Firebase is missing. Add Google Analytics for Firebase to resume data collection.
+, disciplineMonthsMissed=
+Disclaimer: Investments in debt securities/municipal debt securities/securitised debt instruments are subject to risks, including delay and/ or default in payment. Read all the offer-related documents carefully. The inventories offered on the platform offer interest ranging from 9-12 % returns 
+, discount=
+discount
+Discounted 
+dismiss
+Dismiss
+_DISMISS
+dismissable
+, dismissAfter=
+	DISMISSAL
+dismissAllowingStateLoss
+dismissDropDown
+	Dismissed
+dismissInAppNotification
+dismissNow
+, dismissOnClick=
+dismissToParent
+DISMISS_TO_PARENT
+Dispatchers.Main[missing
+!Display Image is missing or empty
+displayPushPermissionPrompt
+D[VERIFY_RESPONSE_ERROR] Missing data object in verification response
+).DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+eLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail$$serializer;
+Element 'first' is missing
+Element 'key' is missing
+Element 'second' is missing
+Element 'third' is missing
+Element 'value' is missing
+E(Ljava/lang/String;Landroid/webkit/GeolocationPermissions$Callback;)V
+		Emission from another coroutine is detected.
+                Emissions from 'catch' blocks are prohibited in order to avoid unspecified behaviour, 'Flow.catch' operator can be used instead.
+enforceAnyPermissions
+enforcePermissions
+=[ENSURE_TOKENS_CACHE_MISS] Cache entry missing for sessionId=
+%[ENSURE_TOKENS_CACHE_MISS] SessionId=
+.Envelope discarded due all items rate limited.
+Envelope submission failed
+EPlay Store missing or incompatible. Version 8.3.73 or later required.
+eREAD_PHONE_STATE or READ_BASIC_PHONE_STATE permission not asked by the app or not granted by the user
+[ERROR: MISSING LOG ARGUMENT]
+events_with_missing_fields
+(Exception while validation permissions. 
+expired_permissions
+Failed to open Referral dialog: Chrome custom tab could not be started. Please make sure internet permission is granted and Chrome is installed
+%Failed to parse timeout dismiss value
++Failed to turn off database read permission
+,Failed to turn off database write permission
+&family_member_submission_status_screen
+'family_member_submission_status_screen/
+=FamilyMemberSubmissionStatusScreenArgs(isVerificationSuccess=
+FB class missing error
+FB method missing error
+Fcom.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+FDon't have permission to check connectivity, will assume we are online
+Feedback Text is missing
+ fetchManifestDeclaredPermissions
+FILE In-Memory cache miss for 
+File missing for 
+=Flag definition missing 'variant_value'. Assuming null value.
+FLocation permission not available while location config is set to true
+FLOODLIGHT_SALES
+		FlowCollector is not thread-safe and concurrent emissions are prohibited.
+!!Following Permissions is revoked:
++Following Permissions not granted by user: 
+,. Following required arguments are missing: 
+Following required arguments are missing: 
+Forex Dealer
+FOREX_DEALER
+Form 15G/H is being replaced with Form 121 from next financial year. Submissions are currently paused while the Government finalizes the rules. We'll notify you when it's ready.
+formSubmissionHeader
+FormSubmissionHeader
+FPermission required for this app, please grant permission for the same
+FWAKE_LOCK permission not granted, can't acquire wake lock for playback
+gAppsFlyer dev key is missing!!! Please use  AppsFlyerLib.getInstance().setAppsFlyerKey(...) to set it. 
+&[GCD-E05] AppsFlyer dev key is missing
+Gconnection failed: missing header field in server handshake: Connection
+geoLocationPermissionCallback
+getBlockForm15Submissions
+%getBlockForm15Submissions$annotations
+getBrokerageDiscountEligible
+(getBrokerageDiscountEligible$annotations
+getCallbackPermissionRequest
+.Get cash reward directly in your bank account.
+getDeallocationBacktrace
+getDeallocationBacktraceCount
+getDeallocationBacktraceList
+!getDeallocationBacktraceOrBuilder
+%getDeallocationBacktraceOrBuilderList
+getDeallocationTid
+getDeferFDApplicationSubmission
++getDeferFDApplicationSubmission$annotations
+getDiscount
+getDismiss
+getFormSubmissionHeaders
+ getGeoLocationPermissionCallback
+getGeoLocationPermissions
+getHasLiquiditySale
+getHasLiquiditySale$annotations
+getHeroDiscountRenewSection
+'getHeroDiscountRenewSection$annotations
+getHeroSignupDiscountSection
+(getHeroSignupDiscountSection$annotations
+getLatestSubmission
+getLatestSubmission$annotations
+getMaxSipDiscount
+getMaxSipDiscount$annotations
+getMaxXirrBeforeDiscount
+getMinXirrBeforeDiscount
+getMonthsMissed
+ getNomineeSubmissionFormTemplate
+,getNomineeSubmissionFormTemplate$annotations
+getOrderRFQDealStatus
+getOverrideAllowedTypes
+getPermission
+getPermissionBytes
+#getPermissionNotGrantedErrorMessage
+getPermissions
+getPhoneStatePermission
+getSignupDiscount
+getSignupDiscount$annotations
+getSipThemeDiscount
+getSipThemeDiscount$annotations
+"getSmsAndReadPhoneStatePermissions
+getSmsPermission
+getSubmissionDate
+getSubmissionDate$annotations
+GFailed to parse multipart: Content-Type's boundary parameter is missing
+GIF In-Memory cache miss for 
+GInvalid app configuration provided. Missing CameraDeviceSurfaceManager.
+Give permission
+ Google Play services is missing.
+ Google Play Services is missing 
+;Google Play services missing or without correct permission.
+%Go to settings and enable permissions
+Gplatform method missing - proto runtime falling back to safer methods: 
+grantUriPermissions
+GRANULARITY_PERMISSION_LEVEL
+, hasLiquiditySale=
+hasLiquiditySale
+hasReadPhoneStatePermission
+hasSmsPermission
+,, hasUserManuallyClosedNotifPermissionSheet=
+, heroDiscountRenewSection=
+heroDiscountRenewSection
+, heroSignupDiscountSection=
+heroSignupDiscountSection
+hk_error_nfc_permission_denied
+hk_missing_uniqueId_error
+hLcom/fourdegreewater/wintwealth/data_remote/networking/WintHeaderHelper$WintHeader$FormSubmissionHeader;
+*HS_LOCATION_PERMISSION_NOT_AVAILABLE_ERROR
+HS_PERMISSION_REVOKED_ERROR
+ HS_PERMISSIONS_NOT_GRANTED_ERROR
+&https://www.wintwealth.com/app/rewards
+hv_permission_revoked_error
+ic_right_deal_for_you_golden
+ic_sip_discount_25
+id,permissions,name
+                        if(t==='password'||occludeAllTextFields||isTextual){
+Ignoring <ContentProtection> with schemeIdUri="urn:mpeg:dash:mp4protection:2011" (ClearKey) due to missing required default_KID attribute.
+)Ignoring region with missing tts:extent: 
+(IILjava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/MarketData;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/PaymentMethodsAvailabilityData;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/ReferralData;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserInvestmentSummary;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WalletData;Ljava/util/Map;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserRfqKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/SebiNomineeStatus;Ljava/lang/Boolean;Ljava/util/Map;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserDebarmentDetails;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WintIvoryData;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;Llqd;)V
+iIn bond markets, clean price refers to the sum of Outstanding Principal + Bond's Premium / Discount. The 
+(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/Double;Ljava/lang/String;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/util/List;Llqd;)V
+IMAGE In-Memory cache miss for 
+.Implementation is missing option unpacker for 
+_Impossible to compute and verify M1: some data are missing from the previous operations (A,B,S)
+`Impossible to compute and verify M2: some data are missing from the previous operations (A,M1,S)
++InappController#inAppNotificationDidDismiss
+InApp Dismissed: 
+Incomplete time: missing hour
+|Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.
+%INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+In the absence of a nomination, my legal heir(s) may require the submission of  certain  additional  legal  or  court-issued  documents  which  may  delay  the process of transmission of securities to my legal heir(s).
+:Invalid app configuration provided. Missing CameraFactory.
+%Invalid @media rule: missing rule set
+INVALID_RESPONSE_MISSING_DATA
+IPublicKeyCredentialCreationOptions rp ID is missing or unexpectedly empty
+isAwaitingPermissionsResponse
+isDismissable
+%, isExtendedSignupDiscountApplicable=
+isFaceDetectorMissing
+IShowErrorSnackBar(message=Submit all the missing fields to proceed ahead)
+, isLimited=
+ is missing
+ is missing!!!
+* is missing in the database configuration.
++) is missing in the database configuration.
+ is missing in the map.
+ is missing required column: 
+isMLKitDetectorMissing
+(, isNotificationPermissionDialogVisible=
+is Permission Available: 
+isPermissionGranted
++, isPortfolioRefreshing=false, sipDiscount=
+, isSignupDiscountApplicable=
+, isUserSignupDiscountEligible=
+'. It may be missing, null, or not of the expected type. This can occur if the value was saved with a different type or if the saved state was modified unexpectedly.
+J'. Check your Modules configuration and add missing type and/or qualifier!
+KClass discriminator was missing and no default serializers were registered 
+kcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail.$serializer
+k, isUserSignupDiscountEligible=false, daysLeftForSignupDiscountEligibility=-1, liveBondVisibleSelectedList=
+kLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail$Companion;
+Know about the offerings
+KPublicKeyCredentialCreationOptions rp name is missing or unexpectedly empty
+%Landroid/view/DragAndDropPermissions;
+'Landroid/webkit/GeolocationPermissions;
+"Landroid/webkit/PermissionRequest;
+%(Landroid/webkit/PermissionRequest;)V
+.Landroid/widget/PopupWindow$OnDismissListener;
+, latestSubmission=
+latestSubmission
+@Lco/hyperverge/hypersnapsdk/utils/PermissionManager$StatusArray;
+(Lcom/fourdegreewater/wintwealth/data_remote/networking/WintHeaderHelper$WintHeader$FormSubmissionHeader;Ljava/lang/String;Lo1d;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+Lcom/fourdegreewater/wintwealth/feature/account/family_account/success_and_failure_submit/FamilyMemberSubmissionStatusViewModel;
+Lcom/fourdegreewater/wintwealth/feature/account/family_account/success_and_failure_submit/FamilyMemberSubmissionStatusViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
+Lcom/fourdegreewater/wintwealth/feature/account/family_account/success_and_failure_submit/FamilyMemberSubmissionStatusViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
+(Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;Lg73;Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+[()Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;
+(Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;Lg73;Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+;Lcom/google/android/material/behavior/SwipeDismissBehavior;
+;Lcom/google/android/material/behavior/SwipeDismissBehavior<
+level_limited
+LEVEL_LIMITED
+limited_ad_tracking
+limited_data_modes {
+LIMITED DATA ON THIS FUND
+ limitedGLESContexts = 
+LIMITED_MODE
+.limitedParallelism(
+>limitedParallelism is not supported for Dispatchers.Unconfined
+Limited range
+limitedScale
+limitedSCenter
+(Ljava/lang/Integer;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;
+(Ljava/lang/Long;Ljava/lang/Boolean;Ljava/lang/Boolean;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/MarketData;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/PaymentMethodsAvailabilityData;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/ReferralData;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserInvestmentSummary;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WalletData;Ljava/util/Map;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserRfqKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/SebiNomineeStatus;Ljava/lang/Boolean;Ljava/util/Map;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserDebarmentDetails;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WintIvoryData;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/PageSummaryResponse;
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/MarketData;Ljava/lang/String;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/PaymentMethodsAvailabilityData;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/ReferralData;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserInvestmentSummary;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WalletData;Ljava/util/Map;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserRfqKycInfo;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/SebiNomineeStatus;Ljava/lang/Boolean;Ljava/util/Map;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserDebarmentDetails;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Boolean;Ljava/lang/Boolean;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/WintIvoryData;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)V
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/Double;Ljava/lang/String;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/util/List;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15PrefillDetailsResponse;
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/Double;Ljava/lang/String;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/util/List;)V
+Ljava/security/Permission;
+*Ljava/util/MissingFormatArgumentException;
+(Lkotlinx/serialization/encoding/Decoder;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;
+(Lkotlinx/serialization/encoding/Decoder;)Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;
+(Lkotlinx/serialization/encoding/Encoder;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail;)V
+(Lkotlinx/serialization/encoding/Encoder;Lcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;)V
+/Location header missing from redirect response 
+'LOCATION_PERMISSION_NOT_AVAILABLE_ERROR
+#locationPermissionsActivityLauncher
+,locationPermissionsActivityLauncher$lambda$0
+logMissingMethod
+LPermission android.permission.INTERNET is missing in the AndroidManifest.xml
+)Malformed composite key (missing colon): 
+manifest.json{"version":"1.0","revision":1,"keywords":"dotLottie","author":"LottieFiles","generator":"dotLottie-js","animations":[{"id":"data","direction":1,"speed":1,"playMode":"normal","loop":false,"autoplay":false,"hover":false,"intermission":0}]}PK
+&Marking envelope submission result: %s
+Maturity missed: 
+, maxSipDiscount=
+maxSipDiscount
+, maxXirrBeforeDiscount=
+maxXirrBeforeDiscount
+mDismissed
+mDismissRunnable
+me/permissions
+mergeLengthDelimitedField
+Message is missing or empty
+ Metrics: ddlEnd[0] ts is missing
+Metrics: fg ts is missing
+Metrics: gcdStart ts is missing
+Metrics: init ts is missing
+#Metrics: launch start ts is missing
+mic_permission
+Mic permission denied
+, minXirrBeforeDiscount=
+minXirrBeforeDiscount
+Missed
+missed_call_retriever
+"missed_call_retriever_user_consent
+Missed investments for 
+Missed recording an endGroup
+Missed recording an endGroup()
+ Missed your scheduled sell order
+,misses=
+mIsSetTypefaceProcessing
+	<missing>
+Missing 
+MISSING
+MissingActivityContext
+-Missing activity for view hierarchy snapshot.
+/ missing after rename attempt; assuming success
+Missing android.permission.ACCESS_NETWORK_STATE. Please add the following declaration to your AndroidManifest.xml: <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+Missing android.permission.INTERNET. Please add the following declaration to your AndroidManifest.xml: <uses-permission android:name="android.permission.INTERNET" />
+Missing 'attribute' field
+Missing bcryptString.
+Missing callback for 
+Missing CodecPrivate for codec 
+,Missing data object in verification response
+/Missing decor view for view hierarchy snapshot.
+]Missing Default Notification Channel metadata in AndroidManifest. Default value will be used.
+)Missing either @%s URL or @Url parameter.
+)Missing endpoint in CCTDestination extras
+Missing format argument for 
+missing index
+MISSING_INSTANCEID_SERVICE
+ missing in table 
+MISSING_JOB_SCHEDULER
+missing label
+" missing method "
+MISSING_OP
+Missing 'operator' field
+missing padding
+&Missing param for filter. event, param
+Missing password.
+Missing Permission: 
+Missing Permission: android.permission.ACCESS_NETWORK_STATE this should normally be included by the manifest merger, but may needed to be manually added to your manifest
+/Missing Permission: android.permission.INTERNET
+Missing Permission: android.permission.WAKE_LOCK this should normally be included by the manifest merger, but may needed to be manually added to your manifest
+missing precision
+Missing profile key: 
+. Missing required arguments [
+Missing required field "
+Missing required field "body"
+!Missing required field "event_id"
+Missing required field "flag"
+Missing required field "items"
+Missing required field "level"
+ Missing required field "message"
+Missing required field "name"
+Missing required field "result"
+ Missing required field "span_id"
+"Missing required field "timestamp"
+!Missing required field "trace_id"
+Missing required field "type"
+Missing required field "value"
+ Missing required field "version"
+Missing required properties:
+"Missing required properties: files
+'Missing required properties: identifier
+"Missing required properties: nonce
+/Missing required properties: rolloutAssignments
+#Missing required property: factory.
+Missing required view with ID: 
+Missing resolution for ConnectionResult.RESOLUTION_REQUIRED. Call GoogleApiAvailability#showErrorNotification(Context, ConnectionResult) instead.
+Missing resource: 
+<missing root>
+Missing S3 config for 
+Missing session folder
+MISSING_SGTM_PROXY_INFO
+MISSING_SGTM_SERVER_URL
+MISSING_SGTM_SETTINGS
+%Missing SHA-1 MessageDigest provider.
+Missing Stream Format
+Missing Stream Header
+Missing 'value' array
+Missing values for keyframe.
+.Missing view for query tag that we're tracking
+:Missing wake lock permission, service start may be delayed
++Missing window for view hierarchy snapshot.
+%Missing WorkChain API createWorkChain
+Missing WorkChain class
+MIUI_PERMISSION_OVERLAY
+MKYC services are limited to users in India. We appreciate your understanding!
+mLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserForm15LatestSubmissionDetail$$serializer;
+mlkit-missing
+mlkitMissing
+MMissing google_app_id. Firebase Analytics disabled. See https://goo.gl/NAOOOI
+mmMissing HyperVerge NFC SDK. Add co.hyperverge:hvnfc-sdk to your build.gradle / build.gradle.kts and try again
+Module with the Main dispatcher is missing. Add dependency providing the Main dispatcher, e.g. 'kotlinx-coroutines-android' and ensure it has the same version as 'kotlinx-coroutines-core'
+mOnDismissListener
+, monthsMissed=
+monthsMissed
+ NETWORK_TRACE_EVENT_RATE_LIMITED
+new_permissions
+NFC permission denied
++no_access_adservices_attribution_permission
+No ACCESS_NETWORK_STATE permission, offline mode is not supported. To enable, add <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> to your AndroidManifest.xml. Learn more at https://www.docs.developers.amplitude.com/data/sdks/android-kotlin/#offline-mode
+No commissions. No agenda
+no_internet_permission
+No internet permissions granted for the app, please add <uses-permission android:name="android.permission.INTERNET" /> to your AndroidManifest.xml.
+No location permissions granted
+:NomineeDetailsMiscellaneous(nomineeSubmissionFormTemplate=
+nomineeSubmissionFormTemplate
+, nomineeSubmissionFormUrl=
+ NON_PLAY_MISSING_SGTM_SERVER_URL
+NO_PERMISSION
+=No permission (ACCESS_NETWORK_STATE) to check network status.
+"No permissions were requested for 
+?not adding push notification action: action label or id missing
+Not calling InApp Dismissed: 
+notification_dismiss
+,Notification displayed for missing feature: 
+Notification permission
+!NotificationPermissionBottomSheet
+NOT_LIMITED
+,Number of bits per request limited to 262144
+*Number of bits per request limited to 4096
+occludeAllTextFields
+occludeAllTextUsingMl
+occludeAllTextView
+*OcclusionPreferences(occludeAllTextFields=
+Oco/hyperverge/hyperkyc/utils/WebViewPermissionHandler$setAndRequestPermission$3
+Offer: Get 
+OFlag fetch failed or response missing/invalid. Keeping existing flags (if any).
+OLcom/google/android/gms/common/GooglePlayServicesMissingManifestValueException;
+OMissing image data.  Call either setBitmap or setImageData to specify the image
+	onDismiss
+/One or more Media3 library files are missing!!!
+, onFilterSheetDismissed=
+"onGeolocationPermissionsShowPrompt
+onPermissionRequest
+onRequestPermission
+onRequestPermissionsResult
+, orderRFQDealStatus=
+orderRFQDealStatus
+orders/rfq/dealStatus
+, overrideAllowedTypes=
+overrideAllowedTypes
+]Package does not have permission android.permission.INTERNET - Mixpanel will not work at all!
+panLimited
+parseDelimitedFrom
+!Partner data is missing or `null`
+Partner ID is missing or `null`
+permission
+permission_
+Permission 
+PERMISSION_CANCELLED
+ permission denied
+permission_denied
+PERMISSION_DENIED
+PERMISSION_ERROR
+PERMISSION_FIELD_NUMBER
+permission must be non-null
+permissionName
+Permission not granted
+Permission not supported
+permissionRationale
+#Permission request for permissions 
+PERMISSION_REQUEST_RESULT
+PERMISSION_REQUEST_RESULT_V2
+PERMISSION_REVOKED_ERROR
+ permissions:
+, permissions=
+permissions
+permissionsActivityLauncher
+PERMISSIONS_ERROR
+PERMISSIONS_MISSING
+PERMISSIONS_NOT_GRANTED_ERROR
+Permissions required to proceed
+:Permissions should be called in the context of an Activity
+permissionTextConfigJSON
+permissionToOp
+permissionUtil
+'Phone number hint dependency is missing
+Please allow camera permission
+ Please allow location permission
+"Please allow microphone permission
+Please beware that workers with content uri triggers immediately occupy slots in JobScheduler so no updates to content uris are missed.
+PP%1$s won't run without Google Play services, which are missing from your device.
+promptPushPermission
+#Provider must grant uri permissions
+pt_dismiss
+pt_dismiss_intent
+pt_dismiss_on_click
+`PublicKeyCredentialCreationOptions UserEntity missing displayName or they are unexpectedly empty
+\PublicKeyCredentialCreationOptions UserEntity missing user id or they are unexpectedly empty
+^PublicKeyCredentialCreationOptions UserEntity missing user name or they are unexpectedly empty
+QLco/hyperverge/hyperkyc/utils/WebViewPermissionHandler$setAndRequestPermission$3;
+Q% YTM to investor after all charges. This indicates the discount given by Seller.
+RATE_LIMITED
+Rate limited (per device) - %s
++Raw event metadata record is missing. appId
+RContent fetch request was rate limited (429). Consider reducing request frequency.
+REASON_MISSING
+;Referrer collection disallowed by missing content provider.
+<Referrer collection disallowed by missing content providers.
+:Referrer collection disallowed by missing Facebook app id.
+[ { "relation": ["delegate_permission/common.handle_all_urls"], "target": { "namespace": "android_app", "package_name": "com.fourdegreewater.wintwealth", "sha256_cert_fingerprints": ["E3:DE:02:54:F3:77:F6:B6:51:41:57:E2:E5:04:A1:75:90:65:F7:00:EB:0E:A2:85:1A:6B:19:93:8A:7A:6F:4D"] } } ]
+removeDeallocationBacktrace
+  renewed_discount_payment_success
+[REPO_CACHE_MISS] SessionId=
+requestDragAndDropPermissions
+requestedPermissions
+requestedPermissionsFlags
+REQUEST_FOR_PERMISSIONS
+                    requestNativePermission: (permission, permissionTextConfig) => {
+requestPermission
+requestPermissions
+RequestPermissions
+requestRuntimePermission
+res/drawable/$ic_right_deal_for_you_golden__0.xml
+res/drawable/$ic_right_deal_for_you_golden__0.xmlPK
+''res/drawable/$ic_sip_discount_25__0.xml
+res/drawable/$ic_sip_discount_25__0.xml
+res/drawable/$ic_sip_discount_25__0.xmlPK
+--res/drawable/ic_right_deal_for_you_golden.xml
+res/drawable/ic_right_deal_for_you_golden.xml
+res/drawable/ic_right_deal_for_you_golden.xmlPK
+##res/drawable/ic_sip_discount_25.xml
+res/drawable/ic_sip_discount_25.xmlPK
+res/drawable/ic_sip_discount_25.xml}WMoeG
+++res/drawable/singup_discount_listing_bg.png
+res/drawable/singup_discount_listing_bg.png
+res/drawable/singup_discount_listing_bg.pngPK
+//res/raw/renewed_discount_payment_success.lottie
+res/raw/renewed_discount_payment_success.lottie
+res/raw/renewed_discount_payment_success.lottiePK
+REWARDED
+ RootViewsFinder: Missing roots (
+R requires Google Play services, but they're missing when getting application info.
+RUnable to set user property for conversion tracking:  analytics library is missing
+Running inAppDidDismiss
+Sale of Asset
+SALE_OF_ASSET
+Sale of Business
+SALE_OF_BUSINESS
+SCHEDULED_SELL_MISSED
+'SDK is rate limited. Stopping profiler.
+*Securely fetched from your last submission
+Seller Discount
+Service missing
+SERVICE_MISSING
+SERVICE_MISSING_PERMISSION
+!serviceMissingResolutionIntentKey
+setCallbackPermissionRequest
+setDeallocationBacktrace
+setDeallocationTid
+setDismissable
+setDismissMessage
+setFaceDetectorMissing
+ setGeoLocationPermissionCallback
+setMlKitdetectorMissing
+setMLKitDetectorMissing
+setOnDismissListener
+setPermission
+setPermissionBytes
+setPermissions
+SEvent is invalid for missing information like userId and deviceId. Dropping event: 
+-[sgtm] Local service, missing sgtm_server_url
+#Shape data was missing information.
+), shouldShowNotificationPermissionDialog=
+*, shouldShowSignupDiscountExtendedDelight=
+, showMissingFilesError=
+ ShowNotificationPermissionDialog
+!showSignupDiscountExtendedDelight
+, signupDiscount=
+signupDiscount
+SIGNUP_DISCOUNT
+signupDiscountCountdownOffset
+, signupDiscountRemainingDays=
+singup_discount_listing_bg
+, sipDiscount=
+sipDiscount
+, sipThemeDiscount=
+sipThemeDiscount
+SipThemeItemResponse(discount=
+#SMS Retriever dependency is missing
+Some permissions were denied
+s Premium / Discount. The 
+, submissionDate=
+submissionDate
+.Submit all the missing fields to proceed ahead
+swipe-dismiss
+#temp_permission_denied_list_upswing
+(TEXT_CONFIG_DOC_CAMERA_PERMISSION_BUTTON
+&TEXT_CONFIG_DOC_CAMERA_PERMISSION_DESC
+'TEXT_CONFIG_DOC_CAMERA_PERMISSION_TITLE
+(TEXT_CONFIG_DOC_LOCATION_PERMISSION_DESC
+)TEXT_CONFIG_DOC_LOCATION_PERMISSION_ERROR
+)TEXT_CONFIG_DOC_LOCATION_PERMISSION_TITLE
+)TEXT_CONFIG_FACE_CAMERA_PERMISSION_BUTTON
+'TEXT_CONFIG_FACE_CAMERA_PERMISSION_DESC
+(TEXT_CONFIG_FACE_CAMERA_PERMISSION_TITLE
+)TEXT_CONFIG_FACE_LOCATION_PERMISSION_DESC
+*TEXT_CONFIG_FACE_LOCATION_PERMISSION_ERROR
+*TEXT_CONFIG_FACE_LOCATION_PERMISSION_TITLE
+'TEXT_CONFIG_QR_CAMERA_PERMISSION_BUTTON
+%TEXT_CONFIG_QR_CAMERA_PERMISSION_DESC
+&TEXT_CONFIG_QR_CAMERA_PERMISSION_TITLE
+)Text drawing wrapper is missing a Canvas!
+The Crashlytics build ID is missing. This occurs when the Crashlytics Gradle plugin is missing from your app's build configuration. Please review the Firebase Crashlytics onboarding instructions at https://firebase.google.com/docs/crashlytics/get-started?platform=android#add-plugin
+?The following keys are missing from the experiment info map: %s
+.The media route button placeholder is missing.
+The nomination helps to quickly identify the person for transfer of securities and helps in faster and smoother transmission of my securities to my legal heir(s) after my demise.
+;The referral response was missing a valid challenge string.
+The repeating surface is missing, CameraControl and ImageCapture may encounter issues due to the absence of repeating surface. Please add a UseCase (Preview or ImageAnalysis) that can provide a repeating surface for CameraControl and ImageCapture to function properly.
+>This client does not have permission to perform this operation
+This SIP is suitable if you prefer investing in higher-rated, relatively safer bonds and want consistent monthly investing without worrying about bond selection. It is ideal for users who prioritise capital protection over maximising returns.
+TIgnoring track where sample table (stbl) box is missing a sample description (stsd).
+*Timed out waiting for envelope submission.
+-Timed out waiting for event id submission: %s
+.Timed out waiting for item type submission: %s
+TImpossible to compute M1: some data are missing from the previous operations (A,B,S)
+Title is missing or empty
+t miss alerts on 
+&, totalNumberOfWintOfferingBentoCards=
+TRACE_EVENT_RATE_LIMITED
+] ts is missing
+t, we suggest better alternatives. After that, we check whether your overall Equity, Debt, and Commodity split has drifted more than 10% from your ideal target. If it has, we
+UImpossible to compute M2: some data are missing from the previous operations (A,M1,S)
+&UISipAutoPayPendingHomeNudge(discount=
+UISipthemeItem(discount=
+Unable to process the PerfMetric (%s) due to missing or invalid values. See earlier log statements for additional information on the specific missing/invalid values.
+uniqueId missing
+.UniversalAnalyticsTag has been decommissioned.
+	unlimited
+	UNLIMITED
+/unreferenced arguments [first missing index=%d]
+URL is missing:
+ UseCaseMissing(requiredUseCases=
+!USE_CUSTOM_ID_MISSING_IN_MANIFEST
+(UserForm15LatestSubmissionDetail(formId=
+user/form15/submission
+-user/nominee-details/submission-form/generate
++user/nominee-details/submission-form/status
+<uses-permission android:name="android.permission.INTERNET" />
+val$permission
+%validateRequestPermissionsRequestCode
+                var occludeAllTextFields=
+VBest-effort write calls cannot pass methods that should auto-resolve missing features.
+"Version marker missing from extras
+*Video file missing when building data file
+Vone/upswing/sdk/data/local/UpswingSharedPreferenceStore$getDeniedPermissionList$type$1
+"waitingForDismissAllowingStateLoss
+<WARNING: Can't collect IMEI because of missing permissions: 
+)WARNING: Google Play Services is missing.
+W], but no trace was active. This is caused by mismatched or missing calls to beginSpan.
+Wcom.fourdegreewater.wintwealth.kmm_umbrella.models.remote.user.UserSignupDiscountDetail
+**WebView login requires INTERNET permission
+(We need your permission to access camera
+} which is an associate entity of Wint Securities Pvt Ltd and the sale price is computed at the seller's commercial discretion
+WImpossible to compute Key: some data are missing from the previous operations (S,M1,M2)
+                        window.JSInterface.requestPermission(permission, permissionTextConfig);
+        window.nativePermissionResultCallback(
+Wint Ivory is a premium program designed for select investors on Wint Wealth. It offers you an enhanced and more personalised investment experience.
+, wintOfferingBentoCardCount=
+Wint Offerings
+WINT_OFFERINGS_BANNER
+Wint Wealth believes in educating its investors and bringing more structured and regulated bonds so that they can add value to their portfolios. Generally, the bonds offered by Wint Wealth on the platform provide a fixed rate of return ranging from 9% to 11% with a minimum ticket size of Rs. 10,000. 
+Wint Wealth is the brand name of Wint Securities Private Limited (Formerly known as Fourdegreewater Services Private Limited) (CIN: U66120KA2022PTC165599) 
+Wint wealth will help you facilitate selling before the bond matures by finding a buyer. However, we do not guarantee the sale.
+withPanLimited
+![WORKER] Missing session_id input
+writeDelimitedTo
+wzrk_dismiss
+x, interestIncomeFromIssuerErrorIndex=1, totalIncomeErrorIndex=2, totalIncomeInForm121ErrorIndex=4, taxYearItrErrorIndex=
+XLone/upswing/sdk/data/local/UpswingSharedPreferenceStore$getDeniedPermissionList$type$1;
+XPermission android.permission.ACCESS_NETWORK_STATE is missing in the AndroidManifest.xml
+XPermission com.google.android.gms.permission.AD_ID is missing in the AndroidManifest.xml
+YLcom/fourdegreewater/wintwealth/kmm_umbrella/models/remote/user/UserSignupDiscountDetail;
+^You cannot submit this form as the declared income exceeds the permissible limit for Form 121.
+Your portfolio focuses on stability, with limited exposure to equities. This approach prioritises capital preservation and lower volatility.
+|% YTM you earn for this bond is after adjusting this premium / discount. Rest assured, you will be earning the same returns.
+{% YTM you earn for this PTC is after adjusting this premium / discount. Rest assured, you will be earning the same returns.
+z. This permission should normally be included by the manifest merger, but may needed to be manually added to your manifest

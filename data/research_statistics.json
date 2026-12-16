@@ -1,43 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T13:02:14.189584+00:00",
+  "generated_at": "2026-12-16T13:15:28.066566+00:00",
   "methodology": {
     "source": "applications/*/manifest_findings.txt and applications/*/artifacts.sha256",
     "interpretation": "Counts describe static declarations and recorded hash entries, not runtime activity or maliciousness."
   },
   "totals": {
-    "applications": 6,
-    "unique_permissions": 114,
-    "permission_declarations": 256,
-    "services": 146,
-    "receivers": 112,
-    "activities": 729,
-    "artifact_hashes": 14,
-    "reports": 6
+    "applications": 7,
+    "unique_permissions": 116,
+    "permission_declarations": 282,
+    "services": 164,
+    "receivers": 130,
+    "activities": 776,
+    "artifact_hashes": 18,
+    "reports": 7
   },
   "permission_frequency": [
     {
       "name": "android.permission.ACCESS_ADSERVICES_AD_ID",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.ACCESS_NETWORK_STATE",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.FOREGROUND_SERVICE",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.INTERNET",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.POST_NOTIFICATIONS",
+      "applications": 7
+    },
+    {
+      "name": "android.permission.WAKE_LOCK",
+      "applications": 7
+    },
+    {
+      "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "applications": 7
+    },
+    {
+      "name": "com.google.android.gms.permission.AD_ID",
+      "applications": 7
+    },
+    {
+      "name": "android.permission.ACCESS_WIFI_STATE",
       "applications": 6
     },
     {
@@ -45,15 +61,7 @@
       "applications": 6
     },
     {
-      "name": "android.permission.WAKE_LOCK",
-      "applications": 6
-    },
-    {
-      "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
-      "applications": 6
-    },
-    {
-      "name": "com.google.android.gms.permission.AD_ID",
+      "name": "com.google.android.c2dm.permission.RECEIVE",
       "applications": 6
     },
     {
@@ -61,19 +69,11 @@
       "applications": 5
     },
     {
-      "name": "android.permission.ACCESS_WIFI_STATE",
+      "name": "android.permission.ACCESS_COARSE_LOCATION",
       "applications": 5
     },
     {
-      "name": "android.permission.READ_EXTERNAL_STORAGE",
-      "applications": 5
-    },
-    {
-      "name": "android.permission.WRITE_EXTERNAL_STORAGE",
-      "applications": 5
-    },
-    {
-      "name": "com.google.android.c2dm.permission.RECEIVE",
+      "name": "android.permission.CAMERA",
       "applications": 5
     }
   ],
@@ -405,6 +405,44 @@
       "receivers": 14,
       "activities": 8,
       "artifact_hashes": 1
+    },
+    {
+      "slug": "wintwealth",
+      "package": "com.fourdegreewater.wintwealth",
+      "version": "4.3.6.0",
+      "report": "applications/wintwealth/report.html",
+      "permissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID",
+        "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CAMERA",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.INTERNET",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.REORDER_TASKS",
+        "android.permission.SEND_SMS",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.WAKE_LOCK",
+        "com.android.vending.CHECK_LICENSE",
+        "com.fourdegreewater.wintwealth.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        "com.google.android.c2dm.permission.RECEIVE",
+        "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+        "com.google.android.gms.permission.AD_ID",
+        "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+        "com.samsung.android.mapsagent.permission.READ_APP_INFO"
+      ],
+      "services": 18,
+      "receivers": 18,
+      "activities": 47,
+      "artifact_hashes": 4
     }
   ]
 }
