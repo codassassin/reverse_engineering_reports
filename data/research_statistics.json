@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:20:47.374Z",
+  "generated_at": "2026-12-16T13:23:26.624658+00:00",
   "methodology": {
     "source": "applications/*/manifest_findings.txt, applications/*/artifacts.sha256 and data/privacy_indicators.json",
     "interpretation": "Privacy indicators describe capabilities or code patterns documented in static reports. They do not establish malicious intent, runtime use, data transfer, or misuse.",
     "classification_note": "These are privacy-sensitive capabilities or implementation indicators described in existing static reports. They are not findings of malicious intent or proof that data was accessed, uploaded, or misused. Evidence labels preserve the report's stated certainty."
   },
   "totals": {
-    "applications": 7,
-    "unique_permissions": 116,
-    "permission_declarations": 282,
-    "services": 164,
-    "receivers": 130,
-    "activities": 776,
-    "artifact_hashes": 18,
-    "reports": 7,
+    "applications": 8,
+    "unique_permissions": 119,
+    "permission_declarations": 311,
+    "services": 182,
+    "receivers": 147,
+    "activities": 793,
+    "artifact_hashes": 21,
+    "reports": 8,
     "applications_with_privacy_indicators": 6,
     "privacy_indicator_records": 22,
     "indicator_categories_present": 8
@@ -92,63 +92,63 @@
   "permission_frequency": [
     {
       "name": "android.permission.ACCESS_ADSERVICES_AD_ID",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.ACCESS_NETWORK_STATE",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.FOREGROUND_SERVICE",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.INTERNET",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.POST_NOTIFICATIONS",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.WAKE_LOCK",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "com.google.android.gms.permission.AD_ID",
-      "applications": 7
+      "applications": 8
     },
     {
       "name": "android.permission.ACCESS_WIFI_STATE",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "android.permission.VIBRATE",
-      "applications": 6
+      "applications": 7
     },
     {
       "name": "com.google.android.c2dm.permission.RECEIVE",
-      "applications": 6
-    },
-    {
-      "name": "android.permission.ACCESS_ADSERVICES_TOPICS",
-      "applications": 5
-    },
-    {
-      "name": "android.permission.ACCESS_COARSE_LOCATION",
-      "applications": 5
+      "applications": 7
     },
     {
       "name": "android.permission.CAMERA",
-      "applications": 5
+      "applications": 6
+    },
+    {
+      "name": "android.permission.MODIFY_AUDIO_SETTINGS",
+      "applications": 6
+    },
+    {
+      "name": "android.permission.READ_EXTERNAL_STORAGE",
+      "applications": 6
     }
   ],
   "applications": [
@@ -238,6 +238,49 @@
         "gallery-media",
         "location"
       ]
+    },
+    {
+      "slug": "dico",
+      "package": "org.dico.dream.android",
+      "version": "2.2.4",
+      "report": "applications/dico/report.html",
+      "permissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID",
+        "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.CAMERA",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.FLASHLIGHT",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.INTERNET",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.REORDER_TASKS",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.SYSTEM_OVERLAY_WINDOW",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "com.android.vending.BILLING",
+        "com.google.android.c2dm.permission.RECEIVE",
+        "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+        "com.google.android.gms.permission.AD_ID",
+        "org.dico.dream.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "services": 18,
+      "receivers": 17,
+      "activities": 17,
+      "artifact_hashes": 3,
+      "indicators": [],
+      "indicator_categories": []
     },
     {
       "slug": "dostt",
